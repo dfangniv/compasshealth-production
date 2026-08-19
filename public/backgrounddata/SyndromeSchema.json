@@ -1,0 +1,32 @@
+[
+    {
+      "id": 1,
+      "label": "Syndrome Name",
+      "name": "Syndrome_name",
+      "description": "Chinese name of the syndrome"
+    },
+    {
+      "id": 2,
+      "label": "Syndrome English",
+      "name": "Syndrome_English",
+      "description": "English name of the syndrome"
+    },
+    {
+      "id": 3,
+      "label": "Syndrome PinYin",
+      "name": "Syndrome_PinYin",
+      "description": "Chinese PinYin name of the syndrome"
+    },
+    {
+      "id": 4,
+      "label": "Syndrome Definition",
+      "name": "Syndrome_definition",
+      "description": "Definition of the syndrome"
+    },
+    {
+      "id": 5,
+      "label": "Node ID",
+      "name": "Node_id",
+      "description": "For internal reference only"
+    }
+  ]

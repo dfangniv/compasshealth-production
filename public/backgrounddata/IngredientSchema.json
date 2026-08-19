@@ -1,0 +1,92 @@
+[
+    {
+      "id": 1,
+      "label": "Ingredient Formula",
+      "name": "Ingredient_formula",
+      "description": "The the molecule formula for the ingredient"
+    },
+    {
+      "id": 2,
+      "label": "Ingredient Weight",
+      "name": "Ingredient_weight",
+      "description": "The molecule weight of the ingredient"
+    },
+    {
+      "id": 3,
+      "label": "Ingredient SMILE",
+      "name": "Ingredient_Smile",
+      "description": "The molecule smile for the ingredient"
+    },
+    {
+      "id": 4,
+      "label": "Alias",
+      "name": "Alias",
+      "description": "The alias name of the ingredient"
+    },
+    {
+      "id": 5,
+      "label": "CAS ID",
+      "name": "CAS_id",
+      "description": "The cross reference of the ingredient in the CAS database."
+    },
+    {
+      "id": 6,
+      "label": "PubChem ID",
+      "name": "PubChem_id",
+      "description": "The cross reference of the ingredient in the PubChem database."
+    },
+    {
+      "id": 7,
+      "label": "Ingredient ID",
+      "name": "Ingredient_id",
+      "description": "Unique identifier assigned by HERB"
+    },
+    {
+      "id": 8,
+      "label": "Ingredient Name",
+      "name": "Ingredient_name",
+      "description": "The common name of the ingredient"
+    },
+    {
+      "id": 9,
+      "label": "Symmap ID",
+      "name": "SymMap_id",
+      "description": "Unique identifier assigned by SymMap"
+    },
+    {
+      "id": 10,
+      "label": "TCMSP ID",
+      "name": "TCMSP_id",
+      "description": "The cross reference of the ingredient in the TCMSP database."
+    },
+    {
+      "id": 11,
+      "label": "TCMID ID",
+      "name": "TCMID_id",
+      "description": "The cross reference of the ingredient in the TCMID database."
+    },
+    {
+      "id": 12,
+      "label": "TCM ID",
+      "name": "TCM_ID_id",
+      "description": "The cross reference of the ingredient in the TCMID  database."
+    },
+    {
+      "id": 13,
+      "label": "DrugBank ID",
+      "name": "DrugBank_id",
+      "description": "Unique identifier assigned by DrugBank"
+    },
+    {
+      "id": 14,
+      "label": "Type",
+      "name": "Type",
+      "description": "Retrieved from DrugBank"
+    },
+    {
+      "id": 15,
+      "label": "Node ID",
+      "name": "Node_id",
+      "description": "For internal reference only"
+    }
+  ]

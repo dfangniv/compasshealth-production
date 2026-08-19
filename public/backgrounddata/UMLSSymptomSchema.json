@@ -1,0 +1,104 @@
+[
+    {
+      "id": 1,
+      "label": "MM Symptom Name",
+      "name": "MM_symptom_name",
+      "description": "Unique identifier assigned by SymMap"
+    },
+    {
+      "id": 2,
+      "label": "MM Symptom Definition",
+      "name": "MM_symptom_definition",
+      "description": "Definition of the symptom"
+    },
+    {
+      "id": 3,
+      "label": "UMLS ID",
+      "name": "UMLS_id",
+      "description": "Unique identifier assigned using Unified Medical Language System (UMLS)"
+    },
+    {
+      "id": 4,
+      "label": "MeSH Tree Numbers",
+      "name": "MeSH_tree_numbers",
+      "description": "Hierarchical classification system used to organize and categorize biomedical and health-related information"
+    },
+    {
+      "id": 5,
+      "label": "OMIM ID",
+      "name": "OMIM_id",
+      "description": "Unique identifier assigned by Online Mendelian Inheritance in Man (OMIM)"
+    },
+    {
+      "id": 6,
+      "label": "ICD10CM ID",
+      "name": "ICD10CM_id",
+      "description": "Unique identifier assigned using International Classification of Diseases, Tenth Revision, Clinical Modification"
+    },
+    {
+      "id": 7,
+      "label": "HPO ID",
+      "name": "HPO_id",
+      "description": "Unique identifier assigned by Human Phenotype Ontology (HPO)"
+    },
+    {
+      "id": 8,
+      "label": "MeSH ID",
+      "name": "MeSH_id",
+      "description": "Unique identifier assigned by Medical Subject Headings"
+    },
+    {
+      "id": 9,
+      "label": "Node ID",
+      "name": "Node_id",
+      "description": "For internal reference only"
+    },
+    {
+      "id": 10,
+      "label": "Description",
+      "name": "Desciption",
+      "description": "From International Statistical Classification of Diseases and Related Health Problems 10th Revision"
+    },
+    {
+      "id": 11,
+      "label": "UMLS Concept ID",
+      "name": "UMLS_Concept_ID",
+      "description": "Unique identifier assigned using Unified Medical Language System (UMLS)"
+    },
+    {
+      "id": 12,
+      "label": "SNOMED CID",
+      "name": "SNOMED_CID",
+      "description": "Retrieved from NIH"
+    },
+    {
+      "id": 13,
+      "label": "Detection Methods",
+      "name": "Detection_Methods",
+      "description": "Retrieved from SIDER"
+    },
+    {
+      "id": 14,
+      "label": "IND Name",
+      "name": "IND_Name",
+      "description": "Retrieved from SIDER"
+    },
+    {
+      "id": 15,
+      "label": "UMLS Concept IDs for MedDRA Term IND",
+      "name": "UMLS_Concept_IDs_for_MedDRA_Term_IND",
+      "description": "Retrieved from SIDER"
+    },
+    {
+      "id": 16,
+      "label": "UMLS Concept IDs for MedDRA Term SE",
+      "name": "UMLS_Concept_IDs_for_MedDRA_Term_SE",
+      "description": "Retrieved from SIDER"
+    },
+    {
+      "id": 17,
+      "label": "SE Name",
+      "name": "SE_Name",
+      "description": "Retrieved from SIDER"
+    }
+  ]

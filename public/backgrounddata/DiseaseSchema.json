@@ -1,0 +1,74 @@
+[
+    {
+      "id": 1,
+      "label": "Disease Name",
+      "name": "Disease_name",
+      "description": "Name of Disease"
+    },
+    {
+      "id": 2,
+      "label": "Disease Definition",
+      "name": "Disease_definition",
+      "description": "Definition of the disease"
+    },
+    {
+      "id": 3,
+      "label": "Disease ID",
+      "name": "Disease_id",
+      "description": "Unique identifier assigned by SymMap"
+    },
+    {
+      "id": 4,
+      "label": "UMLS ID",
+      "name": "UMLS_id",
+      "description": "Unique identifier assigned using Unified Medical Language System (UMLS)"
+    },
+    {
+      "id": 5,
+      "label": "MeSH ID",
+      "name": "MeSH_id",
+      "description": "Unique identifier assigned by Medical Subject Headings"
+    },
+    {
+      "id": 6,
+      "label": "OMIM ID",
+      "name": "OMIM_id",
+      "description": "Unique identifier assigned by Online Mendelian Inheritance in Man (OMIM)"
+    },
+    {
+      "id": 7,
+      "label": "Orphanet ID",
+      "name": "Orphanet_id",
+      "description": "Unique identifier assigned by the Orphanet Rare Disease Ontology (ORDO) "
+    },
+    {
+      "id": 8,
+      "label": "ICD10CM ID",
+      "name": "ICD10CM_id",
+      "description": "Unique identifier assigned using International Classification of Diseases, Tenth Revision, Clinical Modification"
+    },
+    {
+      "id": 9,
+      "label": "MedDRA ID",
+      "name": "MedDRA_id",
+      "description": "Unique identifier assigned by MedDRA"
+    },
+    {
+      "id": 10,
+      "label": "Link Disease ID",
+      "name": "Link_disease_id",
+      "description": "Retrieved from SymMap"
+    },
+    {
+      "id": 11,
+      "label": "Symmap ID",
+      "name": "Symmap_ID",
+      "description": "Unique identifier assigned by SymMap"
+    },
+    {
+      "id": 12,
+      "label": "Node ID",
+      "name": "Node_id",
+      "description": "For internal reference only"
+    }
+  ]

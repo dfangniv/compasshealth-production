@@ -1,0 +1,44 @@
+[
+    {
+      "id": 1,
+      "label": "TCM Symptom Name",
+      "name": "TCM_symptom_name",
+      "description": "Chinese name of the symptom"
+    },
+    {
+      "id": 2,
+      "label": "Symptom Pinyin",
+      "name": "Symptom_pinYin",
+      "description": "Chinese PinYin name of the symptom"
+    },
+    {
+      "id": 3,
+      "label": "Symptom Definition",
+      "name": "Symptom_definition",
+      "description": "Definition of the Symptom"
+    },
+    {
+      "id": 4,
+      "label": "Symptom Locus",
+      "name": "Symptom_locus",
+      "description": "The locus of TCM symptoms using the terms from traditional Chinese medicine."
+    },
+    {
+      "id": 5,
+      "label": "Symptom Property",
+      "name": "Symptom_property",
+      "description": "The property of TCM symptoms using the terms from traditional Chinese medicine."
+    },
+    {
+      "id": 6,
+      "label": "Type",
+      "name": "Type",
+      "description": "Type of symptom terminologies, including ontological and synonymous terms."
+    },
+    {
+      "id": 7,
+      "label": "Node ID",
+      "name": "Node_id",
+      "description": "For internal reference only"
+    }
+  ]

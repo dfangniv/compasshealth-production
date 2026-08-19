@@ -1,0 +1,236 @@
+[
+    {
+      "id": 1,
+      "label": "Name",
+      "name": "Name",
+      "description": "Drug name"
+    },
+    {
+      "id": 2,
+      "label": "CAS Number",
+      "name": "CAS_Number",
+      "description": "Unique ID assigned by Chemical Abstracts Service (CAS)"
+    },
+    {
+      "id": 3,
+      "label": "Drug Type",
+      "name": "Drug_Type",
+      "description": "Small Molecule Drugs / Biotech Drugs"
+    },
+    {
+      "id": 4,
+      "label": "DrugBank ID",
+      "name": "DrugBank ID",
+      "description": "Unique ID assigned by DrugBank"
+    },
+    {
+      "id": 5,
+      "label": "KEGG Compound ID",
+      "name": "KEGG_Compound_ID",
+      "description": "A unique identifier for small molecules, biopolymers, and other chemical substances"
+    },
+    {
+      "id": 6,
+      "label": "KEGG Drug ID",
+      "name": "KEGG_Drug_ID",
+      "description": "A unique identifier for approved drugs in Japan, USA and Europe"
+    },
+    {
+      "id": 7,
+      "label": "PubChem Compound ID",
+      "name": "PubChem_Compound_ID",
+      "description": "A non-zero integer PubChem accession identifier for a unique chemical structure"
+    },
+    {
+      "id": 8,
+      "label": "PubChem Substance ID",
+      "name": "PubChem_Substance_ID",
+      "description": "A unique identifier for PubChem Substance"
+    },
+    {
+      "id": 9,
+      "label": "ChEBI ID",
+      "name": "ChEBI_ID",
+      "description": "A unique identifier from Chemical Entities of Biological Interest (ChEBI)"
+    },
+    {
+      "id": 10,
+      "label": "PharmGKB ID",
+      "name": "PharmGKB_ID",
+      "description": "Unique ID assigned by PharmGKB ID"
+    },
+    {
+      "id": 11,
+      "label": "HET ID",
+      "name": "HET_ID",
+      "description": "Heterogen Group ID assigned by the Protein Data Bank"
+    },
+    {
+      "id": 12,
+      "label": "UniProt ID",
+      "name": "UniProt_ID",
+      "description": "Unique identifier assigned to the set of proteins that constitute the proteome"
+    },
+    {
+      "id": 13,
+      "label": "UniProt Title",
+      "name": "UniProt_Title",
+      "description": "Uniprot name"
+    },
+    {
+      "id": 14,
+      "label": "GenBank ID",
+      "name": "GenBank_ID",
+      "description": "A protein sequence identification number assigned by GenBank"
+    },
+    {
+      "id": 15,
+      "label": "DPD ID",
+      "name": "DPD_ID",
+      "description": "Unique identifier assigned by Drug Product Database"
+    },
+    {
+      "id": 16,
+      "label": "Pdrhealth Link",
+      "name": "Pdrhealth_Link",
+      "description": "Url to PDR.Net"
+    },
+    {
+      "id": 17,
+      "label": "Wikipedia ID",
+      "name": "Wikipedia_ID",
+      "description": "Unique identifier assigned by Wikipedia"
+    },
+    {
+      "id": 18,
+      "label": "Drugs.com Link",
+      "name": "Drugscom_Link",
+      "description": "Url to Drugs.com"
+    },
+    {
+      "id": 19,
+      "label": "ChemSpider ID",
+      "name": "ChemSpider_ID",
+      "description": "Unique identifier assigned by ChemSpider_ID"
+    },
+    {
+      "id": 20,
+      "label": "BindingDB ID",
+      "name": "BindingDB_ID",
+      "description": "Unique identifier assigned by BindingDB "
+    },
+    {
+      "id": 21,
+      "label": "TTD ID",
+      "name": "TTD_ID",
+      "description": "Unique identifier assigned by Therapeutic Target Database "
+    },
+    {
+      "id": 22,
+      "label": "Accession Numbers",
+      "name": "Accession_Numbers",
+      "description": "Unique DrugBank accession number"
+    },
+    {
+      "id": 23,
+      "label": "UNII",
+      "name": "UNII",
+      "description": "FDA UNII code"
+    },
+    {
+      "id": 24,
+      "label": "Synonyms",
+      "name": "Synonyms",
+      "description": "Alternate names of the drug"
+    },
+    {
+      "id": 25,
+      "label": "Standard InChI Key",
+      "name": "Standard_InChI_Key",
+      "description": "Hashed version of the full International Chemical Identifier"
+    },
+    {
+      "id": 26,
+      "label": "Description",
+      "name": "Description",
+      "description": "Description of drug"
+    },
+    {
+      "id": 27,
+      "label": "Average Mass",
+      "name": "Average_mass",
+      "description": "Average mass of drug"
+    },
+    {
+      "id": 28,
+      "label": "Monoisotopic Mass",
+      "name": "Monoisotopic_mass",
+      "description": "Sum of the masses of the atoms in a molecule using the unbound, ground-state, rest mass of the principal (most abundant) isotope for each element"
+    },
+    {
+      "id": 29,
+      "label": "State",
+      "name": "State",
+      "description": "Physical state of the drug substance"
+    },
+    {
+      "id": 30,
+      "label": "Indication",
+      "name": "Indication",
+      "description": "A sign, symptom, or medical condition that leads to the recommendation of a treatment, test, or procedure"
+    },
+    {
+      "id": 31,
+      "label": "Toxicity",
+      "name": "Toxicity",
+      "description": "Harmful effects that a drug or medication can have "
+    },
+    {
+      "id": 32,
+      "label": "Absorption",
+      "name": "Absorption",
+      "description": "The way a drug is absorbed from a pharmaceutical formulation into the bloodstream"
+    },
+    {
+      "id": 33,
+      "label": "Metabolism",
+      "name": "Metabolism",
+      "description": "Term used to describe the biotransformation of pharmaceutical substances "
+    },
+    {
+      "id": 34,
+      "label": "DDInter ID",
+      "name": "DDInter_ID",
+      "description": "Unique identifier assigned by DDInter_ID"
+    },
+    {
+      "id": 35,
+      "label": "Molecular Formula",
+      "name": "Molecular_Formula",
+      "description": "An expression that defines the number of atoms of each element in one molecule of a compound"
+    },
+    {
+      "id": 36,
+      "label": "Molecular Weight",
+      "name": "Molecular_Weight",
+      "description": "The sum of the atomic masses of all atoms in a molecule"
+    },
+    {
+      "id": 37,
+      "label": "IUPAC Name",
+      "name": "IUPAC_Name",
+      "description": "Standardized naming convention to describe the chemical structure of a compound "
+    },
+    {
+      "id": 38,
+      "label": "Canonical SMILES",
+      "name": "Canonical_SMILES",
+      "description": "Standardized representation of the molecular structure of a compound using ASCII characters"
+    },
+    {
+      "id": 39,
+      "label": "ATC Code",
+      "name": "ATC_Code",
+      "description": "Anatomical Therapeutic Chemical code"
+    }
+  ]

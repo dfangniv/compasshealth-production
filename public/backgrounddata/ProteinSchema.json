@@ -1,0 +1,158 @@
+[
+    {
+      "id": 1,
+      "label": "Node ID",
+      "name": "Node_id",
+      "description": "For internal reference only"
+    },
+    {
+      "id": 2,
+      "label": "Name",
+      "name": "Name",
+      "description": "Name used in Drugbank"
+    },
+    {
+      "id": 3,
+      "label": "Gene Name",
+      "name": "Gene_Name",
+      "description": "Unique identifier given to a specific DNA sequence that encodes a functional RNA or protein molecule"
+    },
+    {
+      "id": 4,
+      "label": "GenBank Protein ID",
+      "name": "GenBank_Protein ID",
+      "description": "Unique identifier for protein sequence assigned by GenBank"
+    },
+    {
+      "id": 5,
+      "label": "GenBank Gene ID",
+      "name": "GenBank_Gene_ID",
+      "description": "Unique identifier for gene sequence assigned by GenBank"
+    },
+    {
+      "id": 6,
+      "label": "UniProt ID",
+      "name": "UniProt_ID",
+      "description": "Unique identifier assigned to the set of proteins that constitute the proteome"
+    },
+    {
+      "id": 7,
+      "label": "UniProt Title",
+      "name": "Uniprot_Title",
+      "description": "Uniprot name"
+    },
+    {
+      "id": 8,
+      "label": "PDB ID",
+      "name": "PDB_ID",
+      "description": "Unique identifier assigned by Protein Data Bank"
+    },
+    {
+      "id": 9,
+      "label": "GenAtlas ID",
+      "name": "GenAtlas ID",
+      "description": "Unique identifier assigned by GenAtlas"
+    },
+    {
+      "id": 10,
+      "label": "HGNC ID",
+      "name": "HGNC_ID",
+      "description": "Unique identifier assigned by HUGO Gene Nomenclature Committee"
+    },
+    {
+      "id": 11,
+      "label": "Species",
+      "name": "Species",
+      "description": "Retrieved from Drugbank"
+    },
+    {
+      "id": 12,
+      "label": "Chromosome",
+      "name": "Chromosome",
+      "description": "Total number of chromosomes found in the nucleus of a cell"
+    },
+    {
+      "id": 13,
+      "label": "Map Location",
+      "name": "Map_location",
+      "description": "Physical location of a gene or DNA sequence on a specific chromosome"
+    },
+    {
+      "id": 14,
+      "label": "Gene Alias",
+      "name": "Gene_alias",
+      "description": "Alternate name or identifier used to refer to the specific gene"
+    },
+    {
+      "id": 15,
+      "label": "Target ID",
+      "name": "Target_id",
+      "description": "Unique identifier assigned by HERB"
+    },
+    {
+      "id": 16,
+      "label": "Description",
+      "name": "Description",
+      "description": "Description from HERB"
+    },
+    {
+      "id": 17,
+      "label": "Type of Gene",
+      "name": "Type_of_gene",
+      "description": "Functional class of a gene based on the type of molecule "
+    },
+    {
+      "id": 18,
+      "label": "TTD Target Type",
+      "name": "TTD_target_type",
+      "description": "Retrieved from HERB"
+    },
+    {
+      "id": 19,
+      "label": "Tax ID",
+      "name": "Tax_id",
+      "description": "NCBI taxonomy ID"
+    },
+    {
+      "id": 20,
+      "label": "Symmap ID",
+      "name": "Symmap_ID",
+      "description": "Unique identifier assigned by SymMap"
+    },
+    {
+      "id": 21,
+      "label": "TTD Target ID",
+      "name": "TTD_target_id",
+      "description": "Unique identifier assigned by Therapeutic Target Database (TTD)"
+    },
+    {
+      "id": 22,
+      "label": "Protein Name",
+      "name": "Protein_name",
+      "description": "Protein name from SymMap"
+    },
+    {
+      "id": 23,
+      "label": "Vega ID",
+      "name": "Vega_id",
+      "description": "Unique identifier assigned by Vertebrate Genome Annotation"
+    },
+    {
+      "id": 24,
+      "label": "OMIM ID",
+      "name": "OMIM_id",
+      "description": "Unique identifier assigned by Online Mendelian Inheritance in Man (OMIM)"
+    },
+    {
+      "id": 25,
+      "label": "Entrez ID",
+      "name": "Entrez_id",
+      "description": "Unique identifier assigned by Entrez"
+    },
+    {
+      "id": 26,
+      "label": "Ensembl ID",
+      "name": "Ensembl_id",
+      "description": "Unique identifier assigned by Ensembl "
+    }
+  ]

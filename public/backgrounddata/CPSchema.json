@@ -1,0 +1,14 @@
+[
+    {
+      "id": 1,
+      "label": "Symptom Name",
+      "name": "Symptom_name",
+      "description": "Symptom Name retrieved from Pharmacopoeia of the people's Republic of China "
+    },
+    {
+      "id": 2,
+      "label": "Node ID",
+      "name": "Node_id",
+      "description": "For internal reference only"
+    }
+  ]

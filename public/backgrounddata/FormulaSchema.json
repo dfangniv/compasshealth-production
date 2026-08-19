@@ -1,0 +1,62 @@
+[
+    {
+      "id": 1,
+      "label": "Formula Name",
+      "name": "Formula_name",
+      "description": "Name of the TCM formula"
+    },
+    {
+      "id": 2,
+      "label": "Node ID",
+      "name": "Node_id",
+      "description": "For internal reference only"
+    },
+    {
+      "id": 3,
+      "label": "Function and Indication",
+      "name": "功能与主治",
+      "description": "Function and Indication"
+    },
+    {
+      "id": 4,
+      "label": "Specification",
+      "name": "规格",
+      "description": "Specification"
+    },
+    {
+      "id": 5,
+      "label": "Appearance",
+      "name": "性状",
+      "description": "Appearance"
+    },
+    {
+      "id": 6,
+      "label": "Pinyin",
+      "name": "拼音",
+      "description": "Chinese Pinyin name of formula"
+    },
+    {
+      "id": 7,
+      "label": "Precautions",
+      "name": "注意",
+      "description": "Precautions"
+    },
+    {
+      "id": 8,
+      "label": "Prescription",
+      "name": "处方",
+      "description": "Prescription"
+    },
+    {
+      "id": 9,
+      "label": "Usage and Dosage",
+      "name": "用法与用量",
+      "description": "Usage and Dosage"
+    },
+    {
+      "id": 10,
+      "label": "Storage",
+      "name": "贮藏",
+      "description": "Storage methods"
+    }
+  ]

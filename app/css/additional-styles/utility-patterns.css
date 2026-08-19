@@ -1,0 +1,582 @@
+/* Typography */
+.h1 {
+    @apply text-4xl font-extrabold leading-tight tracking-tighter;
+}
+
+.h2 {
+    @apply text-3xl font-extrabold leading-tight tracking-tighter;
+}
+
+.h3 {
+    @apply text-3xl font-bold leading-tight;
+}
+
+.h3-data {
+    @apply text-3xl font-extrabold italic leading-tight;
+}
+
+.h3-stats{
+    font-style: normal;
+    font-weight: 400;
+    font-size: 26px;
+    line-height: 52px;
+    /* or 144% */
+
+    text-align: center;
+    letter-spacing: -0.5px;
+
+    color: #4D4D4D;
+}
+
+.h3-contact{
+    font-style: normal;
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 35px;
+    /* or 127% */
+    letter-spacing: -0.25px;
+}
+
+.h4 {
+    @apply text-2xl font-bold leading-snug tracking-tight;
+}
+
+.h5 {
+    @apply italic leading-snug tracking-tight;
+    font-size: 16px;
+}
+
+@screen md {
+    .h1 {
+        @apply text-5xl;
+    }
+
+    .h2 {
+        @apply text-4xl;
+    }
+}
+
+.ddi-info >h3{
+    @apply text-xl font-bold leading-tight;
+    color: #DDDDDD;
+}
+
+.ddi-info >p{
+    color: #FFFFfF;
+    text-align: center
+}
+
+
+/* Buttons */
+
+.btn,
+.btn-sm  {
+    @apply font-medium inline-flex items-center justify-center border border-transparent rounded leading-snug transition duration-150 ease-in-out;
+  
+}
+
+.btn-round,
+.btn-sm-round  {
+    @apply font-medium inline-flex items-center justify-center border border-transparent rounded leading-snug transition duration-150 ease-in-out;
+  
+    background-color: white;
+    color: rgb(0, 0, 0);
+    border-color: #666666;
+    border-radius: 50px;
+    padding: 14px 40px !important;
+    font-size: 18px;
+    
+    &:hover {
+      background-color: grey;
+      color: white;
+      border-color: grey;
+      cursor: pointer;
+    }
+  }
+
+.btn-round:hover .octicon {
+    color: white;
+}
+
+.octicon {
+    display: block;
+    margin: auto;
+  }
+
+.btn {
+    @apply px-8 py-3 shadow-lg;
+}
+
+.btn-sm {
+    @apply px-4 py-2 shadow;
+}
+
+/* Button styles */
+.circle-btn {
+    display: inline-block;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: white;
+    border: none;
+    cursor: pointer;
+  }
+  
+/* Hover styles */
+.circle-btn:hover {
+    background-color: grey;
+    color: white;
+}
+
+.search-result-btn-round,
+.search-result-btn-sm-round  {
+    @apply font-medium inline-flex items-center justify-center border border-transparent rounded leading-snug transition duration-150 ease-in-out;
+  
+    background-color: #93CAE1;
+    color: rgb(0, 0, 0);
+    border-color: #93CAE1;
+    border-radius: 80px;
+    padding: 6px 30px !important;
+    font-size: 18px;
+    opacity: 85%;
+    
+    &:hover {
+      background-color: #EA7070;
+      color: white;
+      border-color: #EA7070;
+      cursor: pointer;
+    }
+  }
+
+.search-result-btn-round:hover .octicon {
+    color: white;
+}
+
+
+.offcan-button {
+    position: absolute;
+    z-index: 1;
+    top:  4%;
+    right: 5.5vw;
+    color: white;
+    background-image: linear-gradient(to right, #1bc4d4, #0d6efd);
+    border: none;
+    border-radius: 5px;
+    font-weight: 500;
+    font-size: 1rem;
+    padding: 0.625rem 1.25rem;
+    margin-right: 0.5rem;
+    margin-bottom: 0.5rem;
+    cursor: pointer;
+    transition: background-image 0.2s ease-in-out;
+}
+
+.offcan-button:hover {
+    background-image: linear-gradient(to bottom left, #1bc4d4, #0d6efd);
+}
+
+.offcan-button:focus {
+    outline: none;
+    box-shadow: 0 0 0 0.25rem rgba(27, 196, 212, 0.3);
+}
+
+.offcan-button:focus:not(:focus-visible) {
+    box-shadow: none;
+}
+
+.offcan-button:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 0.25rem rgba(27, 196, 212, 0.3);
+}
+
+.offcan-button:active {
+    background-image: linear-gradient(to bottom left, #1bc4d4, #0d6efd);
+    transform: translateY(1px);
+}
+
+.show-all-records-table-btn{
+    position: absolute;
+    top: 3rem;
+    right:3rem;
+    z-index: 100;
+}
+
+/* Forms */
+.form-input,
+.form-textarea,
+.form-multiselect,
+.form-select,
+.form-checkbox,
+.form-radio {
+    @apply bg-white border border-gray-300 focus:border-gray-500;
+}
+
+.form-input,
+.form-textarea,
+.form-multiselect,
+.form-select,
+.form-checkbox {
+    @apply rounded;
+}
+
+.form-input,
+.form-textarea,
+.form-multiselect,
+.form-select {
+    @apply py-3 px-4;
+}
+
+.form-input,
+.form-textarea {
+    @apply placeholder-gray-500;
+}
+
+.form-select {
+    @apply pr-10;
+}
+
+.form-checkbox,
+.form-radio {
+    @apply text-gray-800 rounded-sm;
+}
+
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    grid-gap: 30px;
+  }
+
+.card {
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+.clickable:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+}
+  
+.card-image {
+    width: 100%;
+    height: 0;
+    padding-bottom: 100%;
+    position: relative;
+}
+
+.card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: 10px;
+    box-sizing: border-box;
+    border-radius: 20px;
+}
+
+.card-content {
+    padding: 8px;
+}
+
+.card-content >h3 {
+    font-size: 18px;
+    text-align: center;
+}
+
+.card-content > p {
+    font-size: 14px;
+    text-align: center;
+  }
+
+.wide-width{
+    max-width: 70vw;
+    justify-content: center;
+}
+
+.contact-width{
+    max-width: 1400px;
+}
+
+.blue-example-card {
+    background-color: #002A68;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.blue-example-card-content {
+    padding: 10px;
+}
+
+.blue-example-card-content >h3{
+    font-size: 14px;
+    color: white;
+    text-align: center;
+}
+
+.blue-example-card-content >p{
+    font-size: 12px;
+    color: white;
+    text-align: center;
+}
+
+.green-example-card {
+    background-color: #D1E7DD;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.green-example-card-content {
+    padding: 10px;
+}
+
+.green-example-card-content >h3{
+    font-size: 18px;
+    color: #0F5132;
+    text-align: center;
+}
+
+.green-example-card-content >p{
+    font-size: 14px;
+    color: #0F5132;
+    text-align: center;
+}
+
+.white-node-info-card {
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    height: 85vh;
+    overflow-x: hidden;
+    overflow-y: scroll;
+}
+
+.white-node-info-card-content {
+    padding: 10px;
+}
+
+.white-node-info-card-content >h1{
+    @apply font-bold 
+}
+.white-node-info-card-content >h1{
+    font-size: 48px;
+    color: #002A68;
+    text-align: center;
+}
+
+.white-node-info-card-content >h3{
+    font-size: 18px;
+    color: black;
+    text-align: center;
+}
+
+.white-node-info-card-content >h5{
+    font-size: 16px;
+    color: black;
+    text-align: center;
+}
+
+.white-node-info-card-content >div{
+    font-size: 20px;
+    color: black;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.white-all-records-card {
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    height: 85vh;
+    width: 55vw;
+    overflow-x: hidden;
+    overflow-y: scroll;
+}
+
+.grey-card {
+    background-color: #D9D9D9;
+    border-radius: 10px;
+    height: 78vh;
+    overflow-x: hidden;
+    overflow-y: auto;
+    padding-top: 3%;
+    padding-left: 3%;
+    padding-right: 3%;
+}
+
+
+.disclaimer{
+    position: absolute;
+    z-index: 100;
+    bottom: 1%;
+    width: 55vw;
+}
+
+
+.gray-card-background {
+    background-color: #E6E6E6;
+    border-radius: 10px;
+    overflow: hidden;
+    width: 1150px;
+    height: 700px;
+}
+
+
+.overview-bottom-text{
+    position: absolute;
+    z-index: 50;
+    bottom: 3%;
+    left: 3.5vw;
+  }
+  
+.overview-bottom-text h6{
+    color: white;
+}
+
+.distance-bottom-text{
+    position: absolute;
+    z-index: 100;
+    top: 85%;
+    left: 3.5vw;
+  }
+  
+.distance-bottom-text h6{
+    color: white;
+    font-size: x-small;
+}
+
+.overview-bottom-btns{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    z-index: 100;
+    bottom: 3%;
+    right: 3.5vw;
+}
+
+.overview{
+    z-index: -1;
+}
+
+.overview-legend{
+    position: absolute;
+    z-index: 100;
+    top: 20%;
+    left: 3.5vw;
+}
+
+.kg-legend{
+    position: absolute;
+    z-index: 50;
+    top: 12%;
+    left: 3.5vw;
+}
+
+.ddi-legend{
+    position: absolute;
+    z-index: 100;
+    top: 35%;
+    left: 16vw;
+}
+
+.distance-legend{
+    position: absolute;
+    z-index: 100;
+    top: 4%;
+    left: 3.5vw;
+}
+
+.search-result-container {
+    overflow-x: hidden;
+    overflow-y: scroll;
+    max-height: 60vh;
+}
+
+.schema-table{
+    overflow-x: hidden;
+    overflow-y: scroll;
+    max-height: 35rem;
+    width: 40vw;
+}
+
+.kg-search-result-container {
+    overflow-x: hidden;
+    overflow-y: scroll;
+    max-height: 70vh;
+}
+
+.graph-container {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    height: 500px;
+  }
+  
+  .graph-container .kg-graph {
+    overflow: hidden;
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 100;
+    max-width: 1152px;
+    max-height: 972px;
+  }
+
+  .page-item {
+    display: inline-block;
+    margin-right: 0.5rem;
+  }
+  
+  .page-link {
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.25rem;
+    color: #007bff;
+    background-color: #fff;
+    border: 1px solid #dee2e6;
+  }
+  
+  .page-link:hover {
+    color: #0056b3;
+    background-color: #e9ecef;
+    border-color: #dee2e6;
+  }
+  
+  .active .page-link {
+    z-index: 1;
+    color: #fff;
+    background-color: #007bff;
+    border-color: #007bff;
+  }
+  
+  .disabled .page-link {
+    color: #6c757d;
+    pointer-events: none;
+    background-color: #fff;
+    border-color: #dee2e6;
+  }
+
+  .all-records{
+    position: absolute;
+    z-index: 100;
+    top: 3.5%;
+    left: 1vw;
+  }
+
+
+.dsource >h5{
+    font-size: 1.2rem;
+    line-height: 1.5rem;
+}
+
+.schema-text{
+    padding-bottom: 4.5%;
+}
+
+.source-text{
+    font-size: 20px;
+}

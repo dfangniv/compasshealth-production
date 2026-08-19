@@ -1,0 +1,170 @@
+[
+    {
+      "id": 1,
+      "label": "Herb English Name",
+      "name": "Herb_en_name",
+      "description": "English name of herb"
+    },
+    {
+      "id": 2,
+      "label": "Herb Latin Name",
+      "name": "Herb_latin_name",
+      "description": "Latin name of herb"
+    },
+    {
+      "id": 3,
+      "label": "Herb Chinese Name",
+      "name": "Herb_cn_name",
+      "description": "Chinese name of herb"
+    },
+    {
+      "id": 4,
+      "label": "Herb Pinyin Name",
+      "name": "Herb_pinyin_name",
+      "description": "Chinese pinyin name of herb"
+    },
+    {
+      "id": 5,
+      "label": "Meridians",
+      "name": "Meridians",
+      "description": "The meridians description of the herb"
+    },
+    {
+      "id": 6,
+      "label": "Use Part",
+      "name": "UsePart",
+      "description": "The part of the herb to be used in medicine"
+    },
+    {
+      "id": 7,
+      "label": "Properties",
+      "name": "Properties",
+      "description": "The properties description of the herb"
+    },
+    {
+      "id": 8,
+      "label": "Indication",
+      "name": "Indication",
+      "description": "The indication description of the herb"
+    },
+    {
+      "id": 9,
+      "label": "Function",
+      "name": "Function",
+      "description": "The function description of the herb"
+    },
+    {
+      "id": 10,
+      "label": "Herb ID",
+      "name": "Herb_ID",
+      "description": "Unique identifier assigned by HERB"
+    },
+    {
+      "id": 11,
+      "label": "Symmap ID",
+      "name": "Symmap_ID",
+      "description": "Unique identifier assigned by SymMap"
+    },
+    {
+      "id": 12,
+      "label": "Clinical Manifestations",
+      "name": "Clinical_manifestations",
+      "description": "The clinical manifestations of the herb"
+    },
+    {
+      "id": 13,
+      "label": "TCMID ID",
+      "name": "TCMID_id",
+      "description": "The cross reference of the herb in TCMID"
+    },
+    {
+      "id": 14,
+      "label": "TCMSP ID",
+      "name": "TCMSP_id",
+      "description": "The cross reference of the herb id in TCM-ID"
+    },
+    {
+      "id": 15,
+      "label": "Toxicity",
+      "name": "Toxicity",
+      "description": "The toxicity of the herb"
+    },
+    {
+      "id": 16,
+      "label": "HERBDB ID",
+      "name": "HERBDB_ID",
+      "description": "Unique identifier assigned by HERB"
+    },
+    {
+      "id": 17,
+      "label": "Node ID",
+      "name": "Node_id",
+      "description": "For internal reference only"
+    },
+    {
+      "id": 18,
+      "label": "TCM ID",
+      "name": "TCM_ID_id",
+      "description": "Unique identifier assigned by Traditional Chinese Medicine Information Database"
+    },
+    {
+      "id": 19,
+      "label": "Therapeutic Class (CN)",
+      "name": "Therapeutic_cn_class",
+      "description": "Therapeutic Class in Chinese"
+    },
+    {
+      "id": 20,
+      "label": "Therapeutic Class (EN)",
+      "name": "Therapeutic_en_class",
+      "description": "Therapeutic Class in English"
+    },
+    {
+      "id": 21,
+      "label": "Taste and Nature",
+      "name": "性味",
+      "description": "Taste and Nature"
+    },
+    {
+      "id": 22,
+      "label": "Meridian Tropism",
+      "name": "归经",
+      "description": "Meridian Tropism"
+    },
+    {
+      "id": 23,
+      "label": "Precautions",
+      "name": "注意",
+      "description": "Precautions"
+    },
+    {
+      "id": 24,
+      "label": "Function and Indication",
+      "name": "功能与主治",
+      "description": "Function and Indication"
+    },
+    {
+      "id": 25,
+      "label": "Usage and Dosage",
+      "name": "用法与用量",
+      "description": "Usage and Dosage"
+    },
+    {
+      "id": 26,
+      "label": "Storage",
+      "name": "贮藏",
+      "description": "Storage methods"
+    },
+    {
+      "id": 27,
+      "label": "Description",
+      "name": "药材描述",
+      "description": "Description"
+    },
+    {
+      "id": 28,
+      "label": "Appearance",
+      "name": "性状",
+      "description": "Appearance"
+    }
+  ]

@@ -1,0 +1,7 @@
+{
+    "Label": "negative",
+    "Severity": "Unknown",
+    "Description": "The risk or severity of adverse effects can be increased when #Drug1 is combined with #Drug2.",
+    "predicted_label": "0.9924561977386476",
+    "References": "Therapeutics Data Commons"
+}
