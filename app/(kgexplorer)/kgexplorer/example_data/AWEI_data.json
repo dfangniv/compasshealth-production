@@ -1,0 +1,1955 @@
+{
+    "nodes": [
+        {
+            "label": "Herb",
+            "id": 137573,
+            "Herb_ID": "HERB000029",
+            "Indication": "Concretion and conglomeration, lump glomus, worm accumulation, meat-type food accumulation, cold pain in heart and abdomen, malaria, dysentery.",
+            "Top_10_Symptom": "头痛头晕,麻痹瘙痒,小儿秋季腹泻,脾虚泄泻,白痢,便泻,便溏,便塘,大便溏泻,大便稀溏",
+            "Properties": "Warm; Pungent; Bitter",
+            "药材描述": "本品为伞形科植物新疆阿魏Ferula sinkiangensis K.M.Shen 或阜康阿魏Ferula fukanensis K.M.Shen 的树脂。春末夏初盛花期至初果期，分次由茎上部往下斜割，收集渗出的乳状树脂，阴干。",
+            "Top_10_Distance": "-0.4707516703599066,-0.4707516703599066,-0.4702876097388201,-0.4702876097388201,-0.4702876097388201,-0.4702876097388201,-0.4702876097388201,-0.4702876097388201,-0.4702876097388201,-0.4702876097388201",
+            "Herb_en_name": "Asafetida Giantfennel Resin",
+            "Function": "To transform concretion and disperse accumulation, kill worms, interrupt malaria.",
+            "Therapeutic_cn_class": "消食",
+            "Node_id": "n1441",
+            "TCM_ID_id": "4866",
+            "Therapeutic_en_class": "Food digestion",
+            "UsePart": "balsam",
+            "性状": "本品呈不规则的块状和脂膏状。颜色深浅不一，表面蜡黄色至棕黄色。块状者体轻，质地似蜡，断面稍有孔隙；新鲜切面颜色较浅，放置后色渐深。脂膏状者黏稠，灰白色。具强烈而持久的蒜样特异臭气，味辛辣，嚼之有灼烧感。",
+            "Meridians": "Spleen; Stomach; Liver",
+            "鉴别": "（1）取本品粉末0.2g，置25ml量瓶中，加无水乙醇适量，超声处理10分钟，加无水乙醇稀释至刻度，摇匀，滤过，取滤液0.2ml，置50ml量瓶中，加无水乙醇至刻度，摇匀。照紫外-可见分光光度法（通则0401）测定。在323nm的波长处应有最大吸收。（2）取本品粉末0.5g，加稀盐酸20ml，超声处理10分钟，取上清液（必要时离心）用乙醚（40ml、20ml）振摇提取2次，合并乙醍液，挥干，残渣加无水乙醇1ml使溶解，作为供试品溶液。另取阿魏酸对照品，加乙醇-5%冰醋酸（1:4）的混合溶液，制成每lml含1mg的溶液，作为对照品溶液。照薄层色谱法（通则0502）试验，吸取上述两种溶液各2μl，分别点于同一硅胶G薄层板上，以环己烷-二氯甲烷-冰醋酸（8:8:1）为展开剂，展开，取出，晾干，喷以1%三氯化铁乙醇溶液-1%铁氰化钾溶液（1：1）混合溶液（临用配制）。供试品色谱中，在与对照品色谱相应的位置上，显相同颜色的斑点。",
+            "性味": "苦、辛，温",
+            "功能与主治": "消积，化癥，散痞，杀虫。用于肉食积滞，瘀血癥瘕，腹中痞块，虫积腹痛。",
+            "Herb_latin_name": "Ferula assafoetida",
+            "Herb_pinyin_name": "A WEI",
+            "注意": "孕妇禁用。",
+            "贮藏": "密闭，置阴凉干燥处。",
+            "归经": "归脾、胃经",
+            "Symmap_ID": "SMHB00597",
+            "用法与用量": "1～1.5g，多入丸散和外用膏药。",
+            "Herb_cn_name": "阿魏",
+            "TCMSP_id": "1",
+            "degree": 1
+        },
+        {
+            "label": "protein",
+            "id": 161156,
+            "OMIM_id": "612125",
+            "Description": "SERTA domain containing 3",
+            "Chromosome": "19",
+            "Tax_id": "9606",
+            "Gene_Name": "SERTAD3",
+            "TTD_target_type": "/",
+            "Map_location": "19q13.2",
+            "HGNC_ID": "HGNC:17931",
+            "Symmap_ID": "SMTT04158",
+            "Node_id": "n95242",
+            "Type_of_gene": "protein-coding",
+            "Ensembl_id": "ENSG00000167565",
+            "Gene_alias": "RBT1",
+            "Target_id": "HBTAR007353",
+            "degree": 0.020202020202020204
+        },
+        {
+            "label": "protein",
+            "id": 158001,
+            "OMIM_id": "147170",
+            "Description": "immunoglobulin heavy constant delta",
+            "Chromosome": "14",
+            "Tax_id": "9606",
+            "Gene_Name": "IGHD",
+            "TTD_target_type": "/",
+            "Map_location": "14q32.33",
+            "HGNC_ID": "HGNC:5480",
+            "Symmap_ID": "SMTT03978",
+            "Node_id": "n89919",
+            "Type_of_gene": "other",
+            "Ensembl_id": "ENSG00000211898",
+            "Gene_alias": "-",
+            "Target_id": "HBTAR002030",
+            "degree": 0.020202020202020204
+        },
+        {
+            "label": "protein",
+            "id": 177454,
+            "TTD_target_id": "T53585",
+            "OMIM_id": "142910",
+            "Description": "3-hydroxy-3-methylglutaryl-CoA reductase",
+            "Entrez_id": "Entrez-3156",
+            "Chromosome": "5",
+            "Tax_id": "9606",
+            "Gene_Name": "HMGCR",
+            "PDB_ID": "2R4F, 2Q6B, 1HWI, 1DQ9, 1HW9, 3CD5, 3CDB, 3BGL, 3CCW, 3CD0, 1HWJ, 3CCT, 1HWK, 1HWL, 1DQA, 3CD7, 2Q1L, 3CDA, 1HW8, 2Q6C, 3CCZ, 1DQ8",
+            "GenBank_Protein_ID": "306865",
+            "Name": "3-hydroxy-3-methylglutaryl-coenzyme A reductase",
+            "UniProt_ID": "P04035",
+            "Uniprot_Title": "HMDH_HUMAN",
+            "TTD_target_type": "Successful target",
+            "GenBank_Gene_ID": "M11058",
+            "Map_location": "5q13.3",
+            "HGNC_ID": "HGNC:5006",
+            "Symmap_ID": "SMTT01567",
+            "Node_id": "Entrez-3156",
+            "Type_of_gene": "protein-coding",
+            "GenAtlas_ID": "HMGCR",
+            "Ensembl_id": "ENSG00000113161",
+            "Gene_alias": "LDLCQ3",
+            "Target_id": "HBTAR001846",
+            "Species": "Humans",
+            "degree": 0.030303030303030304
+        },
+        {
+            "label": "TCM_symptom",
+            "id": 140843,
+            "Type": "Ontological terms",
+            "TCM_symptom_name": "腹中痞块",
+            "Node_id": "SMTS02232",
+            "Symptom_pinYin": "Fu Zhong Pi Kuai",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "TCM_symptom",
+            "id": 181601,
+            "Type": "Synonymous terms",
+            "TCM_symptom_name": "癥块",
+            "Node_id": "SMTS01649",
+            "Symptom_property": "瘀血阻滞",
+            "Symptom_pinYin": "Zheng Kuai",
+            "Symptom_locus": "肝",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "TCM_symptom",
+            "id": 181599,
+            "Type": "Ontological terms",
+            "TCM_symptom_name": "癥瘕腹痛",
+            "Node_id": "SMTS01647",
+            "Symptom_property": "瘀血阻滞",
+            "Symptom_pinYin": "Zheng Jia Fu Tong",
+            "Symptom_locus": "肝",
+            "Top_10_Herb": "南瓜子,地肤子,绵马贯众,蛇胆汁,白茅根,伊贝母,两头尖,买麻藤,无患子皮,附片",
+            "Top_10_Distance": "-0.4828172465081576,-0.4828172465081576,-0.4828172465081576,-0.4828172465081576,-0.4828172465081576,-0.4828172465081576,-0.4828172465081576,-0.4828172465081576,-0.4828172465081576,-0.4828172465081576",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "TCM_symptom",
+            "id": 181598,
+            "Type": "Ontological terms",
+            "TCM_symptom_name": "癥瘕",
+            "Node_id": "SMTS01646",
+            "Symptom_property": "瘀血阻滞",
+            "Symptom_pinYin": "Zheng Jia",
+            "Symptom_locus": "肝",
+            "Top_10_Herb": "买麻藤,芒硝,瓜蒂,龙胆,蛇胆汁,马钱子粉,商陆,伊贝母,苦玄参,瓜蒌",
+            "Top_10_Distance": "-0.462027330683479,-0.4600782760749154,-0.4578978268552894,-0.4568298517273094,-0.4568298517273094,-0.4568298517273094,-0.4568298517273094,-0.4568298517273094,-0.4553588671170727,-0.4534296318494414",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "TCM_symptom",
+            "id": 181597,
+            "Type": "Synonymous terms",
+            "TCM_symptom_name": "癥积",
+            "Node_id": "SMTS01645",
+            "Symptom_property": "瘀血阻滞",
+            "Symptom_pinYin": "Zheng Ji",
+            "Symptom_locus": "肝",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "TCM_symptom",
+            "id": 181562,
+            "Type": "Synonymous terms",
+            "Symptom_definition": "瘀血阻络，主要症状自觉腹部胀满不适，治法活血通络，逐瘀泻热。",
+            "TCM_symptom_name": "瘀血阻络",
+            "Node_id": "SMTS01610",
+            "Symptom_pinYin": "Yu Xie Zu Luo",
+            "degree": 0.04040404040404041
+        },
+        {
+            "label": "TCM_symptom",
+            "id": 181560,
+            "Type": "Synonymous terms",
+            "TCM_symptom_name": "瘀血不尽",
+            "Node_id": "SMTS01608",
+            "Symptom_property": "血瘀",
+            "Symptom_pinYin": "Yu Xie Bu Jin",
+            "degree": 0.04040404040404041
+        },
+        {
+            "label": "TCM_symptom",
+            "id": 181538,
+            "Type": "Synonymous terms",
+            "TCM_symptom_name": "隐痛",
+            "Node_id": "SMTS01586",
+            "Symptom_pinYin": "Yin Tong",
+            "Top_10_Herb": "蛇胆汁,商陆,绵马贯众,两头尖,地肤子,附片,无患子皮,无患子,白茅根,龙胆",
+            "Top_10_Distance": "-0.4828172465081576,-0.4828172465081576,-0.4828172465081576,-0.4828172465081576,-0.4828172465081576,-0.4828172465081576,-0.4828172465081576,-0.4828172465081576,-0.4828172465081576,-0.4828172465081576",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "TCM_symptom",
+            "id": 181360,
+            "Type": "Ontological terms",
+            "TCM_symptom_name": "胸胁胀满",
+            "Node_id": "SMTS01408",
+            "Symptom_property": "肝气郁滞",
+            "Symptom_pinYin": "Xiong Xie Zhang Man",
+            "Symptom_locus": "心肺",
+            "Top_10_Herb": "豆豉姜,芒硝,马钱子粉,竹茹,瓜蒂,扁豆花,附片,白毛藤,无患子皮,龙胆",
+            "Top_10_Distance": "-0.462027330683479,-0.4600782760749154,-0.4600782760749154,-0.4584540639011125,-0.4580758227099528,-0.4568298517273094,-0.4568298517273094,-0.4568298517273094,-0.4568298517273094,-0.4568298517273094",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "TCM_symptom",
+            "id": 180177,
+            "Type": "Synonymous terms",
+            "TCM_symptom_name": "胁下痞块",
+            "Node_id": "SMTS01317",
+            "Symptom_property": "淤血阻滞",
+            "Symptom_pinYin": "Xie Xia Pi Kuai",
+            "Symptom_locus": "心肺",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "TCM_symptom",
+            "id": 180158,
+            "Type": "Synonymous terms",
+            "TCM_symptom_name": "小腹两侧胀痛",
+            "Node_id": "SMTS01298",
+            "Symptom_property": "肝气郁滞",
+            "Symptom_pinYin": "Xiao Fu Liang Ce Zhang Tong",
+            "Symptom_locus": "子宫",
+            "Top_10_Herb": "豆豉姜,马钱子粉,芒硝,竹茹,瓜蒂,伊贝母,蛇胆汁,附片,买麻藤,两头尖",
+            "Top_10_Distance": "-0.462027330683479,-0.4600782760749154,-0.4600782760749154,-0.4584540639011125,-0.4580758227099528,-0.4568298517273094,-0.4568298517273094,-0.4568298517273094,-0.4568298517273094,-0.4568298517273094",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "TCM_symptom",
+            "id": 180718,
+            "Type": "Synonymous terms",
+            "TCM_symptom_name": "食滞化热",
+            "Node_id": "SMTS00999",
+            "Symptom_property": "脾虚",
+            "Symptom_pinYin": "Shi Zhi Hua Re",
+            "Symptom_locus": "脾胃",
+            "Top_10_Herb": "无患子皮,龙胆,伊贝母,绵马贯众,蛇胆汁,两头尖,商陆,附片,白茅根,猴枣",
+            "Top_10_Distance": "-0.4828172465081576,-0.4828172465081576,-0.4828172465081576,-0.4828172465081576,-0.4828172465081576,-0.4828172465081576,-0.4828172465081576,-0.4828172465081576,-0.4828172465081576,-0.4828172465081576",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "TCM_symptom",
+            "id": 180702,
+            "Type": "Synonymous terms",
+            "TCM_symptom_name": "时有隐痛",
+            "Node_id": "SMTS00983",
+            "Symptom_property": "肝经失养",
+            "Symptom_pinYin": "Shi You Yin Tong",
+            "Top_10_Herb": "附片,绵马贯众,蛇胆汁,无患子皮,无患子,商陆,土牛膝,白茅根,两头尖,龙胆",
+            "Top_10_Distance": "-0.4828172465081576,-0.4828172465081576,-0.4828172465081576,-0.4828172465081576,-0.4828172465081576,-0.4828172465081576,-0.4828172465081576,-0.4828172465081576,-0.4828172465081576,-0.4828172465081576",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "TCM_symptom",
+            "id": 180519,
+            "Type": "Synonymous terms",
+            "TCM_symptom_name": "脐腹胀痛",
+            "Node_id": "SMTS00800",
+            "Symptom_property": "肝气郁滞",
+            "Symptom_pinYin": "Qi Fu Zhang Tong",
+            "Symptom_locus": "脾胃",
+            "Top_10_Herb": "豆豉姜,马钱子粉,芒硝,竹茹,瓜蒂,白毛藤,蛇胆汁,两头尖,绵马贯众,络石藤",
+            "Top_10_Distance": "-0.462027330683479,-0.4600782760749154,-0.4600782760749154,-0.4584540639011125,-0.4580758227099528,-0.4568298517273094,-0.4568298517273094,-0.4568298517273094,-0.4568298517273094,-0.4568298517273094",
+            "degree": 0.020202020202020204
+        },
+        {
+            "label": "TCM_symptom",
+            "id": 138514,
+            "Type": "Synonymous terms",
+            "TCM_symptom_name": "腹有癥块",
+            "Node_id": "SMTS00291",
+            "Symptom_property": "血瘀",
+            "Symptom_pinYin": "Fu You Zheng Kuai",
+            "degree": 0.04040404040404041
+        },
+        {
+            "label": "TCM_symptom",
+            "id": 138512,
+            "Type": "Synonymous terms",
+            "TCM_symptom_name": "腹痛绵绵",
+            "Node_id": "SMTS00289",
+            "Symptom_property": "气虚",
+            "Symptom_pinYin": "Fu Tong Mian Mian",
+            "Symptom_locus": "胃",
+            "Top_10_Herb": "白茅根,商陆,土牛膝,蛇胆汁,龙胆,绵马贯众,南瓜子,地肤子,买麻藤,两头尖",
+            "Top_10_Distance": "-0.4828172465081576,-0.4828172465081576,-0.4828172465081576,-0.4828172465081576,-0.4828172465081576,-0.4828172465081576,-0.4828172465081576,-0.4828172465081576,-0.4828172465081576,-0.4828172465081576",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "TCM_symptom",
+            "id": 138511,
+            "Type": "Ontological terms",
+            "Symptom_definition": "腹痛（abdominal pain）是临床常见的症状，也是促使患者就诊的原因。腹痛多由腹内组织或器官受到某种强烈刺激或损伤所致，也可由胸部疾病及全身性疾病所致。此外，腹痛又是一种主观感觉，腹痛的性质和强度，不仅受病变情况和刺激程度影响，而且受神经和心理等因素的影响。即患者对疼痛刺激的敏感性存在差异，相同病变的刺激在不同的患者或同一患者的不同时期引起的腹痛在性质、强度及持续时间上有所不同。",
+            "TCM_symptom_name": "腹痛",
+            "Node_id": "SMTS00288",
+            "Symptom_property": "血虚",
+            "Symptom_pinYin": "Fu Tong",
+            "Symptom_locus": "胃",
+            "Top_10_Herb": "地肤子,南瓜子,伊贝母,买麻藤,附片,蛇胆汁,龙胆,两头尖,无患子皮,无患子",
+            "Top_10_Distance": "-0.4828172465081576,-0.4828172465081576,-0.4828172465081576,-0.4828172465081576,-0.4828172465081576,-0.4828172465081576,-0.4828172465081576,-0.4828172465081576,-0.4828172465081576,-0.4828172465081576",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "TCM_symptom",
+            "id": 138507,
+            "Type": "Synonymous terms",
+            "TCM_symptom_name": "腹部隐痛",
+            "Node_id": "SMTS00284",
+            "Symptom_property": "气虚",
+            "Symptom_pinYin": "Fu Bu Yin Tong",
+            "Symptom_locus": "胃肠",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "TCM_symptom",
+            "id": 138506,
+            "Type": "Synonymous terms",
+            "TCM_symptom_name": "腹部不适",
+            "Node_id": "SMTS00283",
+            "Symptom_property": "气滞",
+            "Symptom_pinYin": "Fu Bu Bu Shi",
+            "Symptom_locus": "胃肠",
+            "degree": 0.030303030303030304
+        },
+        {
+            "label": "TCM_symptom",
+            "id": 138504,
+            "Type": "Synonymous terms",
+            "TCM_symptom_name": "妇女癥瘕",
+            "Node_id": "SMTS00281",
+            "Symptom_property": "血瘀",
+            "Symptom_pinYin": "Fu Nv Zheng Jia",
+            "Symptom_locus": "子宫",
+            "degree": 0.04040404040404041
+        },
+        {
+            "label": "Syndrome",
+            "id": 179853,
+            "Syndrome_definition": "是指由于饮食不节，损伤脾胃而出现的证候。",
+            "Syndrome_English": "food stagnation",
+            "Syndrome_PinYin": "Shi Ji",
+            "Node_id": "SMSY00226",
+            "Syndrome_name": "食积",
+            "degree": 0.020202020202020204
+        },
+        {
+            "label": "Syndrome",
+            "id": 179851,
+            "Syndrome_definition": "外风挟痰为患，或肝风痰浊内扰，以咳吐泡沫痰涎，胸闷，眩晕，头目胀痛；或喉中痰鸣，肢体麻木，口眼喎斜，苔白腻，脉弦滑等为常见症的证候。",
+            "Syndrome_English": "wind-phlegm",
+            "Syndrome_PinYin": "Feng Tan",
+            "Node_id": "SMSY00224",
+            "Syndrome_name": "风痰",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Syndrome",
+            "id": 179827,
+            "Syndrome_definition": "血瘀证是指瘀血内阻，以疼痛、肿块、出血、瘀血色脉征为主要表现的证。",
+            "Syndrome_English": "stasis of blood",
+            "Syndrome_PinYin": "Xie Yu",
+            "Node_id": "SMSY00200",
+            "Syndrome_name": "血瘀",
+            "degree": 0.050505050505050504
+        },
+        {
+            "label": "Syndrome",
+            "id": 179822,
+            "Syndrome_definition": "虫积肠道证是指蛔虫等寄居肠道，阻滞气机，噬耗营养，以腹痛、面黄体瘦、大便排虫及气滞症状为主要表现的证。",
+            "Syndrome_English": "abdominal pain due to parasitic infestation",
+            "Syndrome_PinYin": "Chong Ji",
+            "Node_id": "SMSY00195",
+            "Syndrome_name": "虫积",
+            "degree": 0.020202020202020204
+        },
+        {
+            "label": "Syndrome",
+            "id": 179760,
+            "Syndrome_definition": "是指由于饮食不节，损伤脾胃而出现的证候。",
+            "Syndrome_English": "retention of meat and food in the stomach",
+            "Syndrome_PinYin": "Rou Shi Ji Zhi",
+            "Node_id": "SMSY00133",
+            "Syndrome_name": "肉食积滞",
+            "degree": 0.020202020202020204
+        },
+        {
+            "label": "Syndrome",
+            "id": 179749,
+            "Syndrome_definition": "血瘀证是指瘀血内阻，以疼痛、肿块、出血、瘀血色脉征为主要表现的证。",
+            "Syndrome_English": "Stagnation",
+            "Syndrome_PinYin": "Yu Zu",
+            "Node_id": "SMSY00122",
+            "Syndrome_name": "瘀阻",
+            "degree": 0.050505050505050504
+        },
+        {
+            "label": "Syndrome",
+            "id": 179747,
+            "Syndrome_definition": "血瘀证是指瘀血内阻，以疼痛、肿块、出血、瘀血色脉征为主要表现的证。",
+            "Syndrome_English": "stagnant blood",
+            "Syndrome_PinYin": "Yu Xie",
+            "Node_id": "SMSY00120",
+            "Syndrome_name": "瘀血",
+            "degree": 0.050505050505050504
+        },
+        {
+            "label": "Syndrome",
+            "id": 179737,
+            "Syndrome_definition": "是指因嗜酒无度，过食肥甘厚味，损伤脾胃，以致健运失司，水湿内停，积聚生痰，痰阻中焦，清阳不升，头窍失养所表现出来的眩晕，头重昏蒙，舌苔白腻，脉濡滑的一类病证。",
+            "Syndrome_English": "retention of phlegm",
+            "Syndrome_PinYin": "Tan Zu",
+            "Node_id": "SMSY00110",
+            "Syndrome_name": "痰阻",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Formula",
+            "id": 62756,
+            "贮藏": "密闭，置阴凉干燥处。",
+            "性状": "本品为摊于布上的黑膏药。",
+            "用法与用量": "外用，加温软化，贴于脐上或患处。",
+            "Formula_name": "阿魏化痞膏",
+            "Node_id": "n121596",
+            "功能与主治": "化痞消积。用于气滞血凝，癥瘕痞块，脘腹疼痛，胸胁胀满。",
+            "规格": "每张净重 （1）6g （2）12g",
+            "注意": "孕妇禁用。",
+            "拼音": "Awei Huapi Gao",
+            "处方": "香附20g 厚朴20g三棱20g 莪术20g当归20g 生草乌20g生川乌20g 大蒜20g使君子20g 白芷20g穿山甲20g 木鳖子20g蜣螂20g 胡黄连20g大黄20g 蓖麻子20g乳香3g 没药3g芦荟3g 血竭3g雄黄15g 肉桂15g樟脑15g 阿魏20g",
+            "degree": 0.050505050505050504
+        },
+        {
+            "label": "Formula",
+            "id": 62590,
+            "贮藏": "密闭，置阴凉处。",
+            "性状": "本品为微红色的片状橡胶膏；气芳香。",
+            "用法与用量": "贴患处。",
+            "Formula_name": "安阳精制膏",
+            "Node_id": "n121430",
+            "功能与主治": "消积化癥，逐瘀止痛，舒筋活血，追风散寒。用于癥瘕积聚，风寒湿痹，胃寒疼痛，手足麻木。",
+            "规格": "8cm×9.5cm",
+            "注意": "用于癥瘕积聚时，患者忌食不易消化的食物。",
+            "拼音": "Anyang Jingzhi Gao",
+            "处方": "生川乌24g 生草乌24g乌药24g 白蔹24g白芷24g 白及24g木鳖子24g 木通24g木瓜24g 三棱24g莪术24g 当归24g赤芍24g 肉桂24g大黄48g 连翘48g血竭10g 阿魏10g乳香6g 没药6g儿茶6g 薄荷脑8g水杨酸甲酯8g 冰片8g",
+            "degree": 0.050505050505050504
+        },
+        {
+            "label": "Formula",
+            "id": 62358,
+            "贮藏": "密封。",
+            "性状": "本品为棕黄色片；气香，味微苦。",
+            "用法与用量": "饭前温酒送服。一次5～6片，一日2次。",
+            "Formula_name": "化癥回生片",
+            "Node_id": "n121198",
+            "功能与主治": "消癥化瘀。用于瘀血内阻所致的癥积、妇女干血痨、产后血瘀、少腹疼痛拒按。",
+            "注意": "孕妇禁用。",
+            "拼音": "Huazheng Huisheng Pian",
+            "处方": "益母草112g 红花14g花椒（炭）14g 烫水蛭14g当归28g 苏木14g醋三棱14g 两头尖14g川芎14g 降香14g醋香附14g 人参42g高良姜14g 姜黄8.4g没药（醋炙）14g 炒苦杏仁21g大黄56g 人工麝香14g盐小茴香21g 桃仁21g五灵脂（醋炙）14g 虻虫14g鳖甲胶112g 丁香21g醋延胡索14g 白芍28g蒲黄炭14g 乳香（醋炙）14g干漆（煅）14g 制吴茱萸14g阿魏14g 肉桂14g醋艾炭14g 熟地黄28g紫苏子14g",
+            "degree": 0.050505050505050504
+        },
+        {
+            "label": "Formula",
+            "id": 46263,
+            "贮藏": "密闭，防潮。",
+            "性状": "本品为棕褐色至黑褐色的水丸；有蒜样臭气，味辛、微苦。",
+            "用法与用量": "口服。一次3~6g，—日3次；外用，研末以麻油调敷患处。",
+            "Formula_name": "七味榼藤子丸",
+            "Node_id": "n120937",
+            "功能与主治": "祛暑，和中，解痉止痛。用于吐泻腹痛，胸闷，胁痛，头痛发热。",
+            "规格": "每袋装3g",
+            "拼音": "Qiwei Ketengzi Wan",
+            "处方": "榼藤子仁（炒）220g 毛叶巴豆茎及叶220g阿魏3g 胡椒13g蔓荆子66g 蔓荆子叶154g黑种草子220g 墨旱莲220g",
+            "degree": 0.050505050505050504
+        },
+        {
+            "label": "Formula",
+            "id": 63462,
+            "贮藏": "密封。",
+            "性状": "本品为硬胶囊，内容物为褐色至红褐色的粉末；气特异，味淡。",
+            "用法与用量": "口服。一次2~4粒，一日3次。",
+            "Formula_name": "草香胃康胶囊",
+            "Node_id": "n121756",
+            "功能与主治": "泄肝和胃，行气止痛。用于肝气犯胃所致的胃痛，症见胃脘疼痛、饥后尤甚、泛吐酸水、食欲不佳、心烦易怒；胃及十二指肠球部溃疡、慢性胃炎见上述证候者。",
+            "规格": "每粒装0.5g",
+            "拼音": "Caoxiang Weikang Jiaonang",
+            "处方": "鸡内金83.3g 决明子194.4g海螵蛸83.3g 牡蛎111.1g木香27.8g 阿魏55.5g",
+            "degree": 0.050505050505050504
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 135979,
+            "Type": "Other ingredients",
+            "Symmap_ID": "SMIT27361",
+            "Ingredient_name": "Undecyl Sulfonyl Aceticacid",
+            "Node_id": "SMIT27361",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 136845,
+            "Type": "Other ingredients",
+            "Symmap_ID": "SMIT26624",
+            "Ingredient_name": "Samarcandin",
+            "Node_id": "SMIT26624",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 100940,
+            "Type": "Other ingredients",
+            "Symmap_ID": "SMIT26190",
+            "Ingredient_name": "Polyanthinin",
+            "Node_id": "SMIT26190",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 135326,
+            "Type": "Other ingredients",
+            "Symmap_ID": "SMIT25698",
+            "Ingredient_name": "Neveskone",
+            "Node_id": "SMIT25698",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 101811,
+            "Type": "Other ingredients",
+            "Symmap_ID": "SMIT24916",
+            "Ingredient_name": "Kamolonol",
+            "Node_id": "SMIT24916",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 134370,
+            "Type": "Other ingredients",
+            "Symmap_ID": "SMIT24327",
+            "Ingredient_name": "Gummosin",
+            "Node_id": "SMIT24327",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 103499,
+            "Type": "Other ingredients",
+            "Symmap_ID": "SMIT24025",
+            "Ingredient_name": "Galbanicacid",
+            "Node_id": "SMIT24025",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 103386,
+            "Type": "Other ingredients",
+            "Symmap_ID": "SMIT23910",
+            "Ingredient_name": "Farnesiferol C",
+            "Node_id": "SMIT23910",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 103385,
+            "Type": "Other ingredients",
+            "Symmap_ID": "SMIT23909",
+            "Ingredient_name": "Farnesiferol B",
+            "Node_id": "SMIT23909",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 133957,
+            "Type": "Other ingredients",
+            "Symmap_ID": "SMIT23440",
+            "Ingredient_name": "Delta(3)-Carene",
+            "Node_id": "SMIT23440",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 104673,
+            "Type": "Other ingredients",
+            "Symmap_ID": "SMIT23075",
+            "Ingredient_name": "Confertifolin",
+            "Node_id": "SMIT23075",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 104672,
+            "Type": "Other ingredients",
+            "Symmap_ID": "SMIT23074",
+            "Ingredient_name": "Conferone",
+            "Node_id": "SMIT23074",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 104671,
+            "Type": "Other ingredients",
+            "Symmap_ID": "SMIT23073",
+            "Ingredient_name": "Conferol",
+            "Node_id": "SMIT23073",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 132970,
+            "Type": "Other ingredients",
+            "Symmap_ID": "SMIT22494",
+            "Ingredient_name": "Badrakemin",
+            "Node_id": "SMIT22494",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 132933,
+            "Type": "Other ingredients",
+            "Symmap_ID": "SMIT22450",
+            "Ingredient_name": "Assafoetidnol B",
+            "Node_id": "SMIT22450",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 132932,
+            "Type": "Other ingredients",
+            "Symmap_ID": "SMIT22449",
+            "Ingredient_name": "Assafoetidnol A",
+            "Node_id": "SMIT22449",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 132931,
+            "Type": "Other ingredients",
+            "Symmap_ID": "SMIT22448",
+            "Ingredient_name": "Assafoetidin",
+            "Node_id": "SMIT22448",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 106183,
+            "Type": "Other ingredients",
+            "Symmap_ID": "SMIT20746",
+            "Ingredient_name": "21-O-Methyl Toosendanpentaol",
+            "Node_id": "SMIT20746",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 128966,
+            "Type": "Other ingredients",
+            "Symmap_ID": "SMIT15384",
+            "Ingredient_name": "Farnesiferol A",
+            "Node_id": "SMIT15384",
+            "PubChem_id": "7067262",
+            "Ingredient_formula": "C24H30O4",
+            "TCMID_id": "7730",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 121745,
+            "Ingredient_weight": "524.57",
+            "Type": "Other ingredients",
+            "Symmap_ID": "SMIT03304",
+            "Ingredient_name": "6-O-E-Feruloylajugol",
+            "Node_id": "SMIT03304",
+            "Ingredient_formula": "C25H32O12",
+            "TCMID_id": "7768",
+            "TCMSP_id": "MOL000778",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 120085,
+            "Type": "Other ingredients",
+            "Symmap_ID": "SMIT02005",
+            "Ingredient_name": "Beta-Myrcene",
+            "Node_id": "SMIT02005",
+            "PubChem_id": "31253",
+            "TCM_ID_id": "12483",
+            "TCMID_id": "24098",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 120017,
+            "Ingredient_weight": "136.236",
+            "Type": "Other ingredients",
+            "Symmap_ID": "SMIT01937",
+            "Ingredient_name": "Gamma-Terpinene",
+            "Node_id": "SMIT01937",
+            "PubChem_id": "7461",
+            "Ingredient_formula": "C10H16",
+            "CAS_id": "99-85-4",
+            "TCM_ID_id": "4182",
+            "TCMID_id": "23910",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 120006,
+            "Ingredient_weight": "136.236",
+            "Type": "Blood ingredients,Other ingredients",
+            "Symmap_ID": "SMIT01926",
+            "Ingredient_name": "Alpha-Pinene",
+            "Node_id": "SMIT01926",
+            "PubChem_id": "6654",
+            "Ingredient_formula": "C10H16",
+            "CAS_id": "2439-95-8",
+            "TCM_ID_id": "6885",
+            "TCMID_id": "23880",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 119940,
+            "Ingredient_weight": "192.23|194.18",
+            "Type": "Blood ingredients,Other ingredients,Metabolic ingredients,QC ingredients",
+            "Symmap_ID": "SMIT01860",
+            "Ingredient_name": "Ferulic Acid",
+            "Node_id": "SMIT01860",
+            "PubChem_id": "445858",
+            "Ingredient_formula": "C10H0O4|C10H10O4",
+            "CAS_id": "1135-24-6",
+            "TCM_ID_id": "4369",
+            "TCMID_id": "23696|7767",
+            "TCMSP_id": "MOL002665",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 119877,
+            "Ingredient_weight": "136.236",
+            "Type": "Blood ingredients,Other ingredients",
+            "Symmap_ID": "SMIT01797",
+            "Ingredient_name": "Beta-Pinene",
+            "Node_id": "SMIT01797",
+            "PubChem_id": "14896",
+            "Ingredient_formula": "C10H16",
+            "CAS_id": "127-91-6",
+            "TCM_ID_id": "6258",
+            "TCMID_id": "23545",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 119775,
+            "Ingredient_weight": "136.236",
+            "Type": "Other ingredients",
+            "Symmap_ID": "SMIT01695",
+            "Ingredient_name": "3-Carene",
+            "Node_id": "SMIT01695",
+            "PubChem_id": "26049",
+            "Ingredient_formula": "C10H16",
+            "CAS_id": "13466-78-9",
+            "TCM_ID_id": "8161",
+            "TCMID_id": "23284",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 119757,
+            "Ingredient_weight": "136.236",
+            "Type": "Other ingredients",
+            "Symmap_ID": "SMIT01677",
+            "Ingredient_name": "Limonene",
+            "Node_id": "SMIT01677",
+            "PubChem_id": "439250|22311",
+            "Ingredient_formula": "C10H16",
+            "CAS_id": "138-86-3|6989-27-5",
+            "TCM_ID_id": "2964",
+            "TCMID_id": "23184",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 119599,
+            "Ingredient_weight": "136.236|136.26",
+            "Type": "Blood ingredients,Other ingredients",
+            "Symmap_ID": "SMIT01519",
+            "Ingredient_name": "Myrcene",
+            "Node_id": "SMIT01519",
+            "PubChem_id": "31253",
+            "Ingredient_formula": "C10H16",
+            "CAS_id": "123-35-3",
+            "TCM_ID_id": "2480",
+            "TCMID_id": "15138",
+            "TCMSP_id": "MOL000197",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 77951,
+            "Ingredient_weight": "134.221",
+            "Type": "Blood ingredients,Other ingredients",
+            "Symmap_ID": "SMIT01367",
+            "Ingredient_name": "P-Cymene",
+            "Node_id": "SMIT01367",
+            "PubChem_id": "7463",
+            "Ingredient_formula": "C10H14",
+            "CAS_id": "99-87-6",
+            "TCM_ID_id": "2001",
+            "TCMID_id": "4549",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 77901,
+            "Ingredient_weight": "136.236",
+            "Type": "Blood ingredients,Other ingredients",
+            "Symmap_ID": "SMIT01317",
+            "Ingredient_name": "Camphene",
+            "Node_id": "SMIT01317",
+            "PubChem_id": "6616",
+            "Ingredient_formula": "C10H16",
+            "CAS_id": "79-95-5",
+            "TCM_ID_id": "6002",
+            "TCMID_id": "3045",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 120579,
+            "Ingredient_weight": "194.42",
+            "Type": "Other ingredients",
+            "Symmap_ID": "SMIT00917",
+            "Ingredient_name": "1-(1-Methyl Thiopropyl)-1-Propenyl Disulfide",
+            "Node_id": "SMIT00917",
+            "Ingredient_formula": "C7H14S3",
+            "TCMID_id": "14755",
+            "TCMSP_id": "MOL013035",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 78615,
+            "Ingredient_weight": "206.41",
+            "Type": "Other ingredients",
+            "Symmap_ID": "SMIT00449",
+            "Ingredient_name": "Β-Eudesmol",
+            "Node_id": "SMIT00449",
+            "Ingredient_formula": "C15H26O",
+            "CAS_id": "473-15-4",
+            "TCMID_id": "7513",
+            "TCMSP_id": "MOL001186",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 118502,
+            "Ingredient_weight": "222.41",
+            "Type": "Other ingredients",
+            "Symmap_ID": "SMIT00022",
+            "Ingredient_name": "Farnesol",
+            "Node_id": "SMIT00022",
+            "PubChem_id": "1549109|3327|1549107|445070",
+            "Ingredient_formula": "C15H26O",
+            "CAS_id": "106-28-5",
+            "TCM_ID_id": "20029",
+            "TCMID_id": "7733",
+            "TCMSP_id": "MOL000252",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 118487,
+            "Ingredient_weight": "204.39",
+            "Type": "Other ingredients",
+            "Symmap_ID": "SMIT00007",
+            "Ingredient_name": "Beta-Caryophyllene",
+            "Node_id": "SMIT00007",
+            "PubChem_id": "5281515",
+            "Ingredient_formula": "C15H24",
+            "CAS_id": "8007-38-3",
+            "TCM_ID_id": "15117|21858",
+            "TCMID_id": "23126|23486|24363",
+            "TCMSP_id": "MOL000036",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 114836,
+            "Ingredient_id": "HBIN047545",
+            "Ingredient_name": "undecyl sulfonyl aceticacid",
+            "Node_id": "n86175",
+            "Ingredient_formula": "C13H26O4S",
+            "TCMID_id": "22212",
+            "Ingredient_Smile": "CCCCCCCCCCCS(=O)(=O)CC(=O)O",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 111949,
+            "Ingredient_weight": "400.5 g/mol",
+            "Ingredient_id": "HBIN042934",
+            "Ingredient_name": "samarcandin",
+            "Node_id": "n81564",
+            "PubChem_id": "71587098",
+            "Ingredient_formula": "C24H32O5",
+            "TCMID_id": "19209",
+            "Ingredient_Smile": "CC1(C2CCC(C(C2(CCC1O)C)COC3=CC4=C(C=C3)C=CC(=O)O4)(C)O)C",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 107784,
+            "Ingredient_id": "HBIN040399",
+            "Ingredient_name": "polyanthinin",
+            "Node_id": "n79029",
+            "Ingredient_formula": "C27H34O5",
+            "TCMID_id": "17606",
+            "Ingredient_Smile": "CC(=O)OC1CCC2(C(C(=C)CCC2(C1(C)C)C)COC3=CC4=C(C=C3)C=CC(=O)O4)C",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 90959,
+            "SymMap_id": "SMIT01367",
+            "Ingredient_weight": "134.22",
+            "Ingredient_id": "HBIN039006",
+            "Alias": "LMPR0102090014; p-methyl-Cumene; 1-Methyl-4-(1-methylethyl)-benzene; MolPort-003-929-568; Tox21_300338; NSC4162; AC1MR1RS; 20671-17-4; 1-Isopropyl-4-methylbenzene; KSC555A9F; p-Cymene [UN2046]  [Flammable liquid]; 1-(1-methylethyl)-4-methylbenzene; 4939-75-7; p-Cymene, analytical standard; 25155-15-1; HFPZCAJZSCWRBC-UHFFFAOYSA-N; 4-Isopropyltoluene; Cymol; DSSTox_GSID_26645; benzene, 1-methyl-4-methylethyl-; Paracymene; 2-(4-METHYLPHENYL)PROPAN-2-YL; p-Mentha-1,3,5-triene; p-Methylcumene; Methyl-4-(1-methylethyl)benzene; F8889-6466; EINECS 202-796-7; 4-methyl isopropyl benzene; Paracymol; bmse000503; 2-p-Tolylpropane; ZB015527; p-Cymene, certified reference material, TraceCERT(R); DSSTox_CID_6645; p-Isopropyltoluene; MFCD00008893; SBB060399; p-Cymene [UN2046] [Flammable liquid]; NCGC00259481-01; FEMA No. 2356; p-Cymene, >=97%, FG; W-100013; p-Cymene, 99%; AJ-24581; p-Isopropylmethylbenzene; InChI=1/C10H14/c1-8(2)10-6-4-9(3)5-7-10/h4-8H,1-3H; ACMC-209sea; para cymene; p- Cymene; 4-Isopropyl-1-methylbenzene; Cumene, p-methyl-; Benzene, 1-methyl-4-(1-methylethyl)-; WLN: 1Y1 & R D1; NCGC00247998-02; p-methyl cumene; AC1L1OTG; DTXSID3026645; Benzene, 1-isopropyl-4-methyl-; Carvacrol derivative, 8; p-Cimene; CYMENE; TR-030492; UNII-830CI19HHD component HFPZCAJZSCWRBC-UHFFFAOYSA-N; NSC 4162; Para-cymene; 99-87-6; PARACYMENE PF; 4-methyl-1-(propan-2-yl)benzene; 4-Isopropylbenzyl radical; CAS-99-87-6; AKOS000121521; Benzene, 1-methyl-4(1-methylethyl)-; p-Isopropyltoluene, analytical standard; CHEMBL442915; 4-Cymene; P- Isopropylmethylbenzene; I14-20073; EC 202-796-7; NCGC00254425-01; AS-11012; 4-iso-Propyltoluene; Dolcymene; Paramethyl-isopropyl-benzene; Camphogen; 4-Isopropyltoluol; BDBM248165; UNII-1G1C8T1N7Q; ANW-41072; 1-Methyl-4-(1-methylethyl)benzene; AK105981; CJ-04640; S0664; 1-Methyl-4-isopropylbenzene; 4-methyl isopropylbenzene; CTK4F5092; AN-24528; DSSTox_RID_78172; CHEBI:28768; NCGC00247998-01; Tox21_201932; p-Methylisopropylbenzene; 1-Methyl-4-isopropyl benzene; NSC-4162; Cymene, p-; 4-Cymol; ZINC968246; 1-methyl-4-(propan-2-yl)benzene; HSDB 5128; 1-methyl-4-propan-2-ylbenzene; P-CYMENE; ST51046586; 1G1C8T1N7Q; KB-192943; FT-0689324; MML; C06575; 4-Methylisopropylbenzene; 4-methyl-1-(methylethyl)benzene; p-Cymol; LS-2649; MCULE-1794861612; BENZENE,1-ISOPROPYL,4-METHYL   P-CYMENE; AI3-02272; Benzene,methyl(1-methylethyl)-; 1-isopropyl-4-methyl-Benzene; 4-Methyl-1-isopropylbenzene",
+            "Ingredient_name": "p-cymene",
+            "Node_id": "n77636",
+            "PubChem_id": "7463",
+            "Ingredient_formula": "C10H14",
+            "CAS_id": "99-87-6",
+            "TCM_ID_id": "2001;14761;14762;14763;15449;15450;15451;19212;19213;19214",
+            "TCMID_id": "34250;4549",
+            "Ingredient_Smile": "CC1=CC=C(C=C1)C(C)C",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 103115,
+            "Ingredient_id": "HBIN036836",
+            "Ingredient_name": "neveskone",
+            "Node_id": "n75466",
+            "Ingredient_formula": "C24H30O5",
+            "TCMID_id": "15508",
+            "Ingredient_Smile": "Not Available",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 94702,
+            "Ingredient_id": "HBIN036067",
+            "Ingredient_name": "myrcene",
+            "CAS_id": "123-35-3",
+            "TCMID_id": "15138",
+            "Ingredient_Smile": "CC(=CCCC(=C)C=C)C",
+            "SymMap_id": "SMIT01519;SMIT02845",
+            "Ingredient_weight": "136.23",
+            "Alias": "7-Methyl-3-methylene-octa-1,6-diene; DSSTox_RID_77883; Q-201417; CJ-23958; Myrcene, >=95%, stabilized, FCC, FG; A805060; MYRCENE, TECH; 123-35-3; STL477735; FEMA 2762; AN-22914; beta-geraniolene; LS-678; 7-Methyl-3-methylene-1,6-octadiene (myrcene); AK116901; V0542; AI3-00738; .beta.-Myrcene; 7-Methyl-3-methylene-1,6-octadiene (beta -myrcene); Myrcene, analytical standard; NCGC00254252-01; NSC-406264; M100005_ALDRICH; ST24029965; 7-?Methyl-?3-?methylene-?1,6-?octadiene; RP20298; C06074; NCGC00091420-02; CHEBI:17221; AC1Q1NVC; Tox21_300351; MYRCENE; 2153-31-3; DSSTox_CID_5692; Jsp001569; FEMA No. 2762; FCH1116940; beta -mircene; beta -myrcene; 7-methyl-3-methylidene-octa-1,6-diene; 7-methyl-3-methylideneocta-1,6-diene; Myrcene (stabilized with BHT); 2-Methyl-6-methylene-2,7-octadiene; BRN 1719990; Myrcene; WLN: 1Y1&U3YU1&1U1; UAHWPYUMFXYFJY-UHFFFAOYSA-N; 7-Methyl-3-methyleneoctadiene-(1,6); 3-Methylene-7-methyl-1, 6-octadiene; NCGC00091420-01; Mycrene Solution, 1000 mg/L, 1 ml (RM, ISO Guide 34); EINECS 204-622-5; DTXSID6025692; DSSTox_GSID_25692; Myrcene, technical grade; beta-Myrcene; MYRCENE 90; LMPR0102010005; Myrcene, primary pharmaceutical reference standard; NSC 406264; KS-00000WLP; 7-methyl-3-methylene-octa-1,6-diene; HSDB 1258; AC1Q1J8N; Myrcene, .beta.-; 3M39CZS25B; beta-Myrcene (&gt;90%); TR-003681; AJ-26651; ZINC1530331; FT-0629050; CHEMBL455491; LMPR01020040; UNII-3M39CZS25B; W276200_ALDRICH; 70049_FLUKA; NSC406264; MolPort-001-792-515; I14-17984; myrcene ; CCRIS 3725; C-34801; M0235; AKOS015904015; CAS-123-35-3; AC1L1L8S; .beta.-Geraniolene; 7-Methyl-3-methyleneocta-1,6-diene; CC-31053; b-Geraniolene; 7-Methyl-3-methylene-1,6-octadiene; 4-01-00-01108 (Beilstein Handbook Reference); Myrcene (natural); EC 204-622-5; MFCD00008908; b-Myrcene; 1,6-Octadiene, 7-methyl-3-methylene-; 64643_FLUKA; 3-Methylene-7-methyl-1,6-octadiene; InChI=1/C10H16/c1-5-10(4)8-6-7-9(2)3/h5,7H,1,4,6,8H2,2-3H; 1, 7-methyl-3-methylene-",
+            "Node_id": "n74697",
+            "PubChem_id": "31253",
+            "Ingredient_formula": "C10H16",
+            "TCM_ID_id": "2480;13306;13307;14612;15212;15213;15214;15215;15405;15406;15871;15872;18503;18504;18505;18506;18507;18508;18509;18510;18511;20390;20391",
+            "TCMSP_id": "MOL000197",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 98248,
+            "SymMap_id": "SMIT01677",
+            "Ingredient_weight": "136.23 g/mol",
+            "Ingredient_id": "HBIN033245",
+            "Alias": "(4S)-1-methyl-4-(prop-1-en-2-yl)cyclohex-1-ene; 47MAJ1Y2NE; 1-Methyl-4-(1-methylethenyl)cyclohexene, (S)-; ZB015524; (4S)-1-methyl-4-prop-1-en-2-ylcyclohexene; KS-00000X9Q; (S)-(-)-Limonene, analytical standard; AK122299; 5989-54-8; 4alphaH-p-mentha-1,8-diene; limonene ; ZINC968226; (S)-4-Isopropenyl-1-methyl cyclohexene; AC1L96Z5; L0132; DSSTox_GSID_47078; 4-Isopropenyl-1-methyl-1-cyclohexene #; (S)-1-methyl-4-(1-methylethenyl)cyclohexene; (S)-(-)-Limonene, 96%; L-Limonen; DSSTox_RID_82091; (4S)-4-isopropenyl-1-methylcyclohexene; S-(-)-Limonene; (S)-(-)-Limonene, >=95%, FG; NCGC00256073-01; (4S)-limonene; (S)-1-Methyl-4-(prop-1-en-2-yl)cyclohex-1-ene; (-)-(S)-Limonene; CAS-5989-54-8; KB-63360; CHEBI:15383; (S)-(-)-p-mentha-1,8-diene; beta-Limonene; Cyclohexene, 1-methyl-4-(1-methylethenyl)-, (4S)-; (S)-(-)-Limonene; Cyclohexene, 1-methyl-4-(1-methylethenyl)-, (S)-; EC 227-815-6; DTXSID6047078; Limonene, (-)-; UNII-47MAJ1Y2NE; MFCD00001558; MolPort-003-927-778; (-)-Limonene; l-Limonene; FCH1120157; FT-0605227; (S)-p-Mentha-1,8-diene; C00521; Limonene, L-; (S)-(-)-Limonene, purum, >=95.0% (sum of enantiomers, GC); (4S)-1-methyl-4-(1-methyl ethenyl) cyclohexene; P-Mentha-1,8-diene, (S)-(-)-; (-)-p-Mentha-1,8-diene; (4S)-1-methyl-4-isopropenylcyclohex-1-ene; XMGQYMWWDOXHJM-SNVBAGLBSA-N; CHEMBL236688; Tox21_302295; LMPR0102090002; AJ-24580; (S)-(?)-Limonene; (-)-(4S)-Limonene; laevo-limonene; 7721/11/1; (S)-Limonene; AI3-25390; UNII-9MC3I34447 component XMGQYMWWDOXHJM-SNVBAGLBSA-N; (-)-Carvene; W-110076; DSSTox_CID_27078; EINECS 227-815-6",
+            "Ingredient_name": "limonene",
+            "Node_id": "n71875",
+            "PubChem_id": "22311",
+            "Ingredient_formula": "C10H16",
+            "CAS_id": "6989-27-5",
+            "TCM_ID_id": "2964;13213;13214;13215;13216;13217;14594;14595;14596;15206;15234;15235;15236;15445;16090;18421;18422;18423;18424;18425;18426;18427;19142;19143;19144;19145;20286;21222;21223;21224;21225;24802;24803",
+            "TCMID_id": "23184",
+            "Ingredient_Smile": "CC1=CCC(CC1)C(=C)C",
+            "degree": 0.020202020202020204
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 53802,
+            "Ingredient_weight": "398.5 g/mol",
+            "Ingredient_id": "HBIN032025",
+            "Ingredient_name": "kamolonol",
+            "Node_id": "n70655",
+            "PubChem_id": "102428619",
+            "Ingredient_formula": "C24H30O5",
+            "TCMID_id": "12123",
+            "Ingredient_Smile": "CC1CC(C2(C(C(=O)CCC2C1(C)COC3=CC4=C(C=C3)C=CC(=O)O4)C)C)O",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 93637,
+            "Ingredient_weight": "382.5 g/mol",
+            "Ingredient_id": "HBIN028548",
+            "Ingredient_name": "gummosin",
+            "Node_id": "n67178",
+            "PubChem_id": "7092581",
+            "Ingredient_formula": "C24H30O4",
+            "TCMID_id": "9084",
+            "Ingredient_Smile": "CC1(C2CCC(=C)C(C2(CCC1O)C)COC3=CC4=C(C=C3)C=CC(=O)O4)C",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 59944,
+            "SymMap_id": "SMIT01937",
+            "Ingredient_weight": "136.23",
+            "Ingredient_id": "HBIN027161",
+            "Alias": "1-methyl-4-(propan-2-yl)cyclohexa-1,4-diene; InChI=1/C10H16/c1-8(2)10-6-4-9(3)5-7-10/h4,7-8H,5-6H2,1-3H; UNII-4YGF4PQP49; AKOS015840812; I14-57374; 1-isopropyl-4-methyl-cyclohexa-1,4-diene; DSSTox_GSID_41210; Terpinene, .gamma.-; gamma-Terpinene, natural, 95%, FG; ANW-41871; CHEBI:10577; Moslene; M0318; AC1L1OTA; AI3-26468; Ambap99-85-4; TR-030490; CAS-99-85-4; EBD2201631; gamma-Terpinene, primary pharmaceutical reference standard; 1,4-p-Menthadiene; 1-Isopropyl-4-methyl-1,4-cyclohexadiene; NCGC00254865-01; CHEMBL449693; LS-3105; LMPR0102090027; gamma- Terpinene; MFCD00001537; DTXSID6041210; 1-methyl-4-propan-2-ylcyclohexa-1,4-diene; Tox21_300963; .gamma.-Terpinen; KB-192916; NCGC00248232-01; 1-Isopropyl-4-methyl-1,4-cyclohexadiene #; ZINC967594; NSC 21448; 1-isopropyl-4-methylcyclohexa-1,4-diene; NSC21448; Crithmene; AN-24526; WLN: L6U CUTJ AY1&1 D1; gamma-Terpinene Solution, 1000 mg/L, (RM, ISO GUIDE 34); gamma-Terpinene (natural); EINECS 202-794-6; TERPINENE, ALPHA; 99-85-4; .gamma.-Terpinene; gamma-Terpinene, purum, >=97.0% (GC); gamma-Terpinen; DSSTox_RID_79650; 1,4-Cyclohexadiene, 1-methyl-4-(1-methylethyl)-; W-100015; gamma-Terpinene, 97%; NSC-21448; YKFLAYDHMOASIY-UHFFFAOYSA-N; DSSTox_CID_21210; CTK3J2499; p-Mentha-1,4-diene; bmse000778; C09900; Gamma terpinene; Alpha terpinene; gamma-Terpinene, analytical standard; 1,4-Cyclohexadiene, 1-methyl-4-isopropyl-; 1-Methyl-4-isopropyl-1,4-cyclohexadiene; 1-Methyl-4-isopropylcyclohexadiene-1,4; 1, 1-methyl-4-isopropyl-; gamma-Terpinene, >=95%, FG; GAMMA-TERPINENE; 4-Isopropyl-1-methyl-1,4-cyclohexadiene; FEMA No. 3559; FT-0626623; 4YGF4PQP49; 1-Methyl-4-(1-methylethyl)-1,4-cyclohexadiene; RTR-030490",
+            "Ingredient_name": "gamma-terpinene",
+            "Node_id": "n65791",
+            "PubChem_id": "7461",
+            "Ingredient_formula": "C10H16",
+            "CAS_id": "99-85-4",
+            "TCM_ID_id": "4182;12962;12963;15197;15198;18208;20072;22689",
+            "TCMID_id": "34251;23910",
+            "Ingredient_Smile": "CC1=CCC(=CC1)C(C)C",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 59800,
+            "Ingredient_weight": "398.5 g/mol",
+            "Ingredient_id": "HBIN027017",
+            "Ingredient_name": "galbanicacid",
+            "Node_id": "n65647",
+            "PubChem_id": "7082474",
+            "Ingredient_formula": "C24H30O5",
+            "TCMID_id": "8086",
+            "Ingredient_Smile": "CC1CCC(=C(C)C)C(C1(C)COC2=CC3=C(C=C2)C=CC(=O)O3)CCC(=O)O",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 92462,
+            "Ingredient_id": "HBIN026465",
+            "Ingredient_name": "ferulic acid",
+            "CAS_id": "1135-24-6",
+            "TCMID_id": "23696;7767",
+            "Ingredient_Smile": "COC1=C(C=CC(=C1)C=CC(=O)O)[O-]",
+            "SymMap_id": "SMIT01860;SMIT02636;SMIT04865",
+            "Ingredient_weight": "194.18",
+            "Alias": "(E)-3-(4-hydroxy-3-methoxyphenyl)prop-2-enoate; caffeic acid 3-methyl ether; ferulicacid; A803063; (E)-3-(4-Hydroxy-3-methoxyphenyl)-2-propenoate; CJ-00500; ZB002373; ferulate; CHEBI:29749; (2E)-3-(4-hydroxy-3-methoxyphenyl)prop-2-enoate; 3-Methoxy-4-hydroxy-trans-cinnamate; (E)-3-(3-methoxy-4-oxidanyl-phenyl)prop-2-enoate; Ferulic Acid; AC1NUT2L; ferulic acid",
+            "Node_id": "n65095",
+            "PubChem_id": "54691413",
+            "Ingredient_formula": "C10H10O4",
+            "TCM_ID_id": "4369;10600;10601;12819;12820;12821;12822;14900;14901;18110;20033;22515;22516",
+            "TCMSP_id": "MOL002665",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 92382,
+            "Ingredient_id": "HBIN026385",
+            "Ingredient_name": "farnesol",
+            "CAS_id": "106-28-5",
+            "TCMID_id": "7733",
+            "Ingredient_Smile": "CC(=CCCC(=CCCC(=CCO)C)C)C",
+            "SymMap_id": "SMIT00022",
+            "Ingredient_weight": "222.37",
+            "Alias": "C01126; InChI=1/C15H26O/c1-13(2)7-5-8-14(3)9-6-10-15(4)11-12-16/h7,9,11,16H,5-6,8,10,12H2,1-4H3/b14-9+,15-11; KBio1_001589; NCGC00095654-02; KBioSS_001762; Spectrum4_001221; SBB012426; Trimethyl dodecatrienol; Spectrum2_001397; NSC60597; Spectrum_001282; 2E,6E-farnesol; (2E,6E)-3,7,11-trimethyldodeca-2,6,10-trien-1-ol; SpecPlus_000549; (E,E)-Farnesol; FOH; C06081; NCI60_004648; FCI 119a; NSC 60597; F203_ALDRICH; .beta.-Farnesol; NCGC00095654-01; BSPBio_002660; CHEBI:16619; (2-trans,6-trans)-3,7,11-trimethyldodeca-2,6,10-trien-1-ol; 2,6,10-Dodecatrien-1-ol, 3,7,11-trimethyl- (8CI,9CI); W247804_ALDRICH; 2,6,10-dodecatrien-1-ol, 3,7,11-trimethyl-, (2E,6E)-; Stirrup; Farnesol; Spectrum3_001070; NCGC00095654-04; KBio2_006898; (2E,6E)-farnesol; LMPR01030001; FEMA No. 2478; trans,trans-alpha-farnesol; EINECS 225-004-1; SPECTRUM1501022; C01493; 2,6,10-Dodecatrien-1-ol, 3,7,11-trimethyl-, (E,E)-; KBioGR_001682; NCGC00095654-03; Dihydrofarnesol; (2-trans,6-trans)-farnesol; 3,7,11-Trimethyl-2,6,10-dodecatrien-1-ol; trans,trans-3,7,11-Trimethyl-2,6,10-dodecatrien-1-ol; Farnesol isomer a; trans,trans-farnesol; Farnesol (6CI); KBio2_004330; (2E,6E)-3,7,11-trimethyl-2,6,10-dodecatrien-1-ol; (E)-farnesol; 3,7,11-Trimethyl-2,6,10-dodecatrienol; all-trans-Farnesol; Polyprenol; HSDB 445; DivK1c_006645; 2,6,10-Dodecatrien-1-ol, 3,7,11-trimethyl-; farnesol ; AI3-44561; AIDS-032325; 277541_ALDRICH; KBio2_001762; 3,7,11-trimethyldodeca-2,6,10-trien-1-ol; (E,E)-3,7,11-Trimethyl-2,6,10-dodecatrien-1-ol; 2-trans,6-trans-Farnesol; Farnesyl alcohol; SPBio_001414; Spectrum5_002027; 2,6-FARNESOL (CIS,TRANS); KBio3_001880; 2,6-Di-trans-farnesol; 4602-84-0; CHEBI:28600; ZINC01532860; AIDS032325; EPA Pesticide Chemical Code 128911; 46193_FLUKA; 106-28-5; 46191_FLUKA; trans-Farnesol; Inhibitor A2",
+            "Node_id": "n65015",
+            "PubChem_id": "1549109",
+            "Ingredient_formula": "C15H26O",
+            "TCM_ID_id": "20028;20029;22637",
+            "TCMSP_id": "MOL000252",
+            "degree": 0.04040404040404041
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 92381,
+            "Ingredient_weight": "382.5 g/mol",
+            "Ingredient_id": "HBIN026384",
+            "Ingredient_name": "farnesiferol c",
+            "Node_id": "n65014",
+            "PubChem_id": "15559239",
+            "Ingredient_formula": "C24H30O4",
+            "TCMID_id": "7732",
+            "Ingredient_Smile": "CC(=CCOC1=CC2=C(C=C1)C=CC(=O)O2)CCC3C(C4CCC3(O4)C)(C)C",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 92380,
+            "Ingredient_weight": "382.5 g/mol",
+            "Ingredient_id": "HBIN026383",
+            "Ingredient_name": "farnesiferol b",
+            "Node_id": "n65013",
+            "PubChem_id": "131750875",
+            "Ingredient_formula": "C24H30O4",
+            "TCMID_id": "7731",
+            "Ingredient_Smile": "CC(=CCOC1=CC2=C(C=C1)C=CC(=O)O2)CCC3C(=C)CCC(C3(C)C)O",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 92379,
+            "SymMap_id": "SMIT15384",
+            "Ingredient_weight": "382.5 g/mol",
+            "Ingredient_id": "HBIN026382",
+            "Alias": "7-{[(1S,4AS,6R,8AR)-6-HYDROXY-5,5,8A-TRIMETHYL-2-METHYLIDENE-HEXAHYDRO-1H-NAPHTHALEN-1-YL]METHOXY}CHROMEN-2-ONE; SCHEMBL12362728; 7-[[(1S,4aS,6R,8aR)-6-hydroxy-5,5,8a-trimethyl-2-methylidene-3,4,4a,6,7,8-hexahydro-1H-naphthalen-1-yl]methoxy]chromen-2-one; 8YC9944MPJ; UNII-8YC9944MPJ; Farnesiferol A, >=85% (NMR); 511-33-1; DTXSID00199105; ZINC4081322; Farnesiferol A; Mogoltadin; NCGC00385155-01!7-[[(1S,4aS,6R,8aR)-6-hydroxy-5,5,8a-trimethyl-2-methylidene-3,4,4a,6,7,8-hexahydro-1H-naphthalen-1-yl]methoxy]chromen-2-one; MolPort-002-525-707; CHEMBL1078138; AC1OF2BZ",
+            "Ingredient_name": "farnesiferol a",
+            "Node_id": "n65012",
+            "PubChem_id": "7067262",
+            "Ingredient_formula": "C24H30O4",
+            "TCMID_id": "7730",
+            "Ingredient_Smile": "CC1(C2CCC(=C)C(C2(CCC1O)C)COC3=CC4=C(C=C3)C=CC(=O)O4)C",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 87996,
+            "Ingredient_weight": "136.23 g/mol",
+            "Ingredient_id": "HBIN023175",
+            "Ingredient_name": "delta(3)-carene",
+            "Node_id": "n61805",
+            "PubChem_id": "26049",
+            "Ingredient_formula": "C10H16",
+            "TCMID_id": "23308",
+            "Ingredient_Smile": "CC1=CCC2C(C1)C2(C)C",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 85816,
+            "Ingredient_weight": "234.33 g/mol",
+            "Ingredient_id": "HBIN021345",
+            "Ingredient_name": "confertifolin",
+            "Node_id": "n59975",
+            "PubChem_id": "442187",
+            "Ingredient_formula": "C15H22O2",
+            "TCMID_id": "3971",
+            "Ingredient_Smile": "CC1(CCCC2(C1CCC3=C2COC3=O)C)C",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 85815,
+            "Ingredient_weight": "380.5 g/mol",
+            "Ingredient_id": "HBIN021344",
+            "Ingredient_name": "conferone",
+            "Node_id": "n59974",
+            "PubChem_id": "3108117",
+            "Ingredient_formula": "C24H28O4",
+            "TCMID_id": "3970",
+            "Ingredient_Smile": "CC1=CCC2C(C(=O)CCC2(C1COC3=CC4=C(C=C3)C=CC(=O)O4)C)(C)C",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 85814,
+            "Ingredient_weight": "382.5 g/mol",
+            "Ingredient_id": "HBIN021343",
+            "Ingredient_name": "conferol",
+            "Node_id": "n59973",
+            "PubChem_id": "11892267",
+            "Ingredient_formula": "C24H30O4",
+            "TCMID_id": "3969",
+            "Ingredient_Smile": "CC1=CCC2C(C(CCC2(C1COC3=CC4=C(C=C3)C=CC(=O)O4)C)O)(C)C",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 83748,
+            "SymMap_id": "SMIT01317",
+            "Ingredient_weight": "136.23 g/mol",
+            "Ingredient_id": "HBIN019487",
+            "Alias": "CHEMBL506889; CJ-04639; (-)-camphene; (-)-Camphene, technical grade, 75% (90% as camphene and fenchene); L-Camphene; DSSTox_RID_81702; (1S,4R)-2,2-dimethyl-3-methylenebicyclo[2.2.1]heptane; Bicyclo(2.2.1)heptane, 2,2-dimethyl-3-methylene-, (1S)-; (1S)-2,2-Dimethyl-3-methylenebicyclo(2.2.1)heptane; DSSTox_CID_26538; FCH1121419; (1S,4R)-2,2-dimethyl-3-methylidenebicyclo[2.2.1]heptane; 5794/4/7; C06305; (-) camphene; ZB015525; CC-00037; M5YAV509FN; UNII-G3VG94Z26E component CRPUJAZIXJMDBK-BDAKNGLRSA-N; DTXSID3046538; ZINC968230; CHEBI:89; (1S,4R)-camphene; (-)-Comphene; cam phene; DSSTox_GSID_46538; NCGC00166100-01; (-)-(1S,4R)-camphene; Bicyclo(2.2.1)heptane, 2,2-dimethyl-3-methylene-, (1S,4R)-; CAS-5794-04-7; EINECS 227-337-8; UNII-M5YAV509FN; CRPUJAZIXJMDBK-BDAKNGLRSA-N; (1S)-2,2-Dimethyl-3-methylenebicyclo[2.2.1]heptane; Tox21_112314",
+            "Ingredient_name": "camphene",
+            "Node_id": "n58117",
+            "PubChem_id": "6616",
+            "Ingredient_formula": "C10H16",
+            "CAS_id": "79-95-5",
+            "TCM_ID_id": "6002;15731",
+            "TCMID_id": "34209;3045",
+            "Ingredient_Smile": "CC1(C2CCC(C2)C1=C)C",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 66577,
+            "Ingredient_id": "HBIN018242",
+            "Ingredient_name": "beta-pinene",
+            "CAS_id": "127-91-6",
+            "DrugBank_id": "DB15574",
+            "TCMID_id": "34246;23545;33803;39837;17363",
+            "Ingredient_Smile": "CC1(C2CCC(=C)C1C2)C",
+            "SymMap_id": "SMIT01797;SMIT17220",
+            "Ingredient_weight": "136.23 g/mol",
+            "Alias": "55963-81-0; Piccolyte 115; B-pinene; AI3-24483; CAS-127-91-3; FEMA No. 2903; 2,6-Trimethylbicyclo[3.1.1]hept-2-ene; BETA-PINENE; (1)-6,6-Dimethyl-2-methylenebicyclo(3.1.1)heptane; ( inverted exclamation markA)-b-pinene; PINENE, BETA; AB1006761; laevo-.beta.-Pinene; NSC 21447; β- pinene; HSDB 5615; I943; Terbenthene; beta-Pinene homopolymer; 6,6-Dimethyl-2-methylenebicyclo[3.1.1]heptane-, (S)-; β- Pinene; Bicyclo[3.1.1]heptane, 6,6-dimethyl-2-methylene-, (1S)-; beta-Pinene Solution, 1000 mg/L, 1 ml (RM, ISO Guide 34); 39475-62-2; 59828-48-7; .beta.-Pinene; FT-0622936; 6,6-dimethyl-2-methylene-norpinane; NSC-406265; beta-Pinene resin; 59828-47-6; DSSTox_GSID_27049; 2(10)-Pinene; 6,6-Dimethyl-2-methylenebicyclo[3.1.1]heptane; Pin-2(10)-ene; (-)-2(10)-Pinene; 211108-08-6; 2(10)-Pinene, (1S,5S)-(-)-; beta- Pinene; DTXSID7027049; Bicyclo(3.1.1)heptane, 6,6-dimethyl-2-methylene-, (1S,5S)-; Tox21_200029; P0441; ST50330587; 6,6-dimethyl-2-methylidenebicyclo[3.1.1]heptane; 6,6-Dimethyl-2-methylenebicyclo(3.1.1)heptane; 25719-60-2; beta pinene; EINECS 204-872-5; AKOS004119987; 127-91-3; NSC406265; (+)-I(2)-Pinene; Beta Pinene T 85%; WTARULDDTDQWMU-UHFFFAOYSA-N; AN-23009; 55963-82-1; AN-18767; Nopinen; SBB061306; Bicyclo[3.1.1]heptane,6-dimethyl-2-methylene-; 6,6-Dimethyl-2-methylene-bicyclo(3.1.1)heptane; Bicyclo[3.1.1]heptane, 6,6-dimethyl-2-methylene-; NCGC00248498-01; EBD2156726; C09882; 6,6-Dimethyl-2-methylenebicyclo[3.1.1]heptane, 9CI; CHEMBL501351; NSC-59190; Pseudopinen; 51273-99-5; AC1L24RF; 064A767; 60976-31-0; NSC21447; AC1Q2AIT; (-)-.beta.-Pinene; Beta Pinene T 95%; DSSTox_RID_78293; .beta.-Pinene-(1S)-(-); 2,2,6-Trimethylbicyclo[3.1.1]hept-2-ene; beta-pinene ; NSC59190; β-pinene; Beta Pinene PF 95%; Pin-2(10)-ene; BICYCLO(3.1.1)HEPTANE, 6,6-DIMETHYL-2-METHYLENE-, HOMOPOLYMER; Jsp001748; beta-Pinene (natural); (1S)-(-)-.beta.-Pinene; NSC-21447; 9081-94-1; 37203-45-5; 2,2,6-Trimethylbicyclo(3.1.1)hept-2-ene; 6,6-Dimethyl-2-methylenenorpinane; 6,6-Dimethyl-2-methylenebicyclo[3.1.1]heptane; (1S,5S)-6,6-Dimethyl-2-methylenebicyclo[3.1.1] heptane; 50922-56-0; 4CH-024531; AK113983; 6,6-dimethyl-4-methylidenebicyclo[3.1.1]heptane; L-.beta.-Pinene; Beta Pinene 95 PF; LS-3052; Rosemarel; Pseudopinene; SC-48739; MolPort-004-956-468; Bicyclo[3.1.1]heptane, 6,6-dimethyl-2-methylene-, (1S,5S)-; ss-Pinene; I14-45220; (1S)-(-)-b-Pinene; Beta Pinene PF 85%; EINECS 245-424-9; Nopinene; Bicyclo(3.1.1)heptane, 6,6-dimethyl-2-methylene-; Terebenthene; 2(10)-Pinene; CHEBI:50025; (1S,5S)-2-(10)-Pinene; D-alpha-PINENE, 95%; NCGC00257583-01; DSSTox_CID_7049",
+            "Node_id": "n56872",
+            "PubChem_id": "14896",
+            "Ingredient_formula": "C10H16",
+            "TCM_ID_id": "6258;12491;12492;15183;15184;16583;16584;16585;19693;19694;19695;19696;19697;19698;19699;19700",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 66532,
+            "SymMap_id": "SMIT02005",
+            "Ingredient_weight": "136.23 g/mol",
+            "Ingredient_id": "HBIN018197",
+            "Alias": "7-Methyl-3-methylene-octa-1,6-diene; DSSTox_RID_77883; Q-201417; CJ-23958; Myrcene, >=95%, stabilized, FCC, FG; A805060; MYRCENE, TECH; 123-35-3; STL477735; FEMA 2762; AN-22914; beta-geraniolene; LS-678; 7-Methyl-3-methylene-1,6-octadiene (myrcene); AK116901; V0542; AI3-00738; .beta.-Myrcene; 7-Methyl-3-methylene-1,6-octadiene (beta -myrcene); Myrcene, analytical standard; NCGC00254252-01; NSC-406264; ST24029965; 7-?Methyl-?3-?methylene-?1,6-?octadiene; RP20298; C06074; NCGC00091420-02; CHEBI:17221; AC1Q1NVC; Tox21_300351; MYRCENE; 2153-31-3; DSSTox_CID_5692; Jsp001569; FEMA No. 2762; FCH1116940; beta -mircene; beta -myrcene; 7-methyl-3-methylidene-octa-1,6-diene; 7-methyl-3-methylideneocta-1,6-diene; β-myrcene; Myrcene (stabilized with BHT); 2-Methyl-6-methylene-2,7-octadiene; BRN 1719990; WLN: 1Y1&U3YU1&1U1; beta- Myrcene; UAHWPYUMFXYFJY-UHFFFAOYSA-N; 7-Methyl-3-methyleneoctadiene-(1,6); 3-Methylene-7-methyl-1, 6-octadiene; NCGC00091420-01; Mycrene Solution, 1000 mg/L, 1 ml (RM, ISO Guide 34); EINECS 204-622-5; DTXSID6025692; DSSTox_GSID_25692; β- myrcene; Myrcene, technical grade; beta-Myrcene; MYRCENE 90; LMPR0102010005; Myrcene, primary pharmaceutical reference standard; NSC 406264; KS-00000WLP; HSDB 1258; AC1Q1J8N; Myrcene, .beta.-; 3M39CZS25B; beta-Myrcene (&gt;90%); TR-003681; AJ-26651; ZINC1530331; FT-0629050; CHEMBL455491; UNII-3M39CZS25B; NSC406264; MolPort-001-792-515; beta-myrcene ; I14-17984; CCRIS 3725; 7-methyl-3-methylene-1,6 octadiene; C-34801; M0235; AKOS015904015; CAS-123-35-3; AC1L1L8S; .beta.-Geraniolene; 7-Methyl-3-methyleneocta-1,6-diene; CC-31053; b-Geraniolene; 7-Methyl-3-methylene-1,6-octadiene; 4-01-00-01108 (Beilstein Handbook Reference); Myrcene (natural); EC 204-622-5; MFCD00008908; b-Myrcene; 1,6-Octadiene, 7-methyl-3-methylene-; 3-Methylene-7-methyl-1,6-octadiene; InChI=1/C10H16/c1-5-10(4)8-6-7-9(2)3/h5,7H,1,4,6,8H2,2-3H; 1, 7-methyl-3-methylene-",
+            "Ingredient_name": "beta-myrcene",
+            "Node_id": "n56827",
+            "PubChem_id": "31253",
+            "Ingredient_formula": "C10H16",
+            "TCM_ID_id": "12482;12483;12484;12485;12486;12487;12488;14454;14455;15175;15176;15177;15178;15179;15180;15181;15182;15331;15332;16571;16572;16573;16574;16575;16576;16577;16578;16579;16580;17875;17876;21881;21882",
+            "TCMID_id": "34247;24098;34286;35304",
+            "Ingredient_Smile": "CC(=CCCC(=C)C=C)C",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 66445,
+            "Ingredient_id": "HBIN018110",
+            "Ingredient_name": "β-eudesmol",
+            "CAS_id": "473-15-4",
+            "TCMID_id": "23867;36337;7513",
+            "Ingredient_Smile": "CC12CCCC(=C)C1CC(CC2)C(C)(C)O",
+            "SymMap_id": "SMIT02832;SMIT00449;SMIT01921;SMIT02720",
+            "Ingredient_weight": "222.37",
+            "Alias": "2-Naphthaleneethanol, decahydro-alpha,alpha,4a-trimethyl-8-methylene-; SCHEMBL12633040; beta-eudesmol; 2-[(2R,4aR,8aS)-4a-methyl-8-methylene-decalin-2-yl]propan-2-ol; 17790_FLUKA; 2-Naphthalenemethanol, decahydro-8-methylene-alpha,alpha,4a-trimethyl-, (2R-(2-alpha,4a-alpha,8a-beta)-; 2-[(2R,4aR,8aS)-4a-methyl-8-methylidene-1,2,3,4,5,6,7,8a-octahydronaphthalen-2-yl]propan-2-ol; 3beta-(1-Hydroxy-1-methylethyl)-5-methylene-8abeta-methyldecahydronaphthalene; Beta- Eudesmol; (2R,4aR,8aS)-Decahydro-8-methylene-alpha,alpha,4a-trimethyl-2-naphthylmethanol; β- eudesmol; Eudesm-4(14)-en-11-ol (8CI); beta-Selinenol; rel-2-[(2R,4aR,8aS)-4a-methyl-8-methylenedecahydronaphthalen-2-yl]propan-2-ol; 2-naphthalenemethanol, decahydro-alpha,alpha,4a-trimethyl-8-methylene-, (2R,4aR,8aS)-; C09664; InChI=1/C15H26O/c1-11-6-5-8-15(4)9-7-12(10-13(11)15)14(2,3)16/h12-13,16H,1,5-10H2,2-4H3/t12-,13+,15-/m1/s; beta-eudesmol ; 2-[(2R,4aR,8aS)-4a-methyl-8-methylene-2-decalinyl]propan-2-ol; AC1NSVC6; 2-[(2R,4aR)-4a-methyl-8-methylidene-1,2,3,4,5,6,7,8a-octahydronaphthalen-2-yl]propan-2-ol; beta-Eudesmol; beta- eudesmol; 473-15-4; 4(15)-eudesmen-11-ol",
+            "Node_id": "n56740",
+            "PubChem_id": "91457",
+            "Ingredient_formula": "C15H26O",
+            "TCM_ID_id": "6292;6332;10334;10335;10336;10337;10338;10339;10340;10341;10342;10343;10344;10345;12471;12472;12473;14240;14241;14242;14450;14451;16472;16473;16474;16475;16476;16477;16478;16479;16480;16481;16482;16483;16484;17864;17865;17866;17867;17868;17869;17870;17871;17872;19687;19688;21868;21869",
+            "TCMSP_id": "MOL000032;MOL000183;MOL001186;MOL002018",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 66347,
+            "Ingredient_id": "HBIN018012",
+            "Ingredient_name": "beta-caryophyllene",
+            "CAS_id": "8007-38-3",
+            "TCMID_id": "23126;36836;3242",
+            "Ingredient_Smile": "CC1=CCCC(=C)C2CC(C2CC1)(C)C",
+            "SymMap_id": "SMIT14598;SMIT00007;SMIT02498;SMIT02500",
+            "Ingredient_weight": "204.35",
+            "Alias": "ZINC30726969; 4,11,11-Trimethyl-8-methylenebicyclo[7.2.0]undec-4-ene #; Bicyclo(7.2.0)undec-4-ene, 4,11,11-trimethyl-8-methylene-, (1R,4E,9S)-; NCGC00142620-01; 87-44-5; trans-Caryophyllene; (5Z)-6,10,10-trimethyl-2-methylidenebicyclo[7.2.0]undec-5-ene; (1R,4E,9S)-4,11,11-trimethyl-8-methylidene-bicyclo[7.2.0]undec-4-ene; Isocaryophyllene; L-Caryophyllene; 4,11,11-Trimethyl-8-methylenebicyclo(7.2.0)undec-4-ene, (1R-(1R*,4E,9S))-; trans-(1R,9S)-8-Methylene-4,11,11-trimethylbicyclo[7.2.0]undec-4-ene; Bicyclo[7.2.0]undec-4-ene, 4,11,11-trimethyl-8-methylene-,[1R-(1R*,4Z,9S*)]-; CHEMBL448700; .beta.-(E)-Caryophyllene; beta-caryophyllene ; C09629; 4,11,11-trimethyl-8-methylene-bicyclo[7.2.0]undec-4-ene; (1beta,9alpha)-4,11,11-Trimethyl-8-methylenebicyclo[7.2.0]undeca-4-ene; . E(1/2)-(1R,9S)-8-NC(1/4)x>>u-4,11,11-Ey(1/4)x>>u paragraph signthorn>>.[7.2.0]E(R)O>>Ie-4-I(c); beta-Caryophyllen; (1R,4E,9S)-4,11,11-trimethyl-8-methylenebicyclo[7.2.0]undec-4-ene; MolPort-044-724-119; (-)-trans-Caryophyllene; .gamma.-Caryophyllene; Cis-caryophyllene; C09691; 33993-33-8; UNII-BHW853AU9H; W225207_ALDRICH; NPNUFJAVOOONJE-WDZFZDKYSA-N; C9653_SIGMA; beta-Caryophyllene (natural); BB_NC-0654; Caryophyllene mixed isomers; LMPR01030030; (z)-4,11,11-trimethyl-8-methylene-bicyclo[7.2.0]undec-4-ene, AldrichCPR; NRY8I0KNIR; 1233519-47-5; EINECS 204-267-6; 13877-93-5; (-)-ISOCARYOPHYLLENE; BHW853AU9H; (1R-(1R*,4Z,9S*))-4,11,11-Trimethyl-8-methylenebicyclo(7.2.0)undec-4-ene; UNII-NRY8I0KNIR; Beta-Caryophyllene Solution, 1000 mg/L, 1 mL (RM, ISO Guide 34); LMPR0103120002; Caryophyllene; (1R,4Z,9S)-4,11,11-trimethyl-8-methylidenebicyclo[7.2.0]undec-4-ene; SBB012403; CIS-4,11,11-TRIMETHYL-8-METHYLENE-BICYCLO(7.2.0)UNDECA-4-ENE; LS-1865; 2-Methylene-6,10,10-trimethylbicyclo(7.2.0)undec-5-ene; InChI=1/C15H24/c1-11-6-5-7-12(2)13-10-15(3,4)14(13)9-8-11/h6,13-14H,2,5,7-10H2,1,3-4H3/b11-6; g-Caryophyllene; STK017347; 4,11,11-Trimethyl-8-methylenebicyclo[7.2.0]undeca-4-ene; beta-Caryophyllene; LS-173033; caryophyllene, (R-(R*,4E,9S))-isomer; gamma-caryophyllene; NSC11906; (&#8722;)-trans-Caryophyllene; EINECS 201-746-1; 118-65-0; (Z)-4,11,11-Trimethyl-8-methylenebicyclo[7.2.0]undec-4-ene; E-Caryophyllene; Bicyclo(7.2.0)undec-4-ene, 8-methylene-4,11,11-trimethyl-, (E)-(1R,9S)-(-)-; 882299-40-3; BBL001767; CHEBI:5993; 8007-38-3; MolPort-002-507-175; (1R,4E,9S)-4,11,11-trimethyl-8-methylene-bicyclo[7.2.0]undec-4-ene; Bicyclo(7.2.0)undec-4-ene, 4,11,11-trimethyl-8-methylene-, (1R-(1R*,4E,9S*))-; 1407-53-0; MFCD00019271; T8347; AI3-36121; FEMA No. 2252; 4,11,11-Trimethyl-8-methylenebicyclo(7.2.0)undec-4-ene; NPNUFJAVOOONJE-FLFDDASRSA-N; (1R,4E,9S)-4,11,11-trimethyl-8-methylidenebicyclo[7.2.0]undec-4-ene; β- Caryophyllene; CCRIS 8094; CARYOPHYLLENE ,ALPHA + BETA MIXT; 1357267-77-6; Bicyclo(7.2.0)undec-4-ene, 4,11,11-trimethyl-8-methylene-, (1R,4Z,9S)-; Caryophyllene (VAN); NSC 11906; (4Z)-4,11,11-trimethyl-8-methylidenebicyclo[7.2.0]undec-4-ene; AC1NQYKS; CARYOPHYLLENE ,ALPHA + BETA MIXT.; 8-Methylene-4,11,11-(trimethyl)bicyclo(7.2.0)undec-4-ene; AKOS005378035; Cis-.beta.-caryophyllene; 22075_FLUKA; (-)-E-Caryophyllene; AC1NT18C; MolPort-000-002-651; C15H24; β-caryophyllene; Bicyclo[7.2.0]undec-4-ene, 4,11,11-trimethyl-8-methylene-, [1R-(1R*,4E,9S*)]-; .beta.-cis-Caryophyllene; 101365-34-8; 4,11,11-Trimethyl-8-methylenebicyclo[7.2.0]undec-4-ene; Bicyclo(7.2.0)undec-4-ene, 4,11,11-trimethyl-8-methylene-",
+            "Node_id": "n56642",
+            "PubChem_id": "5281522",
+            "Ingredient_formula": "C15H24",
+            "TCM_ID_id": "14447;14780;15117;15173;15257;15258;15322;16298;17860;17861;19508;19509;19510;21853;21854;21855;21856;21857;21858",
+            "TCMSP_id": "MOL000036",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 82674,
+            "Ingredient_id": "HBIN017505",
+            "Ingredient_name": "badrakemin",
+            "Node_id": "n56135",
+            "Ingredient_formula": "C24H30O4",
+            "TCMID_id": "2096",
+            "Ingredient_Smile": "CC1(C2CCC(=C)C(C2(CCC1O)C)COC3=CC4=C(C=C3)C=CC(=O)O4)C",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 67590,
+            "Ingredient_weight": "456.5 g/mol",
+            "Ingredient_id": "HBIN017163",
+            "Ingredient_name": "assafoetidnol b",
+            "Node_id": "n55793",
+            "PubChem_id": "636584",
+            "Ingredient_formula": "C26H32O7",
+            "TCMID_id": "1911",
+            "Ingredient_Smile": "CC(=O)OC1CCC2(C(C(=C)C(C(C2C1(C)C)O)O)COC3=CC4=C(C=C3)C=CC(=O)O4)C",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 67589,
+            "Ingredient_weight": "398.5 g/mol",
+            "Ingredient_id": "HBIN017162",
+            "Ingredient_name": "assafoetidnol a",
+            "Node_id": "n55792",
+            "PubChem_id": "12041593",
+            "Ingredient_formula": "C24H30O5",
+            "TCMID_id": "1910",
+            "Ingredient_Smile": "CC1(C(CCC2(C1C(CC(=C)C2COC3=CC4=C(C=C3)C=CC(=O)O4)O)C)O)C",
+            "degree": 0.010101010101010102
+        },
+        {
+            "label": "Herb_ingredient",
+            "id": 67588,
+            "Ingredient_weight": "382.5 g/mol",
+            "Ingredient_id": "HBIN017161",
+            "Ingredient_name": "assafoetidin",
+            "Node_id": "n55791",
+            "PubChem_id": "131751454",
+            "Ingredient_formula": "C24H30O4",
+            "TCMID_id": "1909",
+            "Ingredient_Smile": "CC1=C(C(C(CC1)O)(C)C)CCC(=CCOC2=CC3=C(C=C2)C=CC(=O)O3)C",
+            "degree": 0.010101010101010102
+        }
+    ],
+    "links": [
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 135979
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 136845
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 100940
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 135326
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 101811
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 134370
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 103499
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 103386
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 103385
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 133957
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 104673
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 104672
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 104671
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 132970
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 132933
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 132932
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 132931
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 106183
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 128966
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 121745
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 120085
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 120017
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 120006
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 119940
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 119877
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 119775
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 119757
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 119599
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 77951
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 77901
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 120579
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 78615
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 118502
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 118487
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 114836
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 111949
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 107784
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 90959
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 103115
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 94702
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 98248
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 53802
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 93637
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 59944
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 59800
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 92462
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 92382
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 92381
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 92380
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 92379
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 87996
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 85816
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 85815
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 85814
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 83748
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 66577
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 66532
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 66445
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 66347
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 82674
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 67590
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 67589
+        },
+        {
+            "tlabel": "Herb_ingredient",
+            "source": 137573,
+            "target": 67588
+        },
+        {
+            "tlabel": "protein",
+            "source": 137573,
+            "target": 161156
+        },
+        {
+            "tlabel": "protein",
+            "source": 137573,
+            "target": 158001
+        },
+        {
+            "tlabel": "protein",
+            "source": 137573,
+            "target": 177454
+        },
+        {
+            "tlabel": "TCM_symptom",
+            "source": 137573,
+            "target": 140843
+        },
+        {
+            "tlabel": "TCM_symptom",
+            "source": 137573,
+            "target": 181601
+        },
+        {
+            "tlabel": "TCM_symptom",
+            "source": 137573,
+            "target": 181599
+        },
+        {
+            "tlabel": "TCM_symptom",
+            "source": 137573,
+            "target": 181598
+        },
+        {
+            "tlabel": "TCM_symptom",
+            "source": 137573,
+            "target": 181597
+        },
+        {
+            "tlabel": "TCM_symptom",
+            "source": 137573,
+            "target": 181562
+        },
+        {
+            "tlabel": "TCM_symptom",
+            "source": 137573,
+            "target": 181560
+        },
+        {
+            "tlabel": "TCM_symptom",
+            "source": 137573,
+            "target": 181538
+        },
+        {
+            "tlabel": "TCM_symptom",
+            "source": 137573,
+            "target": 181360
+        },
+        {
+            "tlabel": "TCM_symptom",
+            "source": 137573,
+            "target": 180177
+        },
+        {
+            "tlabel": "TCM_symptom",
+            "source": 137573,
+            "target": 180158
+        },
+        {
+            "tlabel": "TCM_symptom",
+            "source": 137573,
+            "target": 180718
+        },
+        {
+            "tlabel": "TCM_symptom",
+            "source": 137573,
+            "target": 180702
+        },
+        {
+            "tlabel": "TCM_symptom",
+            "source": 137573,
+            "target": 180519
+        },
+        {
+            "tlabel": "TCM_symptom",
+            "source": 137573,
+            "target": 138514
+        },
+        {
+            "tlabel": "TCM_symptom",
+            "source": 137573,
+            "target": 138512
+        },
+        {
+            "tlabel": "TCM_symptom",
+            "source": 137573,
+            "target": 138511
+        },
+        {
+            "tlabel": "TCM_symptom",
+            "source": 137573,
+            "target": 138507
+        },
+        {
+            "tlabel": "TCM_symptom",
+            "source": 137573,
+            "target": 138506
+        },
+        {
+            "tlabel": "TCM_symptom",
+            "source": 137573,
+            "target": 138504
+        },
+        {
+            "tlabel": "Syndrome",
+            "source": 137573,
+            "target": 179853
+        },
+        {
+            "tlabel": "Syndrome",
+            "source": 137573,
+            "target": 179851
+        },
+        {
+            "tlabel": "Syndrome",
+            "source": 137573,
+            "target": 179827
+        },
+        {
+            "tlabel": "Syndrome",
+            "source": 137573,
+            "target": 179822
+        },
+        {
+            "tlabel": "Syndrome",
+            "source": 137573,
+            "target": 179760
+        },
+        {
+            "tlabel": "Syndrome",
+            "source": 137573,
+            "target": 179749
+        },
+        {
+            "tlabel": "Syndrome",
+            "source": 137573,
+            "target": 179747
+        },
+        {
+            "tlabel": "Syndrome",
+            "source": 137573,
+            "target": 179737
+        },
+        {
+            "tlabel": "Syndrome",
+            "source": 181562,
+            "target": 179827
+        },
+        {
+            "tlabel": "Syndrome",
+            "source": 181562,
+            "target": 179749
+        },
+        {
+            "tlabel": "Syndrome",
+            "source": 181562,
+            "target": 179747
+        },
+        {
+            "tlabel": "Syndrome",
+            "source": 181560,
+            "target": 179827
+        },
+        {
+            "tlabel": "Syndrome",
+            "source": 181560,
+            "target": 179749
+        },
+        {
+            "tlabel": "Syndrome",
+            "source": 181560,
+            "target": 179747
+        },
+        {
+            "tlabel": "Syndrome",
+            "source": 180519,
+            "target": 179822
+        },
+        {
+            "tlabel": "Syndrome",
+            "source": 138514,
+            "target": 179827
+        },
+        {
+            "tlabel": "Syndrome",
+            "source": 138514,
+            "target": 179749
+        },
+        {
+            "tlabel": "Syndrome",
+            "source": 138514,
+            "target": 179747
+        },
+        {
+            "tlabel": "Syndrome",
+            "source": 138506,
+            "target": 179853
+        },
+        {
+            "tlabel": "Syndrome",
+            "source": 138506,
+            "target": 179760
+        },
+        {
+            "tlabel": "Syndrome",
+            "source": 138504,
+            "target": 179749
+        },
+        {
+            "tlabel": "Syndrome",
+            "source": 138504,
+            "target": 179747
+        },
+        {
+            "tlabel": "Syndrome",
+            "source": 138504,
+            "target": 179827
+        },
+        {
+            "tlabel": "Herb",
+            "source": 62756,
+            "target": 137573
+        },
+        {
+            "tlabel": "Herb",
+            "source": 62590,
+            "target": 137573
+        },
+        {
+            "tlabel": "Formula",
+            "source": 62590,
+            "target": 62756,
+            "predicted_label": "0.2428647875785827"
+        },
+        {
+            "tlabel": "Formula",
+            "source": 62590,
+            "target": 63462,
+            "predicted_label": "2.885813330522069e-07"
+        },
+        {
+            "tlabel": "Herb",
+            "source": 62358,
+            "target": 137573
+        },
+        {
+            "tlabel": "Formula",
+            "source": 62358,
+            "target": 62756,
+            "predicted_label": "0.999976634979248"
+        },
+        {
+            "tlabel": "Formula",
+            "source": 62358,
+            "target": 62590,
+            "predicted_label": "0.4708018600940704"
+        },
+        {
+            "tlabel": "Formula",
+            "source": 62358,
+            "target": 63462,
+            "predicted_label": "0.0416317209601402"
+        },
+        {
+            "tlabel": "Herb",
+            "source": 46263,
+            "target": 137573
+        },
+        {
+            "tlabel": "Formula",
+            "source": 46263,
+            "target": 62756,
+            "predicted_label": "0.3748557269573211"
+        },
+        {
+            "tlabel": "Formula",
+            "source": 46263,
+            "target": 63462,
+            "predicted_label": "0.9999997615814208"
+        },
+        {
+            "tlabel": "Formula",
+            "source": 46263,
+            "target": 62590,
+            "predicted_label": "0.8959574699401855"
+        },
+        {
+            "tlabel": "Formula",
+            "source": 46263,
+            "target": 62358,
+            "predicted_label": "0.9999841451644896"
+        },
+        {
+            "tlabel": "Herb",
+            "source": 63462,
+            "target": 137573
+        },
+        {
+            "tlabel": "Formula",
+            "source": 63462,
+            "target": 62756,
+            "predicted_label": "0.9838612675666808"
+        },
+        {
+            "tlabel": "protein",
+            "source": 98248,
+            "target": 177454
+        },
+        {
+            "tlabel": "protein",
+            "source": 92382,
+            "target": 161156
+        },
+        {
+            "tlabel": "protein",
+            "source": 92382,
+            "target": 158001
+        },
+        {
+            "tlabel": "protein",
+            "source": 92382,
+            "target": 177454
+        }
+    ]
+}

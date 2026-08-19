@@ -1,0 +1,1950 @@
+{
+    "nodes": [
+        {
+            "label": "drug",
+            "id": 45453,
+            "Description": "Docetaxel is a clinically well established anti-mitotic chemotherapy medication used mainly for the treatment of breast, ovarian, and non-small cell lung cancer. Docetaxel reversibly binds to tubulin with high affinity in a 1:1 stoichiometric ratio",
+            "Average_mass": "807.8792",
+            "Indication": "For the treatment of patients with locally advanced or metastatic breast cancer after failure of prior chemotherapy. Also used as a single agent in the treatment of patients with locally advanced or metastatic non-small cell lung cancer after failure of prior platinum-based chemotherapy. It is also used in combination with prednisone, in the treatment of patients with androgen independent (hormone refractory) metastatic prostate cancer. Furthermore, docetaxel has uses in the treatment of gastric adenocarinoma and head and neck cancer. ",
+            "Toxicity": "Oral LD<sub>50</sub> in rat is >2000 mg/kg. Anticipated complications of overdosage include: bone marrow suppression, peripheral neurotoxicity, and mucositis. In two reports of overdose, one patient received 150 mg/m<sup>2</sup> and the other received 200 mg/m<sup>2</sup> as 1-hour infusions. Both patients experienced severe neutropenia, mild asthenia, cutaneous reactions, and mild paresthesia, and recovered without incident.",
+            "ChemSpider_ID": "130581",
+            "PubChem_Substance_ID": "46506766",
+            "ChEBI_ID": "4672",
+            "Accession_Numbers": "APRD00932",
+            "Drugscom_Link": "http://www.drugs.com/cdi/docetaxel.html",
+            "Name": "Docetaxel",
+            "PubChem_Compound_ID": "148124",
+            "PharmGKB_ID": "PA449383",
+            "DPD_ID": "157",
+            "Absorption": "The pharmacokinetic profile is consistent with a three-compartment model.  The area under the curve (AUC) was dose proportional following doses of 70 mg/m2 to 115 mg/m2 with infusion times of 1 to 2 hours.",
+            "Node_id": "DB01248",
+            "ATC_Code": "L01CD02",
+            "KEGG_Drug_ID": "D02165",
+            "UNII": "699121PHCA",
+            "Wikipedia_ID": "Docetaxel",
+            "Synonyms": "Docetaxel | Docetaxel anhydrous | N-Debenzoyl-N-(tert-butoxycarbonyl)-10-deacetylpaclitaxel | N-Debenzoyl-N-(tert-butoxycarbonyl)-10-deacetyltaxol | TXL",
+            "TTD_ID": "DAP000590",
+            "Canonical_SMILES": "[H][C@@]1(C[C@@]2(O)[C@@H](OC(=O)C3=CC=CC=C3)[C@]3([H])[C@@]4(CO[C@@H]4C[C@H](O)[C@@]3(C)C(=O)[C@H](O)C(=C1C)C2(C)C)OC(C)=O)OC(=O)[C@H](O)[C@@H](NC(=O)OC(C)(C)C)C1=CC=CC=C1",
+            "Molecular_Formula": "C43H53No14",
+            "Standard_InChI_Key": "ZDZOTLJHXYCWBA-VCVYQWHSSA-N",
+            "Monoisotopic_mass": "807.3466054",
+            "Drug_Type": "SmallMoleculeDrug",
+            "Metabolism": "Hepatic. In vitro drug interaction studies revealed that docetaxel is metabolized by the CYP3A4 isoenzyme (1 major, 3 minor metabolites).",
+            "HET_ID": "TXL",
+            "Molecular_Weight": "807.89",
+            "IUPAC_Name": "(1S,2S,3R,4S,7R,9S,10S,12R,15S)-4-(Acetyloxy)-15-{[(2R,3S)-3-{[(Tert-Butoxy)Carbonyl]Amino}-2-Hydroxy-3-Phenylpropanoyl]Oxy}-1,9",
+            "State": "solid",
+            "DDInter_ID": "DDInter578",
+            "BindingDB_ID": "36351",
+            "CAS_Number": "114977-28-5",
+            "KEGG_Compound_ID": "C11231",
+            "degree": 1
+        },
+        {
+            "label": "protein",
+            "id": 178507,
+            "TTD_target_id": "T82702",
+            "OMIM_id": "603065",
+            "Description": "nuclear receptor subfamily 1 group I member 2",
+            "Entrez_id": "Entrez-8856",
+            "Chromosome": "3",
+            "Tax_id": "9606",
+            "Gene_Name": "NR1I2",
+            "PDB_ID": "4J5W, 1ILG, 1M13, 3HVL, 4S0S, 1ILH, 4XAO, 4X1G, 2QNV, 4NY9, 4X1F, 3R8D, 4J5X, 4S0T, 3CTB, 5A86, 2O9I, 4XHD, 1SKX, 1NRL",
+            "GenBank_Protein_ID": "3511138",
+            "Name": "Nuclear receptor subfamily 1 group I member 2",
+            "UniProt_ID": "O75469",
+            "Uniprot_Title": "NR1I2_HUMAN",
+            "TTD_target_type": "Research target",
+            "GenBank_Gene_ID": "AF061056",
+            "Map_location": "3q13.33",
+            "HGNC_ID": "HGNC:7968",
+            "Symmap_ID": "SMTT02374",
+            "Node_id": "Entrez-8856",
+            "Type_of_gene": "protein-coding",
+            "GenAtlas_ID": "NR1I2",
+            "Ensembl_id": "ENSG00000144852",
+            "Gene_alias": "PXR, SXR, BXR, PAR2, SAR, PARq, PAR, ONR1, PAR1, PRR",
+            "Target_id": "HBTAR004913",
+            "Species": "Humans",
+            "degree": 0.06666666666666667
+        },
+        {
+            "label": "protein",
+            "id": 178529,
+            "OMIM_id": "612509",
+            "Description": "ATP binding cassette subfamily C member 10",
+            "Entrez_id": "Entrez-89845",
+            "Chromosome": "6",
+            "Tax_id": "9606",
+            "Gene_Name": "ABCC10",
+            "GenBank_Protein_ID": "21103955",
+            "Name": "Multidrug resistance-associated protein 7",
+            "UniProt_ID": "Q5T3U5",
+            "Uniprot_Title": "MRP7_HUMAN",
+            "TTD_target_type": "/",
+            "GenBank_Gene_ID": "AY032599",
+            "Map_location": "6p21.1",
+            "HGNC_ID": "HGNC:52",
+            "Symmap_ID": "SMTT04328",
+            "Node_id": "Entrez-89845",
+            "Type_of_gene": "protein-coding",
+            "Ensembl_id": "ENSG00000124574",
+            "Gene_alias": "EST182763, SIMRP7, MRP7",
+            "Target_id": "HBTAR010298",
+            "Species": "Humans",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "protein",
+            "id": 177195,
+            "TTD_target_id": "T25258",
+            "OMIM_id": "171050",
+            "Description": "ATP binding cassette subfamily B member 1",
+            "Entrez_id": "Entrez-5243",
+            "Chromosome": "7",
+            "Tax_id": "9606",
+            "Gene_Name": "ABCB1",
+            "GenBank_Protein_ID": "307180",
+            "Name": "Multidrug resistance protein 1",
+            "UniProt_ID": "P08183",
+            "Uniprot_Title": "MDR1_HUMAN",
+            "TTD_target_type": "Successful target",
+            "GenBank_Gene_ID": "M14758",
+            "Map_location": "7q21.12",
+            "HGNC_ID": "HGNC:40",
+            "Symmap_ID": "SMTT00016",
+            "Node_id": "Entrez-5243",
+            "Type_of_gene": "protein-coding",
+            "GenAtlas_ID": "ABCB1",
+            "Ensembl_id": "ENSG00000085563",
+            "Gene_alias": "P-GP, ABC20, PGY1, CLCS, CD243, MDR1, GP170",
+            "Target_id": "HBTAR002972",
+            "Species": "Humans",
+            "degree": 0.06666666666666667
+        },
+        {
+            "label": "protein",
+            "id": 178293,
+            "TTD_target_id": "T84397",
+            "OMIM_id": "612901",
+            "Description": "tubulin beta 1 class VI",
+            "Entrez_id": "Entrez-81027",
+            "Chromosome": "20",
+            "Tax_id": "9606",
+            "Gene_Name": "TUBB1",
+            "GenBank_Protein_ID": "11230445",
+            "Name": "Tubulin beta-1 chain",
+            "UniProt_ID": "Q9H4B7",
+            "Uniprot_Title": "TBB1_HUMAN",
+            "TTD_target_type": "Clinical Trial target",
+            "GenBank_Gene_ID": "AJ292757",
+            "Map_location": "20q13.32",
+            "HGNC_ID": "HGNC:16257",
+            "Symmap_ID": "SMTT03627",
+            "Node_id": "Entrez-81027",
+            "Type_of_gene": "protein-coding",
+            "GenAtlas_ID": "TUBB1",
+            "Ensembl_id": "ENSG00000101162",
+            "Gene_alias": "-",
+            "Target_id": "HBTAR009787",
+            "Species": "Humans",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "protein",
+            "id": 178655,
+            "TTD_target_id": "T47387",
+            "OMIM_id": "151430",
+            "Description": "BCL2 apoptosis regulator",
+            "Entrez_id": "Entrez-596",
+            "Chromosome": "18",
+            "Tax_id": "9606",
+            "Gene_Name": "BCL2",
+            "PDB_ID": "4IEH, 4LVT, 2O22, 2O21, 1G5M, 1YSW, 2O2F, 4LXD, 5AGX, 2XA0, 4MAN, 2W3L, 1GJH, 5AGW, 4AQ3",
+            "GenBank_Protein_ID": "179367",
+            "Name": "Apoptosis regulator Bcl-2",
+            "UniProt_ID": "P10415",
+            "Uniprot_Title": "BCL2_HUMAN",
+            "TTD_target_type": "Clinical Trial target",
+            "GenBank_Gene_ID": "M13994",
+            "Map_location": "18q21.33",
+            "HGNC_ID": "HGNC:990",
+            "Symmap_ID": "SMTT00361",
+            "Node_id": "Entrez-596",
+            "Type_of_gene": "protein-coding",
+            "GenAtlas_ID": "BCL2",
+            "Ensembl_id": "ENSG00000171791",
+            "Gene_alias": "PPP1R50, Bcl-2",
+            "Target_id": "HBTAR000360",
+            "Species": "Humans",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "protein",
+            "id": 141944,
+            "TTD_target_id": "T11288",
+            "OMIM_id": "158343",
+            "Description": "ATP binding cassette subfamily C member 1",
+            "Entrez_id": "Entrez-4363",
+            "Chromosome": "16",
+            "Tax_id": "9606",
+            "Gene_Name": "ABCC1",
+            "PDB_ID": "4C3Z, 2CBZ",
+            "GenBank_Protein_ID": "1835659",
+            "Name": "Multidrug resistance-associated protein 1",
+            "UniProt_ID": "P33527",
+            "Uniprot_Title": "MRP1_HUMAN",
+            "TTD_target_type": "Successful target",
+            "GenBank_Gene_ID": "L05628",
+            "Map_location": "16p13.11",
+            "HGNC_ID": "HGNC:51",
+            "Symmap_ID": "SMTT00022",
+            "Node_id": "Entrez-4363",
+            "Type_of_gene": "protein-coding",
+            "GenAtlas_ID": "ABCC1",
+            "Ensembl_id": "ENSG00000103222",
+            "Gene_alias": "MRP1, ABCC, ABC29, GS-X, MRP",
+            "Target_id": "HBTAR002542",
+            "Species": "Humans",
+            "degree": 0.02857142857142857
+        },
+        {
+            "label": "protein",
+            "id": 142969,
+            "OMIM_id": "605325",
+            "Description": "cytochrome P450 family 3 subfamily A member 5",
+            "Entrez_id": "Entrez-1577",
+            "Chromosome": "7",
+            "Tax_id": "9606",
+            "Gene_Name": "CYP3A5",
+            "GenBank_Protein_ID": "181346",
+            "Name": "Cytochrome P450 3A5",
+            "UniProt_ID": "P20815",
+            "Uniprot_Title": "CP3A5_HUMAN",
+            "TTD_target_type": "/",
+            "GenBank_Gene_ID": "J04813",
+            "Map_location": "7q22.1",
+            "HGNC_ID": "HGNC:2638",
+            "Symmap_ID": "SMTT05884",
+            "Node_id": "Entrez-1577",
+            "Type_of_gene": "protein-coding",
+            "GenAtlas_ID": "CYP3A5",
+            "Ensembl_id": "ENSG00000106258",
+            "Gene_alias": "CP35, P450PCN3, PCN3, CYPIIIA5",
+            "Target_id": "HBTAR000965",
+            "Species": "Humans",
+            "degree": 0.06666666666666667
+        },
+        {
+            "label": "protein",
+            "id": 141881,
+            "TTD_target_id": "T45593",
+            "OMIM_id": "157140",
+            "Description": "microtubule associated protein tau",
+            "Entrez_id": "Entrez-4137",
+            "Chromosome": "17",
+            "Tax_id": "9606",
+            "Gene_Name": "MAPT",
+            "PDB_ID": "4E0O, 4TQE, 4NP8, 3OVL, 2ON9, 4E0M, 4GLR, 2MZ7, 1I8H, 4E0N, 4FL5",
+            "Name": "Microtubule-associated protein tau",
+            "UniProt_ID": "P10636",
+            "Uniprot_Title": "TAU_HUMAN",
+            "TTD_target_type": "Clinical Trial target",
+            "GenBank_Gene_ID": "BN000503",
+            "Map_location": "17q21.31",
+            "HGNC_ID": "HGNC:6893",
+            "Symmap_ID": "SMTT02042",
+            "Node_id": "Entrez-4137",
+            "Type_of_gene": "protein-coding",
+            "GenAtlas_ID": "MAPT",
+            "Ensembl_id": "ENSG00000186868",
+            "Gene_alias": "MTBT2, PPP1R103, MTBT1, PPND, MSTD, TAU, MAPTL, FTDP-17, DDPAC",
+            "Target_id": "HBTAR002409",
+            "Species": "Humans",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "protein",
+            "id": 141880,
+            "TTD_target_id": "T52651",
+            "OMIM_id": "157132",
+            "Description": "microtubule associated protein 4",
+            "Entrez_id": "Entrez-4134",
+            "Chromosome": "3",
+            "Tax_id": "9606",
+            "Gene_Name": "MAP4",
+            "Name": "Microtubule-associated protein 4",
+            "UniProt_ID": "P27816",
+            "Uniprot_Title": "MAP4_HUMAN",
+            "TTD_target_type": "Research target",
+            "GenBank_Gene_ID": "BC015149",
+            "Map_location": "3p21.31",
+            "HGNC_ID": "HGNC:6862",
+            "Symmap_ID": "SMTT08086",
+            "Node_id": "Entrez-4134",
+            "Type_of_gene": "protein-coding",
+            "GenAtlas_ID": "MAP4",
+            "Ensembl_id": "ENSG00000047849",
+            "Gene_alias": "-",
+            "Target_id": "HBTAR002407",
+            "Species": "Humans",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "protein",
+            "id": 141879,
+            "OMIM_id": "157130",
+            "Description": "microtubule associated protein 2",
+            "Entrez_id": "Entrez-4133",
+            "Chromosome": "2",
+            "Tax_id": "9606",
+            "Gene_Name": "MAP2",
+            "GenBank_Protein_ID": "409875",
+            "Name": "Microtubule-associated protein 2",
+            "UniProt_ID": "P11137",
+            "Uniprot_Title": "MTAP2_HUMAN",
+            "TTD_target_type": "/",
+            "GenBank_Gene_ID": "U01828",
+            "Map_location": "2q34",
+            "HGNC_ID": "HGNC:6839",
+            "Symmap_ID": "SMTT02027",
+            "Node_id": "Entrez-4133",
+            "Type_of_gene": "protein-coding",
+            "GenAtlas_ID": "MAP2",
+            "Ensembl_id": "ENSG00000078018",
+            "Gene_alias": "MAP-2, MAP2A, MAP2C, MAP2B",
+            "Target_id": "HBTAR002406",
+            "Species": "Humans",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "protein",
+            "id": 176767,
+            "TTD_target_id": "T02565",
+            "OMIM_id": "605495",
+            "Description": "solute carrier organic anion transporter family member 1B3",
+            "Entrez_id": "Entrez-28234",
+            "Chromosome": "12",
+            "Tax_id": "9606",
+            "Gene_Name": "SLCO1B3",
+            "GenBank_Protein_ID": "9187497",
+            "Name": "Solute carrier organic anion transporter family member 1B3",
+            "UniProt_ID": "Q9NPD5",
+            "Uniprot_Title": "SO1B3_HUMAN",
+            "TTD_target_type": "Research target",
+            "GenBank_Gene_ID": "AJ251506",
+            "Map_location": "12p12.2",
+            "HGNC_ID": "HGNC:10961",
+            "Symmap_ID": "SMTT03209",
+            "Node_id": "Entrez-28234",
+            "Type_of_gene": "protein-coding",
+            "Ensembl_id": "ENSG00000111700",
+            "Gene_alias": "SLC21A8, OATP-8, HBLRR, LST3, OATP1B3, LST-3TM13, OATP8, LST-2",
+            "Target_id": "HBTAR007232",
+            "Species": "Humans",
+            "degree": 0.02857142857142857
+        },
+        {
+            "label": "protein",
+            "id": 142968,
+            "TTD_target_id": "T90391",
+            "OMIM_id": "124010",
+            "Description": "cytochrome P450 family 3 subfamily A member 4",
+            "Entrez_id": "Entrez-1576",
+            "Chromosome": "7",
+            "Tax_id": "9606",
+            "Gene_Name": "CYP3A4",
+            "PDB_ID": "3UA1, 4K9U, 1W0E, 4NY4, 4I3Q, 4K9T, 2J0D, 1TQN, 4I4G, 1W0G, 2V0M, 4D78, 4K9W, 3TJS, 4K9X, 3NXU, 4K9V, 4D6Z, 1W0F, 4D75, 4D7D, 5A1R, 5A1P, 4I4H",
+            "Name": "Cytochrome P450 3A4",
+            "UniProt_ID": "P08684",
+            "Uniprot_Title": "CP3A4_HUMAN",
+            "TTD_target_type": "Clinical Trial target",
+            "GenBank_Gene_ID": "M18907",
+            "Map_location": "7q22.1",
+            "HGNC_ID": "HGNC:2637",
+            "Symmap_ID": "SMTT00883",
+            "Node_id": "Entrez-1576",
+            "Type_of_gene": "protein-coding",
+            "GenAtlas_ID": "CYP3A4",
+            "Ensembl_id": "ENSG00000160868",
+            "Gene_alias": "CYPIIIA4, CYP3A, CP34, NF-25, CP33, P450C3, CYPIIIA3, P450PCN1, CYP3A3, HLP",
+            "Target_id": "HBTAR000964",
+            "Species": "Humans",
+            "degree": 0.08571428571428572
+        },
+        {
+            "label": "protein",
+            "id": 179174,
+            "TTD_target_id": "T56556",
+            "OMIM_id": "603756",
+            "Description": "ATP binding cassette subfamily G member 2 (Junior blood group)",
+            "Entrez_id": "Entrez-9429",
+            "Chromosome": "4",
+            "Tax_id": "9606",
+            "Gene_Name": "ABCG2",
+            "GenBank_Protein_ID": "4185796",
+            "Name": "ATP-binding cassette sub-family G member 2",
+            "UniProt_ID": "Q9UNQ0",
+            "Uniprot_Title": "ABCG2_HUMAN",
+            "TTD_target_type": "Successful target",
+            "GenBank_Gene_ID": "AF103796",
+            "Map_location": "4q22.1",
+            "HGNC_ID": "HGNC:74",
+            "Symmap_ID": "SMTT00032",
+            "Node_id": "Entrez-9429",
+            "Type_of_gene": "protein-coding",
+            "GenAtlas_ID": "ABCG2",
+            "Ensembl_id": "ENSG00000118777",
+            "Gene_alias": "UAQTL1, BCRP1, EST157481, MXR, MXR1, ABCP, MRX, BCRP, MXR-1, ABC15, CD338, CDw338, GOUT1, BMDP",
+            "Target_id": "HBTAR005220",
+            "Species": "Humans",
+            "degree": 0.02857142857142857
+        },
+        {
+            "label": "protein",
+            "id": 142955,
+            "OMIM_id": "605340",
+            "Description": "cytochrome P450 family 3 subfamily A member 7",
+            "Entrez_id": "Entrez-1551",
+            "Chromosome": "7",
+            "Tax_id": "9606",
+            "Gene_Name": "CYP3A7",
+            "GenBank_Protein_ID": "220149",
+            "Name": "Cytochrome P450 3A7",
+            "UniProt_ID": "P24462",
+            "Uniprot_Title": "CP3A7_HUMAN",
+            "TTD_target_type": "/",
+            "GenBank_Gene_ID": "D00408",
+            "Map_location": "7q22.1",
+            "HGNC_ID": "HGNC:2640",
+            "Symmap_ID": "SMTT00885",
+            "Node_id": "Entrez-1551",
+            "Type_of_gene": "protein-coding",
+            "Ensembl_id": "ENSG00000160870",
+            "Gene_alias": "CYPIIIA7, P450HLp2, P-450(HFL33), CP37, P-450111A7, P450-HFLA",
+            "Target_id": "HBTAR000953",
+            "Species": "Humans",
+            "degree": 0.06666666666666667
+        },
+        {
+            "label": "protein",
+            "id": 176164,
+            "TTD_target_id": "T92521",
+            "OMIM_id": "601771",
+            "Description": "cytochrome P450 family 1 subfamily B member 1",
+            "Entrez_id": "Entrez-1545",
+            "Chromosome": "2",
+            "Tax_id": "9606",
+            "Gene_Name": "CYP1B1",
+            "PDB_ID": "3PM0",
+            "GenBank_Protein_ID": "501031",
+            "Name": "Cytochrome P450 1B1",
+            "UniProt_ID": "Q16678",
+            "Uniprot_Title": "CP1B1_HUMAN",
+            "TTD_target_type": "Clinical Trial target",
+            "GenBank_Gene_ID": "U03688",
+            "Map_location": "2p22.2",
+            "HGNC_ID": "HGNC:2597",
+            "Symmap_ID": "SMTT00867",
+            "Node_id": "Entrez-1545",
+            "Type_of_gene": "protein-coding",
+            "GenAtlas_ID": "CYP1B1",
+            "Ensembl_id": "ENSG00000138061",
+            "Gene_alias": "GLC3A, CYPIB1, ASGD6, P4501B1, CP1B",
+            "Target_id": "HBTAR000950",
+            "Species": "Humans",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "protein",
+            "id": 176017,
+            "TTD_target_id": "T61792",
+            "OMIM_id": "601107",
+            "Description": "ATP binding cassette subfamily C member 2",
+            "Entrez_id": "Entrez-1244",
+            "Chromosome": "10",
+            "Tax_id": "9606",
+            "Gene_Name": "ABCC2",
+            "GenBank_Protein_ID": "1764162",
+            "Name": "Canalicular multispecific organic anion transporter 1",
+            "UniProt_ID": "Q92887",
+            "Uniprot_Title": "MRP2_HUMAN",
+            "TTD_target_type": "Research target",
+            "GenBank_Gene_ID": "U63970",
+            "Map_location": "10q24.2",
+            "HGNC_ID": "HGNC:53",
+            "Symmap_ID": "SMTT00023",
+            "Node_id": "Entrez-1244",
+            "Type_of_gene": "protein-coding",
+            "GenAtlas_ID": "ABCC2",
+            "Ensembl_id": "ENSG00000023839",
+            "Gene_alias": "MRP2, DJS, cMRP, CMOAT, ABC30",
+            "Target_id": "HBTAR000763",
+            "Species": "Humans",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "protein",
+            "id": 175223,
+            "OMIM_id": "605340",
+            "Description": "cytochrome P450 family 3 subfamily A member 7",
+            "Entrez_id": "Entrez-100861540",
+            "Chromosome": "7",
+            "Tax_id": "9606",
+            "Gene_Name": "CYP3A7",
+            "GenBank_Protein_ID": "220149",
+            "Name": "Cytochrome P450 3A7",
+            "UniProt_ID": "P24462",
+            "Uniprot_Title": "CP3A7_HUMAN",
+            "TTD_target_type": "/",
+            "GenBank_Gene_ID": "D00408",
+            "Map_location": "7q22.1",
+            "HGNC_ID": "HGNC:2640",
+            "Symmap_ID": "SMTT00885",
+            "Node_id": "Entrez-100861540",
+            "Type_of_gene": "protein-coding",
+            "Ensembl_id": "ENSG00000160870",
+            "Gene_alias": "CYPIIIA7, P450HLp2, P-450(HFL33), CP37, P-450111A7, P450-HFLA",
+            "Target_id": "HBTAR000953",
+            "Species": "Humans",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "protein",
+            "id": 175888,
+            "OMIM_id": "604995",
+            "Description": "solute carrier family 22 member 7",
+            "Entrez_id": "Entrez-10864",
+            "Chromosome": "6",
+            "Tax_id": "9606",
+            "Gene_Name": "SLC22A7",
+            "GenBank_Protein_ID": "5001689",
+            "Name": "Solute carrier family 22 member 7",
+            "UniProt_ID": "Q9Y694",
+            "Uniprot_Title": "S22A7_HUMAN",
+            "TTD_target_type": "/",
+            "GenBank_Gene_ID": "AF097518",
+            "Map_location": "6p21.1",
+            "HGNC_ID": "HGNC:10971",
+            "Symmap_ID": "SMTT10478",
+            "Node_id": "Entrez-10864",
+            "Type_of_gene": "protein-coding",
+            "Ensembl_id": "ENSG00000137204",
+            "Gene_alias": "OAT2, NLT, hOAT11",
+            "Target_id": "HBTAR006063",
+            "Species": "Humans",
+            "degree": 0.02857142857142857
+        },
+        {
+            "label": "symptom",
+            "id": 151028,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C2939419; C1384494",
+            "Detection_Methods": "NLP_indication; NLP_precondition; text_mention",
+            "Node_id": "C1384494",
+            "SE_Name": "Metastatic carcinoma; Metastatic neoplasm",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C2939419; C1384494",
+            "IND_Name": "Metastatic Carcinoma",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 151021,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0279628; C1332166",
+            "Detection_Methods": "NLP_indication",
+            "Node_id": "C1332166",
+            "IND_Name": "Adenocarcinoma of the gastroesophageal junction",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 151017,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C1328504",
+            "Detection_Methods": "NLP_precondition; text_mention",
+            "Node_id": "C1328504",
+            "IND_Name": "Hormone-refractory prostate cancer",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 150977,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C1168401",
+            "Detection_Methods": "NLP_indication; NLP_precondition; text_mention",
+            "Node_id": "C1168401",
+            "IND_Name": "Squamous cell carcinoma of the head and neck",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 150965,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C1140680",
+            "Detection_Methods": "NLP_indication; NLP_precondition; text_mention",
+            "Node_id": "C1140680",
+            "SE_Name": "Ovarian cancer",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C1140680",
+            "IND_Name": "Maligt neoplasm of ovary",
+            "degree": 0.01904761904761905
+        },
+        {
+            "label": "symptom",
+            "id": 150704,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0684249; C0242379",
+            "Detection_Methods": "NLP_indication; NLP_precondition; text_mention",
+            "Node_id": "C0684249",
+            "SE_Name": "Lung neoplasm maligt; Carcinoma of lung",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0684249; C0242379",
+            "IND_Name": "Carcinoma of lung",
+            "degree": 0.01904761904761905
+        },
+        {
+            "label": "symptom",
+            "id": 151173,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C3160889; C0006142",
+            "Detection_Methods": "NLP_indication; text_mention",
+            "Node_id": "C3160889",
+            "IND_Name": "Node-negative breast cancer",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 151172,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0278701; C3160888",
+            "Detection_Methods": "NLP_indication; text_mention",
+            "Node_id": "C3160888",
+            "IND_Name": "Metastatic gastric adenocarcinoma",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 151171,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0006142; C3160887",
+            "Detection_Methods": "NLP_indication; NLP_precondition; text_mention",
+            "Node_id": "C3160887",
+            "IND_Name": "Node-positive breast cancer",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 151165,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C2939419; C2939420",
+            "Detection_Methods": "NLP_indication; text_mention",
+            "Node_id": "C2939420",
+            "SE_Name": "Metastatic disease; Metastatic neoplasm",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C2939419; C2939420",
+            "IND_Name": "Metastatic Neoplasm",
+            "degree": 0.01904761904761905
+        },
+        {
+            "label": "symptom",
+            "id": 150926,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0936223",
+            "Detection_Methods": "NLP_indication; NLP_precondition; text_mention",
+            "Node_id": "C0936223",
+            "SE_Name": "Prostate cancer metastatic",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0936223",
+            "IND_Name": "Prostate cancer metastatic",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 152051,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0376358",
+            "Detection_Methods": "NLP_indication; NLP_precondition; text_mention",
+            "Node_id": "C0376358",
+            "SE_Name": "Prostate cancer",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0376358",
+            "IND_Name": "Maligt neoplasm of prostate",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 151979,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0334246",
+            "Detection_Methods": "NLP_precondition",
+            "Node_id": "C0334246",
+            "IND_Name": "Metastatic squamous cell carcinoma",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 151954,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0280100; C0027651",
+            "Detection_Methods": "NLP_indication; NLP_precondition; text_mention",
+            "Node_id": "C0280100",
+            "SE_Name": "Solid tumour; Neoplasm",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0280100; C0027651",
+            "IND_Name": "Solid tumour",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 151944,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0278701",
+            "Detection_Methods": "NLP_indication; NLP_precondition; text_mention",
+            "Node_id": "C0278701",
+            "IND_Name": "Gastric Adenocarcinoma",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 151937,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0278488",
+            "Detection_Methods": "NLP_indication; NLP_precondition; text_mention",
+            "Node_id": "C0278488",
+            "SE_Name": "Breast cancer stage IV",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0278488",
+            "IND_Name": "Carcinoma breast stage IV",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 150375,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0085649",
+            "Detection_Methods": "NLP_precondition",
+            "Node_id": "C0085649",
+            "SE_Name": "Oedema peripheral",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0085649",
+            "IND_Name": "Peripheral edema",
+            "degree": 0.01904761904761905
+        },
+        {
+            "label": "symptom",
+            "id": 149815,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0239571; C0023895; C0151763",
+            "Detection_Methods": "NLP_indication; NLP_precondition; text_mention",
+            "Node_id": "C0023895",
+            "SE_Name": "Foetor hepaticus; Hepatocellular injury; Liver disorder",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0239571; C0023895; C0151763",
+            "IND_Name": "Liver diseases",
+            "degree": 0.01904761904761905
+        },
+        {
+            "label": "symptom",
+            "id": 149706,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0020517",
+            "Detection_Methods": "NLP_indication; NLP_precondition; text_mention",
+            "Node_id": "C0020517",
+            "SE_Name": "Hypersensitivity",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0020517",
+            "IND_Name": "Hypersensitivity",
+            "degree": 0.01904761904761905
+        },
+        {
+            "label": "symptom",
+            "id": 129729,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0006142",
+            "Detection_Methods": "NLP_indication; NLP_precondition; text_mention",
+            "Node_id": "C0006142",
+            "SE_Name": "Breast cancer",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0006142",
+            "IND_Name": "Maligt neoplasm of breast",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 129757,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0007137",
+            "Detection_Methods": "NLP_indication; NLP_precondition; text_mention",
+            "Node_id": "C0007137",
+            "SE_Name": "Squamous cell carcinoma",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0007137",
+            "IND_Name": "Squamous cell carcinoma",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 129755,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0007131",
+            "Detection_Methods": "NLP_indication; NLP_precondition; text_mention",
+            "Node_id": "C0007131",
+            "SE_Name": "Non-small cell lung cancer",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0007131",
+            "IND_Name": "Non-Small Cell Lung Carcinoma",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 129741,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0006826",
+            "Detection_Methods": "NLP_indication; NLP_precondition; text_mention",
+            "Node_id": "C0006826",
+            "SE_Name": "Neoplasm maligt",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0006826",
+            "IND_Name": "Maligt Neoplasms",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 149861,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0025500",
+            "Detection_Methods": "text_mention",
+            "Node_id": "C0025500",
+            "SE_Name": "Mesothelioma",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0025500",
+            "IND_Name": "Mesothelioma",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 149949,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C1140680; C0029925",
+            "Detection_Methods": "NLP_indication; NLP_precondition; text_mention",
+            "Node_id": "C0029925",
+            "SE_Name": "Ovarian carcinoma; Ovarian cancer",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C1140680; C0029925",
+            "IND_Name": "Ovarian Carcinoma",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 150421,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0151313",
+            "Detection_Methods": "NLP_precondition",
+            "Node_id": "C0151313",
+            "SE_Name": "Peripheral sensory neuropathy",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0151313",
+            "IND_Name": "Sensory neuropathy",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 152224,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0585186; C0011615",
+            "Detection_Methods": "NLP_indication",
+            "Node_id": "C0585186",
+            "SE_Name": "Cutaneous hypersensitivity; Dermatitis atopic",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0585186; C0011615",
+            "IND_Name": "Cutaneous hypersensitivity",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 151154,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C2830004",
+            "Detection_Methods": "text_mention",
+            "Node_id": "C2830004",
+            "SE_Name": "Somnolence",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C2830004",
+            "IND_Name": "Somnolence",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 151976,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0333355",
+            "Detection_Methods": "NLP_precondition",
+            "Node_id": "C0333355",
+            "SE_Name": "Mucosal inflammation",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0333355",
+            "IND_Name": "Mucositis",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 150708,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0687133",
+            "Detection_Methods": "NLP_precondition; text_mention",
+            "Node_id": "C0687133",
+            "SE_Name": "Drug interaction",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0687133",
+            "IND_Name": "Drug Interactions",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 150701,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0678222; C0006142",
+            "Detection_Methods": "NLP_indication; NLP_precondition; text_mention",
+            "Node_id": "C0678222",
+            "SE_Name": "Breast cancer; Carcinoma breast",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0678222; C0006142",
+            "IND_Name": "Breast Carcinoma",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 151187,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C3495917; C0006142",
+            "Detection_Methods": "NLP_indication; NLP_precondition; text_mention",
+            "Node_id": "C3495917",
+            "SE_Name": "Breast cancer; Advanced breast cancer",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C3495917; C0006142",
+            "IND_Name": "Advanced breast cancer",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 154577,
+            "Node_id": "C2609445",
+            "SE_Name": "Infusion site reactions",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 154563,
+            "Node_id": "C2364164",
+            "SE_Name": "Fluid imbalance",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C2364164",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 154562,
+            "Node_id": "C2364111",
+            "SE_Name": "Ageusia",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C2364111",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 151809,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C2363731; C2363730; C0242429",
+            "Detection_Methods": "NLP_indication; text_mention",
+            "Node_id": "C0242429",
+            "SE_Name": "Oropharyngeal discomfort; Oropharyngeal pain; Throat sore",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C2363731; C2363730; C0242429",
+            "IND_Name": "Sore Throat",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 150588,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0235710; C0232292",
+            "Detection_Methods": "text_mention",
+            "Node_id": "C0232292",
+            "SE_Name": "Chest discomfort; Chest tightness",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0235710; C0232292",
+            "IND_Name": "Chest tightness",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 153948,
+            "Node_id": "C0520962",
+            "SE_Name": "Pain localised; Pain",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0030193; C0520962",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 153919,
+            "Node_id": "C0520459",
+            "SE_Name": "Necrotising colitis; Necrotizing enterocolitis; Necrotising enterocolitis neonatal",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0520459; C1442826; C0948692",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 156006,
+            "Node_id": "C1720798",
+            "SE_Name": "Radiation recall reaction (dermatologic); Recall phenomenon",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C1262013; C1720798",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 155950,
+            "Node_id": "C1608945",
+            "SE_Name": "Exfoliative rash",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C1608945",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 151733,
+            "Node_id": "C0206277",
+            "SE_Name": "Fatal outcomes",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 151728,
+            "Node_id": "C0206063",
+            "SE_Name": "Radiation pneumonitis",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0206063",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 150538,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0206062",
+            "Detection_Methods": "NLP_precondition",
+            "Node_id": "C0206062",
+            "SE_Name": "Interstitial lung disease",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0206062",
+            "IND_Name": "Lung Diseases, Interstitial",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 151033,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0011053; C1384666",
+            "Detection_Methods": "NLP_precondition; text_mention",
+            "Node_id": "C1384666",
+            "SE_Name": "Deafness; Hearing impaired",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0011053; C1384666",
+            "IND_Name": "hearing impairment",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 155226,
+            "Node_id": "C0553732",
+            "SE_Name": "Prothrombin level decreased",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0553732",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 152128,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0497365",
+            "Detection_Methods": "text_mention",
+            "Node_id": "C0497365",
+            "SE_Name": "Rash generalised",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0497365",
+            "IND_Name": "Rash generalised",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 153913,
+            "Node_id": "C0497364",
+            "SE_Name": "Localized rash; Rash",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0497364; C0015230",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 151058,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C1565489; C0035078",
+            "Detection_Methods": "NLP_indication; NLP_precondition; text_mention",
+            "Node_id": "C1565489",
+            "SE_Name": "Renal impairment; Renal failure",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C1565489; C0035078",
+            "IND_Name": "Renal Insufficiency",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 151961,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0302295; C0015230",
+            "Detection_Methods": "NLP_precondition; text_mention",
+            "Node_id": "C0302295",
+            "SE_Name": "Eruption; Rash",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0302295; C0015230",
+            "IND_Name": "Eruptions",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 155799,
+            "Node_id": "C1262013",
+            "SE_Name": "Recall phenomenon",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C1262013",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 155791,
+            "Node_id": "C1258215",
+            "SE_Name": "Ileus",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C1258215",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 155775,
+            "Node_id": "C1167791",
+            "SE_Name": "Skin toxicity",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C1167791",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 151010,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0015967; C1320835",
+            "Detection_Methods": "NLP_precondition",
+            "Node_id": "C1320835",
+            "SE_Name": "Drug fever; Body temperature increased",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0015967; C1320835",
+            "IND_Name": "Drug fever",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 151007,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C1306577",
+            "Detection_Methods": "text_mention",
+            "Node_id": "C1306577",
+            "SE_Name": "Death",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C1306577",
+            "IND_Name": "Death (finding)",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 152113,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0442874; C0031117",
+            "Detection_Methods": "NLP_indication; NLP_precondition; text_mention",
+            "Node_id": "C0442874",
+            "SE_Name": "Neuropathy peripheral; Neuropathy",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0442874; C0031117",
+            "IND_Name": "Neuropathy",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 155772,
+            "Node_id": "C1167779",
+            "SE_Name": "Neutropenic infection",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C1167779",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 155767,
+            "Node_id": "C1167686",
+            "SE_Name": "Nail toxicity",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C1167686",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 150973,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C1145670",
+            "Detection_Methods": "NLP_indication; NLP_precondition; text_mention",
+            "Node_id": "C1145670",
+            "SE_Name": "Respiratory failure",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C1145670",
+            "IND_Name": "Respiratory Failure",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 155641,
+            "Node_id": "C1096343",
+            "SE_Name": "Infusion site reaction",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C1096343",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 150458,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0152025",
+            "Detection_Methods": "NLP_indication",
+            "Node_id": "C0152025",
+            "SE_Name": "Polyneuropathy",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0152025",
+            "IND_Name": "Polyneuropathy",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 150454,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0151970",
+            "Detection_Methods": "NLP_indication",
+            "Node_id": "C0151970",
+            "SE_Name": "Oesophageal ulcer",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0151970",
+            "IND_Name": "Ulcer of esophagus",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 154354,
+            "Node_id": "C0877359",
+            "SE_Name": "Liver function test abnormal; Raised liver function tests",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0877359; C0151766",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 154327,
+            "Node_id": "C0877153",
+            "SE_Name": "Neutropenic sepsis",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0877153",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 150899,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0876994",
+            "Detection_Methods": "NLP_precondition; text_mention",
+            "Node_id": "C0876994",
+            "SE_Name": "Cardiotoxicity",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0876994",
+            "IND_Name": "Cardiotoxicity",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 150855,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0013922; C0857496",
+            "Detection_Methods": "NLP_indication; NLP_precondition; text_mention",
+            "Node_id": "C0857496",
+            "SE_Name": "Embolism; Thromboembolic event",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0013922; C0857496",
+            "IND_Name": "Thromboembolic event",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 150830,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0030312; C0854467",
+            "Detection_Methods": "NLP_precondition",
+            "Node_id": "C0854467",
+            "SE_Name": "Myelosuppression; Pancytopenia",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0030312; C0854467",
+            "IND_Name": "Myelosuppression",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 150770,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0746883",
+            "Detection_Methods": "NLP_precondition; text_mention",
+            "Node_id": "C0746883",
+            "SE_Name": "Febrile neutropenia",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0746883",
+            "IND_Name": "Febrile Neutropenia",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 155490,
+            "Node_id": "C0852911",
+            "SE_Name": "Blood alkaline phosphatase increased",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0852911",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 155479,
+            "Node_id": "C0852711",
+            "SE_Name": "Palmar-plantar erythrodysaesthesia syndrome; Hand and foot syndrome secondary to sickle cell anaemia",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0549410; C0852711",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 155444,
+            "Node_id": "C0851362",
+            "SE_Name": "General disorders and administration site conditions",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 155442,
+            "Node_id": "C0851353",
+            "SE_Name": "Blood and lymphatic system disorders",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 155443,
+            "Node_id": "C0851354",
+            "SE_Name": "Ear and labyrinth disorders",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 150804,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C1384353; C0851341",
+            "Detection_Methods": "NLP_indication; text_mention",
+            "Node_id": "C0851341",
+            "SE_Name": "Infestation NOS; Infestation",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C1384353; C0851341",
+            "IND_Name": "Infestation",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 155139,
+            "Node_id": "C0542184",
+            "SE_Name": "Reaction gastrointestinal; Gastrointestinal disorder",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0017178; C0542184",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 155155,
+            "Node_id": "C0547030",
+            "SE_Name": "Visual impairment; Visual disturbance",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0547030; C3665347",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 152154,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0521839",
+            "Detection_Methods": "NLP_precondition; text_mention",
+            "Node_id": "C0521839",
+            "SE_Name": "Influenza like illness",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0521839",
+            "IND_Name": "Influenza like illness",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 153436,
+            "Node_id": "C0263540",
+            "SE_Name": "Onychomadesis",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0263540",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 153892,
+            "Node_id": "C0476281",
+            "SE_Name": "Non-cardiac chest pain",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0476281",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 152094,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0424790; C0085593",
+            "Detection_Methods": "NLP_precondition; text_mention",
+            "Node_id": "C0424790",
+            "SE_Name": "Chills; Rigors",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0424790; C0085593",
+            "IND_Name": "Rigor - Temperature-associated observation",
+            "degree": 0.009523809523809525
+        },
+        {
+            "label": "symptom",
+            "id": 153860,
+            "Node_id": "C0438235",
+            "SE_Name": "Liver function test normal",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0438235",
+            "degree": 0.009523809523809525
+        }
+    ],
+    "links": [
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 151028
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 151021
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 151017
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 150977
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 150965
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 150704
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 151173
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 151172
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 151171
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 151165
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 150926
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 152051
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 151979
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 151954
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 151944
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 151937
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 150375
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 149815
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 149706
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 129729
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 129757
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 129755
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 129741
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 149861
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 149949
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 150421
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 152224
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 151154
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 151976
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 150708
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 150704
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 150701
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 151187
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 154577
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 154563
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 154562
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 151809
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 150588
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 153948
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 153919
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 156006
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 155950
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 151733
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 151728
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 150538
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 151033
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 155226
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 151165
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 152128
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 153913
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 151058
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 151961
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 155799
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 155791
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 155775
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 151010
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 151007
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 152113
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 155772
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 155767
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 150973
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 150965
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 155641
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 150458
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 150454
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 154354
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 154327
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 150899
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 150855
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 150830
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 150770
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 155490
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 155479
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 155444
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 155442
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 155443
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 150804
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 155139
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 155155
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 152154
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 153436
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 153892
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 152094
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 153860
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 150375
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 149815
+        },
+        {
+            "tlabel": "symptom",
+            "source": 45453,
+            "target": 149706
+        },
+        {
+            "tlabel": "protein",
+            "source": 45453,
+            "target": 178507
+        },
+        {
+            "tlabel": "protein",
+            "source": 45453,
+            "target": 178529
+        },
+        {
+            "tlabel": "protein",
+            "source": 45453,
+            "target": 177195
+        },
+        {
+            "tlabel": "protein",
+            "source": 45453,
+            "target": 178293
+        },
+        {
+            "tlabel": "protein",
+            "source": 45453,
+            "target": 178655
+        },
+        {
+            "tlabel": "protein",
+            "source": 45453,
+            "target": 141944
+        },
+        {
+            "tlabel": "protein",
+            "source": 45453,
+            "target": 142969
+        },
+        {
+            "tlabel": "protein",
+            "source": 45453,
+            "target": 141881
+        },
+        {
+            "tlabel": "protein",
+            "source": 45453,
+            "target": 141880
+        },
+        {
+            "tlabel": "protein",
+            "source": 45453,
+            "target": 141879
+        },
+        {
+            "tlabel": "protein",
+            "source": 45453,
+            "target": 176767
+        },
+        {
+            "tlabel": "protein",
+            "source": 45453,
+            "target": 142968
+        },
+        {
+            "tlabel": "protein",
+            "source": 45453,
+            "target": 179174
+        },
+        {
+            "tlabel": "protein",
+            "source": 45453,
+            "target": 142955
+        },
+        {
+            "tlabel": "protein",
+            "source": 45453,
+            "target": 176164
+        },
+        {
+            "tlabel": "protein",
+            "source": 45453,
+            "target": 176017
+        },
+        {
+            "tlabel": "protein",
+            "source": 45453,
+            "target": 175223
+        },
+        {
+            "tlabel": "protein",
+            "source": 45453,
+            "target": 175888
+        },
+        {
+            "tlabel": "protein",
+            "source": 178507,
+            "target": 142955
+        },
+        {
+            "tlabel": "protein",
+            "source": 178507,
+            "target": 142968
+        },
+        {
+            "tlabel": "protein",
+            "source": 178507,
+            "target": 177195
+        },
+        {
+            "tlabel": "protein",
+            "source": 177195,
+            "target": 178507
+        },
+        {
+            "tlabel": "protein",
+            "source": 177195,
+            "target": 142969
+        },
+        {
+            "tlabel": "protein",
+            "source": 177195,
+            "target": 142968
+        },
+        {
+            "tlabel": "protein",
+            "source": 141944,
+            "target": 179174
+        },
+        {
+            "tlabel": "protein",
+            "source": 142969,
+            "target": 142955
+        },
+        {
+            "tlabel": "protein",
+            "source": 142969,
+            "target": 177195
+        },
+        {
+            "tlabel": "protein",
+            "source": 142969,
+            "target": 142968
+        },
+        {
+            "tlabel": "protein",
+            "source": 176767,
+            "target": 175888
+        },
+        {
+            "tlabel": "protein",
+            "source": 142968,
+            "target": 142969
+        },
+        {
+            "tlabel": "protein",
+            "source": 142968,
+            "target": 177195
+        },
+        {
+            "tlabel": "protein",
+            "source": 142968,
+            "target": 178507
+        },
+        {
+            "tlabel": "protein",
+            "source": 142968,
+            "target": 142955
+        },
+        {
+            "tlabel": "protein",
+            "source": 179174,
+            "target": 141944
+        },
+        {
+            "tlabel": "protein",
+            "source": 142955,
+            "target": 142969
+        },
+        {
+            "tlabel": "protein",
+            "source": 142955,
+            "target": 178507
+        },
+        {
+            "tlabel": "protein",
+            "source": 142955,
+            "target": 142968
+        },
+        {
+            "tlabel": "protein",
+            "source": 175888,
+            "target": 176767
+        }
+    ]
+}

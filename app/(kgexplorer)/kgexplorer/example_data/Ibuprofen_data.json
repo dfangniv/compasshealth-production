@@ -1,0 +1,2364 @@
+{
+    "nodes": [
+        {
+            "label": "drug",
+            "id": 25054,
+            "Description": "Ibuprofen is a non-steroidal anti-inflammatory drug (NSAID) derived from propionic acid and it is considered the first of the propionics.[A39074] The formula of ibuprofen is 2-(4-isobutylphenyl) propionic acid and its initial development was in 1960 while researching for a safer alternative for aspirin.[A39075] Ibuprofen was finally patented in 1961 and this drug was first launched against rheumatoid arthritis in the UK in 1969 and USA in 1974. It was the first available over-the-counter NSAID.[A39076]On the available products, ibuprofen is administered as a racemic mixture. Once administered, the R-enantiomer undergoes extensive interconversion to the S-enantiomer _in vivo_ by the activity of the alpha-methylacyl-CoA racemase. In particular, it is generally proposed that the S-enantiomer is capable of eliciting stronger pharmacological activity than the R-enantiomer.[A39194]",
+            "Average_mass": "206.2808",
+            "Indication": "Ibuprofen is the most commonly used and prescribed NSAID. It is very common over the counter medication widely used as an analgesic, anti-inflammatory and antipyretic.[A39096]\r\n\r\nThe use of ibuprofen and its enantiomer [DB09213] in a racemic mix is common for the management of mild to moderate pain related to dysmenorrhea, headache, migraine, postoperative dental pain, spondylitis, osteoarthritis, rheumatoid arthritis, and soft tissue disorder.[A39097]\r\n\r\nDue to its activity against prostaglandin and thromboxane synthesis, ibuprofen has been attributed to alteration of platelet function and prolongation of gestation and labor.[A39092]\r\n\r\nAs ibuprofen is a widely used medication, the main therapeutic indications are:\r\n\r\n* Patent Ductus Arteriosus - it is a neonatal condition wherein the ductus arteriosus (blood vessel that connects the main pulmonary artery to the proximal descending aorta) fails to close after birth causing severe risk of heart failure. The prostaglandin inhibition of ibuprofen has been studied for the treatment of this condition as it is known that prostaglandin E2 is responsible for keeping the ductus arteriosus open.[A39100]\r\n\r\n* Rheumatoid- and osteo-arthritis - ibuprofen is very commonly used in the symptomatic treatment of inflammatory, musculoskeletal and rheumatic disorders.[A39176]\r\n\r\n* Cystic fibrosis - the use of high dosages of ibuprofen has been proven to decrease inflammation and decreasing polymorphonuclear cell influx in the lungs.[A39177]\r\n\r\n* Orthostatic hypotension - ibuprofen can induce sodium retention and antagonize the effect of diuretics which has been reported to be beneficial for patients with severe orthostatic hypotension.[A1651]\r\n\r\n* Dental pain - ibuprofen is used to manage acute and chronic orofacial pain.[A10901]\r\n\r\n* Minor pain - ibuprofen is widely used to reduce minor aches and pains as well as to reduce fever and manage dysmenorrhea. It is very commonly used for the relief of acute indications such as fever and tension headaches.[A39092]\r\n\r\n* Investigational uses - efforts have been put into developing ibuprofen for the prophylaxis of Alzheimer's disease, Parkinson disease, and breast cancer.[A39092]",
+            "Toxicity": "The symptoms of overdose are presented in individuals that consumed more than 99 mg/kg. Most common symptoms of overdose are abdominal pain, nausea, vomiting, lethargy, vertigo, drowsiness (somnolence), dizziness and insomnia. Other symptoms of overdose include headache, loss of consciousness, tinnitus, CNS depression, convulsions and seizures. May rarely cause metabolic acidosis, abnormal hepatic function, hyperkalemia, renal failure, dyspnea, respiratory depression, coma, acute renal failure, and apnea (primarily in very young pediatric patients).[A39200]\r\n\r\nThe reported LD50 of ibuprofen is of 636 mg/kg in rat, 740 mg/kg in mouse and 495 mg/kg in guinea pig.[MSDS]",
+            "ChemSpider_ID": "3544",
+            "PubChem_Substance_ID": "46507255",
+            "ChEBI_ID": "5855",
+            "Accession_Numbers": "APRD00372",
+            "Drugscom_Link": "http://www.drugs.com/ibuprofen.html",
+            "Name": "Ibuprofen",
+            "PubChem_Compound_ID": "3672",
+            "PharmGKB_ID": "PA449957",
+            "DPD_ID": "2609",
+            "Absorption": "It is very well absorbed orally and the peak serum concentration can be attained in 1 to 2 hours after extravascular administration. When ibuprofen is administered immediately after a meal there is a slight reduction in the absorption rate but there is no change in the extent of the absorption.[A39092] \r\n\r\nWhen orally administered, the absorption of ibuprofen in adults is very rapidly done in the upper GI tract.[A39190] The average Cmax, Tmax and AUC ranges around 20 mcg/ml, 2 h and 70 mcg.h/ml. These parameters can vary depending on the enantiomer form, route, and dose of administration.[A39190]",
+            "Node_id": "DB01050",
+            "ATC_Code": "G02CC01, C01EB16, M01AE01, M02AA13, R02AX02, N02AJ08, N02AJ19, M01AE51",
+            "KEGG_Drug_ID": "D00126",
+            "UNII": "WK2XYI10QM",
+            "Wikipedia_ID": "Ibuprofen",
+            "Synonyms": "(??)-2-(p-isobutylphenyl)propionic acid | (??)-ibuprofen | (??)-p-isobutylhydratropic acid | (??)-??-methyl-4-(2-methylpropyl)benzeneacetic acid | (4-isobutylphenyl)-??-methylacetic acid | (RS)-ibuprofen | 2-(4-isobutylphenyl)propanoic acid | 4-isobutylhydratropic acid | Ibuprofen | Ibuprofene | Ibuprofeno | Ibuprofenum | Ibuprophen | ??-(4-isobutylphenyl)propionic acid | ??-(p-isobutylphenyl)propionic acid",
+            "TTD_ID": "DAP000780",
+            "Standard_InChI_Key": "HEFNNWSXXWATRW-UHFFFAOYSA-N",
+            "Monoisotopic_mass": "206.1306798",
+            "Drug_Type": "SmallMoleculeDrug",
+            "Metabolism": "Ibuprofen is rapidly metabolized and biotransformed in the liver to the formation of major metabolites which are the hydroxylated and carboxylated derivatives.[A39092] As soon as it is absorbed, the R-enantiomer undergoes extensive enantiomeric conversion (53-65%) to the more active S-enantiomer _in vivo_ by the activity of alpha-methylacyl-CoA racemase.[A39194] \r\n\r\nIbuprofen metabolism can be divided in phase I which is represented by the hydroxylation of the isobutyl chains for the formation of 2 or 3-hydroxy derivatives followed by oxidation to 2-carboxy-ibuprofen and p-carboxy-2-propionate. These oxidative reactions are performed by the activity of the cytochrome P450 isoforms CYP 2C9, CYP 2C19 and CYP 2C8. Therefore, these enzymes participate in the oxidation of the alkyl side chain to hydroxyl and carboxyl derivatives. From this enzymes, the major catalyst in the formation of oxidative metabolites is the isoform CYP 2C9.[A39190]\r\n\r\nThe metabolic phase I is followed by a phase II in which the oxidative metabolites may be conjugated to glucuronide prior to excretion. This activity forms phenolic and acyl glucuronides.[A39190]",
+            "State": "solid",
+            "BindingDB_ID": "50009859",
+            "CAS_Number": "15687-27-1",
+            "KEGG_Compound_ID": "C01588",
+            "degree": 1
+        },
+        {
+            "label": "protein",
+            "id": 178165,
+            "OMIM_id": "600067",
+            "Description": "UDP glucuronosyltransferase family 2 member B4",
+            "Entrez_id": "Entrez-7363",
+            "Chromosome": "4",
+            "Tax_id": "9606",
+            "Gene_Name": "UGT2B4",
+            "GenBank_Protein_ID": "37589",
+            "Name": "UDP-glucuronosyltransferase 2B4",
+            "UniProt_ID": "P06133",
+            "Uniprot_Title": "UD2B4_HUMAN",
+            "TTD_target_type": "/",
+            "GenBank_Gene_ID": "Y00317",
+            "Map_location": "4q13.3",
+            "HGNC_ID": "HGNC:12553",
+            "Symmap_ID": "SMTT11686",
+            "Node_id": "Entrez-7363",
+            "Type_of_gene": "protein-coding",
+            "Ensembl_id": "ENSG00000156096",
+            "Gene_alias": "UDPGT2B4, UGT2B11, UDPGTH1, HLUG25, UDPGTh-1",
+            "Target_id": "HBTAR004270",
+            "Species": "Humans",
+            "degree": 0.06930693069306931
+        },
+        {
+            "label": "protein",
+            "id": 179163,
+            "TTD_target_id": "T70680",
+            "OMIM_id": "607581",
+            "Description": "solute carrier family 22 member 8",
+            "Entrez_id": "Entrez-9376",
+            "Chromosome": "11",
+            "Tax_id": "9606",
+            "Gene_Name": "SLC22A8",
+            "GenBank_Protein_ID": "4378059",
+            "Name": "Solute carrier family 22 member 8",
+            "UniProt_ID": "Q8TCC7",
+            "Uniprot_Title": "S22A8_HUMAN",
+            "TTD_target_type": "Successful target",
+            "GenBank_Gene_ID": "AF097491",
+            "Map_location": "11q12.3",
+            "HGNC_ID": "HGNC:10972",
+            "Symmap_ID": "SMTT10479",
+            "Node_id": "Entrez-9376",
+            "Type_of_gene": "protein-coding",
+            "Ensembl_id": "ENSG00000149452",
+            "Gene_alias": "OAT3",
+            "Target_id": "HBTAR005190",
+            "Species": "Humans",
+            "degree": 0.0297029702970297
+        },
+        {
+            "label": "protein",
+            "id": 179159,
+            "OMIM_id": "607582",
+            "Description": "solute carrier family 22 member 6",
+            "Entrez_id": "Entrez-9356",
+            "Chromosome": "11",
+            "Tax_id": "9606",
+            "Gene_Name": "SLC22A6",
+            "GenBank_Protein_ID": "3831566",
+            "Name": "Solute carrier family 22 member 6",
+            "UniProt_ID": "Q4U2R8",
+            "Uniprot_Title": "S22A6_HUMAN",
+            "TTD_target_type": "/",
+            "GenBank_Gene_ID": "AF057039",
+            "Map_location": "11q12.3",
+            "HGNC_ID": "HGNC:10970",
+            "Symmap_ID": "SMTT10477",
+            "Node_id": "Entrez-9356",
+            "Type_of_gene": "protein-coding",
+            "GenAtlas_ID": "hROAT1",
+            "Ensembl_id": "ENSG00000197901",
+            "Gene_alias": "PAHT, OAT1, HOAT1, ROAT1",
+            "Target_id": "HBTAR005176",
+            "Species": "Humans",
+            "degree": 0.0297029702970297
+        },
+        {
+            "label": "protein",
+            "id": 178577,
+            "TTD_target_id": "T66665",
+            "OMIM_id": "600262",
+            "Description": "prostaglandin-endoperoxide synthase 2",
+            "Entrez_id": "Entrez-5743",
+            "Chromosome": "1",
+            "Tax_id": "9606",
+            "Gene_Name": "PTGS2",
+            "PDB_ID": "1V0X",
+            "GenBank_Protein_ID": "291988",
+            "Name": "Prostaglandin G/H synthase 2",
+            "UniProt_ID": "P35354",
+            "Uniprot_Title": "PGH2_HUMAN",
+            "TTD_target_type": "Successful target",
+            "GenBank_Gene_ID": "L15326",
+            "Map_location": "1q31.1",
+            "HGNC_ID": "HGNC:9605",
+            "Symmap_ID": "SMTT02777",
+            "Node_id": "Entrez-5743",
+            "Type_of_gene": "protein-coding",
+            "GenAtlas_ID": "PTGS2",
+            "Ensembl_id": "ENSG00000073756",
+            "Gene_alias": "GRIPGHS, PGHS-2, hCox-2, PGG/HS, COX2, PHS-2, COX-2",
+            "Target_id": "HBTAR003295",
+            "Species": "Humans",
+            "degree": 0.12871287128712872
+        },
+        {
+            "label": "protein",
+            "id": 178082,
+            "TTD_target_id": "T08583",
+            "OMIM_id": "188040",
+            "Description": "thrombomodulin",
+            "Entrez_id": "Entrez-7056",
+            "Chromosome": "20",
+            "Tax_id": "9606",
+            "Gene_Name": "THBD",
+            "PDB_ID": "1DX5, 1TMR, 1ADX, 2ADX, 3GIS, 1FGE, 1DQB, 1EGT, 1ZAQ, 1HLT, 1FGD",
+            "GenBank_Protein_ID": "736251",
+            "Name": "Thrombomodulin",
+            "UniProt_ID": "P07204",
+            "Uniprot_Title": "TRBM_HUMAN",
+            "TTD_target_type": "Discontinued target",
+            "GenBank_Gene_ID": "X05495",
+            "Map_location": "20p11.21",
+            "HGNC_ID": "HGNC:11784",
+            "Symmap_ID": "SMTT03461",
+            "Node_id": "Entrez-7056",
+            "Type_of_gene": "protein-coding",
+            "GenAtlas_ID": "THBD",
+            "Ensembl_id": "ENSG00000178726",
+            "Gene_alias": "BDCA3, CD141, AHUS6, THPH12, THRM, TM",
+            "Target_id": "HBTAR004087",
+            "Species": "Humans",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "protein",
+            "id": 178878,
+            "TTD_target_id": "T00569",
+            "OMIM_id": "602883",
+            "Description": "solute carrier organic anion transporter family member 1A2",
+            "Entrez_id": "Entrez-6579",
+            "Chromosome": "12",
+            "Tax_id": "9606",
+            "Gene_Name": "SLCO1A2",
+            "GenBank_Protein_ID": "885978",
+            "Name": "Solute carrier organic anion transporter family member 1A2",
+            "UniProt_ID": "P46721",
+            "Uniprot_Title": "SO1A2_HUMAN",
+            "TTD_target_type": "Research target",
+            "GenBank_Gene_ID": "U21943",
+            "Map_location": "12p12.1",
+            "HGNC_ID": "HGNC:10956",
+            "Symmap_ID": "SMTT10617",
+            "Node_id": "Entrez-6579",
+            "Type_of_gene": "protein-coding",
+            "Ensembl_id": "ENSG00000084453",
+            "Gene_alias": "OATP, OATP1A2, OATP-A, SLC21A3",
+            "Target_id": "HBTAR003800",
+            "Species": "Humans",
+            "degree": 0.06930693069306931
+        },
+        {
+            "label": "protein",
+            "id": 178576,
+            "TTD_target_id": "T60529",
+            "OMIM_id": "176805",
+            "Description": "prostaglandin-endoperoxide synthase 1",
+            "Entrez_id": "Entrez-5742",
+            "Chromosome": "9",
+            "Tax_id": "9606",
+            "Gene_Name": "PTGS1",
+            "GenBank_Protein_ID": "387018",
+            "Name": "Prostaglandin G/H synthase 1",
+            "UniProt_ID": "P23219",
+            "Uniprot_Title": "PGH1_HUMAN",
+            "TTD_target_type": "Successful target",
+            "GenBank_Gene_ID": "M31822",
+            "Map_location": "9q33.2",
+            "HGNC_ID": "HGNC:9604",
+            "Symmap_ID": "SMTT02776",
+            "Node_id": "Entrez-5742",
+            "Type_of_gene": "protein-coding",
+            "GenAtlas_ID": "PTGS1",
+            "Ensembl_id": "ENSG00000095303",
+            "Gene_alias": "PTGHS, COX3, COX1, PGHS1, PGHS-1, PES-1, PHS1, PCOX1, PGG/HS",
+            "Target_id": "HBTAR003294",
+            "Species": "Humans",
+            "degree": 0.0891089108910891
+        },
+        {
+            "label": "protein",
+            "id": 177284,
+            "TTD_target_id": "T58921",
+            "OMIM_id": "601487",
+            "Description": "peroxisome proliferator activated receptor gamma",
+            "Entrez_id": "Entrez-5468",
+            "Chromosome": "3",
+            "Tax_id": "9606",
+            "Gene_Name": "PPARG",
+            "PDB_ID": "4CI5, 2Q8S, 3X1I, 3QT0, 2G0H, 3KMG, 2VV0, 3LMP, 2ZK0, 4R2U, 4A4W, 3OSW, 2P4Y, 4A4V, 3TY0, 3V9V, 4F9M, 4XTA, 3X1H, 3OSI, 3R5N, 2OM9, 2I4P, 2ZK2, 3GBK, 2VV1, 2VV3, 4EM9, 3BC5, 3ADT, 3IA6, 3DZY, 3U9Q, 2HFP, 3CDP, 1K74, 4HEE, 3PBA, 1WM0, 3B0Q, 3S9S, 3T03, 3D6D, 2ZVT, 3B3K, 2QMV, 3PRG, 3CWD, 3ADX, 4XLD, 2ZK6, 3H0A, 4FGY, 4E4Q, 3VN2, 3V9T, 3CS8, 2FVJ, 4R6S, 3PO9, 3FUR, 1RDT, 3FEJ, 4EMA, 3VJI, 2ZK1, 1ZGY, 2VST, 4L98, 3ADU, 2Q6R, 3WJ5, 2PRG, 3E00, 3HO0, 3HOD, 4E4K, 4O8F, 3B1M, 1I7I, 3VSO, 3G9E, 3VSP, 1PRG, 4JAZ, 2Q59, 2VV2, 2VSR, 2HWQ, 4PWL, 3SZ1, 2ZK4, 3AN4, 2ZNO, 3R8I, 2GTK, 4PRG, 2POB, 3NOA, 4JL4, 3ET0, 3ADS, 2HWR, 2I4Z, 4Y29, 2XKW, 2ZK5, 2Q6S, 2Q5S, 1KNU, 3WMH, 4PVU, 2G0G, 3AN3, 1ZEO, 4XUM, 3ADW, 3WJ4, 1NYX, 2VV4, 2ATH, 1FM6, 2F4B, 3K8S, 3V9Y, 2YFE, 3VJH, 2Q5P, 1FM9, 3ET3, 2I4J, 3B0R, 3R8A, 4L96, 3ADV, 2Q61, 4OJ4, 3DZU, 3CDS, 2ZK3",
+            "GenBank_Protein_ID": "1711117",
+            "Name": "Peroxisome proliferator-activated receptor gamma",
+            "UniProt_ID": "P37231",
+            "Uniprot_Title": "PPARG_HUMAN",
+            "TTD_target_type": "Successful target",
+            "GenBank_Gene_ID": "U79012",
+            "Map_location": "3p25.2",
+            "HGNC_ID": "HGNC:9236",
+            "Symmap_ID": "SMTT02681",
+            "Node_id": "Entrez-5468",
+            "Type_of_gene": "protein-coding",
+            "GenAtlas_ID": "PPARG",
+            "Ensembl_id": "ENSG00000132170",
+            "Gene_alias": "PPARG5, GLM1, NR1C3, CIMT1, PPARG1, PPARgamma, PPARG2",
+            "Target_id": "HBTAR003112",
+            "Species": "Humans",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "protein",
+            "id": 178732,
+            "OMIM_id": "600353",
+            "Description": "S100 calcium binding protein A7",
+            "Entrez_id": "Entrez-6278",
+            "Chromosome": "1",
+            "Tax_id": "9606",
+            "Gene_Name": "S100A7",
+            "PDB_ID": "2WOR, 2WND, 2PSR, 4AQJ, 1PSR, 3PSR, 2WOS",
+            "GenBank_Protein_ID": "190668",
+            "Name": "Protein S100-A7",
+            "UniProt_ID": "P31151",
+            "Uniprot_Title": "S10A7_HUMAN",
+            "TTD_target_type": "/",
+            "GenBank_Gene_ID": "M86757",
+            "Map_location": "1q21.3",
+            "HGNC_ID": "HGNC:10497",
+            "Symmap_ID": "SMTT10176",
+            "Node_id": "Entrez-6278",
+            "Type_of_gene": "protein-coding",
+            "Ensembl_id": "ENSG00000143556",
+            "Gene_alias": "PSOR1, S100A7c",
+            "Target_id": "HBTAR003596",
+            "Species": "Humans",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "protein",
+            "id": 177195,
+            "TTD_target_id": "T25258",
+            "OMIM_id": "171050",
+            "Description": "ATP binding cassette subfamily B member 1",
+            "Entrez_id": "Entrez-5243",
+            "Chromosome": "7",
+            "Tax_id": "9606",
+            "Gene_Name": "ABCB1",
+            "GenBank_Protein_ID": "307180",
+            "Name": "Multidrug resistance protein 1",
+            "UniProt_ID": "P08183",
+            "Uniprot_Title": "MDR1_HUMAN",
+            "TTD_target_type": "Successful target",
+            "GenBank_Gene_ID": "M14758",
+            "Map_location": "7q21.12",
+            "HGNC_ID": "HGNC:40",
+            "Symmap_ID": "SMTT00016",
+            "Node_id": "Entrez-5243",
+            "Type_of_gene": "protein-coding",
+            "GenAtlas_ID": "ABCB1",
+            "Ensembl_id": "ENSG00000085563",
+            "Gene_alias": "P-GP, ABC20, PGY1, CLCS, CD243, MDR1, GP170",
+            "Target_id": "HBTAR002972",
+            "Species": "Humans",
+            "degree": 0.0297029702970297
+        },
+        {
+            "label": "protein",
+            "id": 176461,
+            "OMIM_id": "134640",
+            "Description": "fatty acid binding protein 2",
+            "Entrez_id": "Entrez-2169",
+            "Chromosome": "4",
+            "Tax_id": "9606",
+            "Gene_Name": "FABP2",
+            "PDB_ID": "2MJI, 1KZW, 3AKM, 2MO5, 1KZX, 3IFB",
+            "GenBank_Protein_ID": "46854681",
+            "Name": "Fatty acid-binding protein, intestinal",
+            "UniProt_ID": "P12104",
+            "Uniprot_Title": "FABPI_HUMAN",
+            "TTD_target_type": "/",
+            "GenBank_Gene_ID": "BC069466",
+            "Map_location": "4q26",
+            "HGNC_ID": "HGNC:3556",
+            "Symmap_ID": "SMTT06449",
+            "Node_id": "Entrez-2169",
+            "Type_of_gene": "protein-coding",
+            "Ensembl_id": "ENSG00000145384",
+            "Gene_alias": "FABPI, I-FABP",
+            "Target_id": "HBTAR001318",
+            "Species": "Humans",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "protein",
+            "id": 177281,
+            "OMIM_id": "606428",
+            "Description": "UDP glucuronosyltransferase family 1 member A3",
+            "Entrez_id": "Entrez-54659",
+            "Chromosome": "2",
+            "Tax_id": "9606",
+            "Gene_Name": "UGT1A3",
+            "GenBank_Protein_ID": "340135",
+            "Name": "UDP-glucuronosyltransferase 1-3",
+            "UniProt_ID": "P35503",
+            "Uniprot_Title": "UD13_HUMAN",
+            "TTD_target_type": "/",
+            "GenBank_Gene_ID": "M84127",
+            "Map_location": "2q37.1",
+            "HGNC_ID": "HGNC:12535",
+            "Symmap_ID": "SMTT11673",
+            "Node_id": "Entrez-54659",
+            "Type_of_gene": "protein-coding",
+            "Ensembl_id": "ENSG00000243135",
+            "Gene_alias": "UDPGT 1-3, UGT-1C, UGT1A3S, UGT1C, UGT1.3, UDPGT, UGT1-03",
+            "Target_id": "HBTAR007974",
+            "Species": "Humans",
+            "degree": 0.0891089108910891
+        },
+        {
+            "label": "protein",
+            "id": 178655,
+            "TTD_target_id": "T47387",
+            "OMIM_id": "151430",
+            "Description": "BCL2 apoptosis regulator",
+            "Entrez_id": "Entrez-596",
+            "Chromosome": "18",
+            "Tax_id": "9606",
+            "Gene_Name": "BCL2",
+            "PDB_ID": "4IEH, 4LVT, 2O22, 2O21, 1G5M, 1YSW, 2O2F, 4LXD, 5AGX, 2XA0, 4MAN, 2W3L, 1GJH, 5AGW, 4AQ3",
+            "GenBank_Protein_ID": "179367",
+            "Name": "Apoptosis regulator Bcl-2",
+            "UniProt_ID": "P10415",
+            "Uniprot_Title": "BCL2_HUMAN",
+            "TTD_target_type": "Clinical Trial target",
+            "GenBank_Gene_ID": "M13994",
+            "Map_location": "18q21.33",
+            "HGNC_ID": "HGNC:990",
+            "Symmap_ID": "SMTT00361",
+            "Node_id": "Entrez-596",
+            "Type_of_gene": "protein-coding",
+            "GenAtlas_ID": "BCL2",
+            "Ensembl_id": "ENSG00000171791",
+            "Gene_alias": "PPP1R50, Bcl-2",
+            "Target_id": "HBTAR000360",
+            "Species": "Humans",
+            "degree": 0.04950495049504951
+        },
+        {
+            "label": "protein",
+            "id": 178166,
+            "OMIM_id": "600068",
+            "Description": "UDP glucuronosyltransferase family 2 member B7",
+            "Entrez_id": "Entrez-7364",
+            "Chromosome": "4",
+            "Tax_id": "9606",
+            "Gene_Name": "UGT2B7",
+            "PDB_ID": "2O6L",
+            "GenBank_Protein_ID": "340080",
+            "Name": "UDP-glucuronosyltransferase 2B7",
+            "UniProt_ID": "P16662",
+            "Uniprot_Title": "UD2B7_HUMAN",
+            "TTD_target_type": "/",
+            "GenBank_Gene_ID": "J05428",
+            "Map_location": "4q13.2",
+            "HGNC_ID": "HGNC:12554",
+            "Symmap_ID": "SMTT11687",
+            "Node_id": "Entrez-7364",
+            "Type_of_gene": "protein-coding",
+            "Ensembl_id": "ENSG00000171234",
+            "Gene_alias": "UDPGT2B7, UDPGT 2B9, UDPGTh-2, UDPGTH2, UDPGT 2B7, UGT2B9",
+            "Target_id": "HBTAR004271",
+            "Species": "Humans",
+            "degree": 0.06930693069306931
+        },
+        {
+            "label": "protein",
+            "id": 141944,
+            "TTD_target_id": "T11288",
+            "OMIM_id": "158343",
+            "Description": "ATP binding cassette subfamily C member 1",
+            "Entrez_id": "Entrez-4363",
+            "Chromosome": "16",
+            "Tax_id": "9606",
+            "Gene_Name": "ABCC1",
+            "PDB_ID": "4C3Z, 2CBZ",
+            "GenBank_Protein_ID": "1835659",
+            "Name": "Multidrug resistance-associated protein 1",
+            "UniProt_ID": "P33527",
+            "Uniprot_Title": "MRP1_HUMAN",
+            "TTD_target_type": "Successful target",
+            "GenBank_Gene_ID": "L05628",
+            "Map_location": "16p13.11",
+            "HGNC_ID": "HGNC:51",
+            "Symmap_ID": "SMTT00022",
+            "Node_id": "Entrez-4363",
+            "Type_of_gene": "protein-coding",
+            "GenAtlas_ID": "ABCC1",
+            "Ensembl_id": "ENSG00000103222",
+            "Gene_alias": "MRP1, ABCC, ABC29, GS-X, MRP",
+            "Target_id": "HBTAR002542",
+            "Species": "Humans",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "protein",
+            "id": 177374,
+            "OMIM_id": "607097",
+            "Description": "solute carrier family 22 member 11",
+            "Entrez_id": "Entrez-55867",
+            "Chromosome": "11",
+            "Tax_id": "9606",
+            "Gene_Name": "SLC22A11",
+            "GenBank_Protein_ID": "7707622",
+            "Name": "Solute carrier family 22 member 11",
+            "UniProt_ID": "Q9NSA0",
+            "Uniprot_Title": "S22AB_HUMAN",
+            "TTD_target_type": "/",
+            "GenBank_Gene_ID": "AB026116",
+            "Map_location": "11q13.1",
+            "HGNC_ID": "HGNC:18120",
+            "Symmap_ID": "SMTT10468",
+            "Node_id": "Entrez-55867",
+            "Type_of_gene": "protein-coding",
+            "GenAtlas_ID": "SLC22A11",
+            "Ensembl_id": "ENSG00000168065",
+            "Gene_alias": "OAT4, hOAT4",
+            "Target_id": "HBTAR008492",
+            "Species": "Humans",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "protein",
+            "id": 177278,
+            "TTD_target_id": "T86591",
+            "OMIM_id": "170998",
+            "Description": "peroxisome proliferator activated receptor alpha",
+            "Entrez_id": "Entrez-5465",
+            "Chromosome": "22",
+            "Tax_id": "9606",
+            "Gene_Name": "PPARA",
+            "PDB_ID": "2P54, 3KDT, 2REW, 2NPA, 3SP6, 1I7G, 1K7L, 3VI8, 2ZNN, 3FEI, 3ET1, 4CI4, 1KKQ, 3KDU, 4BCR, 3G8I",
+            "GenBank_Protein_ID": "307341",
+            "Name": "Peroxisome proliferator-activated receptor alpha",
+            "UniProt_ID": "Q07869",
+            "Uniprot_Title": "PPARA_HUMAN",
+            "TTD_target_type": "Successful target",
+            "GenBank_Gene_ID": "L02932",
+            "Map_location": "22q13.31",
+            "HGNC_ID": "HGNC:9232",
+            "Symmap_ID": "SMTT02679",
+            "Node_id": "Entrez-5465",
+            "Type_of_gene": "protein-coding",
+            "GenAtlas_ID": "PPARA",
+            "Ensembl_id": "ENSG00000186951",
+            "Gene_alias": "NR1C1, PPARalpha, PPAR, hPPAR",
+            "Target_id": "HBTAR003110",
+            "Species": "Humans",
+            "degree": 0.0297029702970297
+        },
+        {
+            "label": "protein",
+            "id": 177277,
+            "OMIM_id": "606434",
+            "Description": "UDP glucuronosyltransferase family 1 member A9",
+            "Entrez_id": "Entrez-54600",
+            "Chromosome": "2",
+            "Tax_id": "9606",
+            "Gene_Name": "UGT1A9",
+            "GenBank_Protein_ID": "7690346",
+            "Name": "UDP-glucuronosyltransferase 1-9",
+            "UniProt_ID": "O60656",
+            "Uniprot_Title": "UD19_HUMAN",
+            "TTD_target_type": "/",
+            "GenBank_Gene_ID": "S55985",
+            "Map_location": "2q37.1",
+            "HGNC_ID": "HGNC:12541",
+            "Symmap_ID": "SMTT11678",
+            "Node_id": "Entrez-54600",
+            "Type_of_gene": "protein-coding",
+            "Ensembl_id": "ENSG00000241119",
+            "Gene_alias": "UGT-1I, LUGP4, UGT1-09, HLUGP4, UGT1A9S, UGT1AI, UGT1.9, UDPGT, UGT1-9, UDPGT 1-9, UGT1I",
+            "Target_id": "HBTAR007963",
+            "Species": "Humans",
+            "degree": 0.10891089108910891
+        },
+        {
+            "label": "protein",
+            "id": 142968,
+            "TTD_target_id": "T90391",
+            "OMIM_id": "124010",
+            "Description": "cytochrome P450 family 3 subfamily A member 4",
+            "Entrez_id": "Entrez-1576",
+            "Chromosome": "7",
+            "Tax_id": "9606",
+            "Gene_Name": "CYP3A4",
+            "PDB_ID": "3UA1, 4K9U, 1W0E, 4NY4, 4I3Q, 4K9T, 2J0D, 1TQN, 4I4G, 1W0G, 2V0M, 4D78, 4K9W, 3TJS, 4K9X, 3NXU, 4K9V, 4D6Z, 1W0F, 4D75, 4D7D, 5A1R, 5A1P, 4I4H",
+            "Name": "Cytochrome P450 3A4",
+            "UniProt_ID": "P08684",
+            "Uniprot_Title": "CP3A4_HUMAN",
+            "TTD_target_type": "Clinical Trial target",
+            "GenBank_Gene_ID": "M18907",
+            "Map_location": "7q22.1",
+            "HGNC_ID": "HGNC:2637",
+            "Symmap_ID": "SMTT00883",
+            "Node_id": "Entrez-1576",
+            "Type_of_gene": "protein-coding",
+            "GenAtlas_ID": "CYP3A4",
+            "Ensembl_id": "ENSG00000160868",
+            "Gene_alias": "CYPIIIA4, CYP3A, CP34, NF-25, CP33, P450C3, CYPIIIA3, P450PCN1, CYP3A3, HLP",
+            "Target_id": "HBTAR000964",
+            "Species": "Humans",
+            "degree": 0.16831683168316833
+        },
+        {
+            "label": "protein",
+            "id": 176441,
+            "TTD_target_id": "T63068",
+            "OMIM_id": "103600",
+            "Description": "albumin",
+            "Entrez_id": "Entrez-213",
+            "Chromosome": "4",
+            "Tax_id": "9606",
+            "Gene_Name": "ALB",
+            "PDB_ID": "2BXL, 2BXE, 4K71, 2BXB, 2XVW, 2BXF, 1HK2, 3JQZ, 1E7F, 4EMX, 1HK3, 3SQJ, 2BXQ, 2BXP, 2YDF, 2XVV, 1GNI, 1E7C, 1UOR, 1AO6, 4BKE, 3TDL, 4K2C, 2XVU, 1HK1, 2BXM, 4L9K, 1BKE, 1BJ5, 1BM0, 2N0X, 4L8U, 4G04, 2BXI, 2XVQ, 1E7H, 2ESG, 2BXA, 4L9Q, 1E7A, 3LU8, 1H9Z, 3B9L, 3B9M, 1E7B, 2BXC, 2BXK, 2BXG, 1E78, 2BXO, 3JRY, 4LB2, 4IW1, 3LU6, 1E7I, 4S1Y, 4LB9, 1E7G, 2BX8, 4G03, 3LU7, 4N0U, 2I30, 4LA0, 2VDB, 2BXN, 4HGK, 4N0F, 4E99, 2VUF, 1O9X, 3UIV, 2XW1, 3A73, 1HA2, 2XW0, 4IW2, 1E7E, 1GNJ, 2BXH, 4HGM, 3CX9, 1HK4, 1YSX, 2I2Z, 2XSI, 1HK5, 2VUE, 1N5U, 2BXD, 1TF0",
+            "GenBank_Protein_ID": "28590",
+            "Name": "Serum albumin",
+            "UniProt_ID": "P02768",
+            "Uniprot_Title": "ALBU_HUMAN",
+            "TTD_target_type": "Successful target",
+            "GenBank_Gene_ID": "V00494",
+            "Map_location": "4q13.3",
+            "HGNC_ID": "HGNC:399",
+            "Symmap_ID": "SMTT00150",
+            "Node_id": "Entrez-213",
+            "Type_of_gene": "protein-coding",
+            "GenAtlas_ID": "ALB",
+            "Ensembl_id": "ENSG00000163631",
+            "Gene_alias": "PRO0883, PRO0903, HSA, PRO1341",
+            "Target_id": "HBTAR000135",
+            "Species": "Humans",
+            "degree": 0.0891089108910891
+        },
+        {
+            "label": "protein",
+            "id": 176761,
+            "TTD_target_id": "T17427",
+            "OMIM_id": "606672",
+            "Description": "glycoprotein Ib platelet subunit alpha",
+            "Entrez_id": "Entrez-2811",
+            "Chromosome": "17",
+            "Tax_id": "9606",
+            "Gene_Name": "GP1BA",
+            "PDB_ID": "1OOK, 1P8V, 4CH8, 1P9A, 4MGX, 2BP3, 3PMH, 1M0Z, 1M10, 1SQ0, 4C2A, 3P72, 4C2B, 1K13, 1U0N, 4CH2, 1QYY, 1GWB",
+            "GenBank_Protein_ID": "306793",
+            "Name": "Platelet glycoprotein Ib alpha chain",
+            "UniProt_ID": "P07359",
+            "Uniprot_Title": "GP1BA_HUMAN",
+            "TTD_target_type": "Clinical Trial target",
+            "GenBank_Gene_ID": "J02940",
+            "Map_location": "17p13.2",
+            "HGNC_ID": "HGNC:4439",
+            "Symmap_ID": "SMTT01437",
+            "Node_id": "Entrez-2811",
+            "Type_of_gene": "protein-coding",
+            "GenAtlas_ID": "GP1BA",
+            "Ensembl_id": "ENSG00000185245",
+            "Gene_alias": "BDPLT3, DBPLT3, BDPLT1, BSS, VWDP, CD42b-alpha, CD42B, GPIbA, GPIbalpha, GP1B",
+            "Target_id": "HBTAR001627",
+            "Species": "Humans",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "protein",
+            "id": 142959,
+            "OMIM_id": "124020",
+            "Description": "cytochrome P450 family 2 subfamily C member 19",
+            "Entrez_id": "Entrez-1557",
+            "Chromosome": "10",
+            "Tax_id": "9606",
+            "Gene_Name": "CYP2C19",
+            "PDB_ID": "4GQS",
+            "GenBank_Protein_ID": "181344",
+            "Name": "Cytochrome P450 2C19",
+            "UniProt_ID": "P33261",
+            "Uniprot_Title": "CP2CJ_HUMAN",
+            "TTD_target_type": "/",
+            "GenBank_Gene_ID": "M61854",
+            "Map_location": "10q23.33",
+            "HGNC_ID": "HGNC:2621",
+            "Symmap_ID": "SMTT00876",
+            "Node_id": "Entrez-1557",
+            "Type_of_gene": "protein-coding",
+            "Ensembl_id": "ENSG00000165841",
+            "Gene_alias": "CYPIIC19, P450IIC19, CYPIIC17, CPCJ, P450C2C, CYP2C",
+            "Target_id": "HBTAR000956",
+            "Species": "Humans",
+            "degree": 0.10891089108910891
+        },
+        {
+            "label": "protein",
+            "id": 142961,
+            "TTD_target_id": "T19244",
+            "OMIM_id": "601130",
+            "Description": "cytochrome P450 family 2 subfamily C member 9",
+            "Entrez_id": "Entrez-1559",
+            "Chromosome": "10",
+            "Tax_id": "9606",
+            "Gene_Name": "CYP2C9",
+            "PDB_ID": "4NZ2, 1OG2, 1OG5, 1R9O",
+            "Name": "Cytochrome P450 2C9",
+            "UniProt_ID": "P11712",
+            "Uniprot_Title": "CP2C9_HUMAN",
+            "TTD_target_type": "Successful target",
+            "GenBank_Gene_ID": "AY341248",
+            "Map_location": "10q23.33",
+            "HGNC_ID": "HGNC:2623",
+            "Symmap_ID": "SMTT00878",
+            "Node_id": "Entrez-1559",
+            "Type_of_gene": "protein-coding",
+            "GenAtlas_ID": "CYP2C9",
+            "Ensembl_id": "ENSG00000138109",
+            "Gene_alias": "CYP2C10, P450IIC9, CYPIIC9, CYP2C, CPC9",
+            "Target_id": "HBTAR000958",
+            "Species": "Humans",
+            "degree": 0.18811881188118812
+        },
+        {
+            "label": "protein",
+            "id": 175947,
+            "TTD_target_id": "T34064",
+            "OMIM_id": "604988",
+            "Description": "solute carrier organic anion transporter family member 2B1",
+            "Entrez_id": "Entrez-11309",
+            "Chromosome": "11",
+            "Tax_id": "9606",
+            "Gene_Name": "SLCO2B1",
+            "GenBank_Protein_ID": "5006263",
+            "Name": "Solute carrier organic anion transporter family member 2B1",
+            "UniProt_ID": "O94956",
+            "Uniprot_Title": "SO2B1_HUMAN",
+            "TTD_target_type": "Research target",
+            "GenBank_Gene_ID": "AB026256",
+            "Map_location": "11q13.4",
+            "HGNC_ID": "HGNC:10962",
+            "Symmap_ID": "SMTT10618",
+            "Node_id": "Entrez-11309",
+            "Type_of_gene": "protein-coding",
+            "GenAtlas_ID": "SLCO2B1",
+            "Ensembl_id": "ENSG00000137491",
+            "Gene_alias": "OATP-B, OATP2B1, SLC21A9, OATPB",
+            "Target_id": "HBTAR006300",
+            "Species": "Humans",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "protein",
+            "id": 175256,
+            "TTD_target_id": "T39919",
+            "OMIM_id": "605250",
+            "Description": "ATP binding cassette subfamily C member 4",
+            "Entrez_id": "Entrez-10257",
+            "Chromosome": "13",
+            "Tax_id": "9606",
+            "Gene_Name": "ABCC4",
+            "GenBank_Protein_ID": "3335173",
+            "Name": "Multidrug resistance-associated protein 4",
+            "UniProt_ID": "O15439",
+            "Uniprot_Title": "MRP4_HUMAN",
+            "TTD_target_type": "Research target",
+            "GenBank_Gene_ID": "AF071202",
+            "Map_location": "13q32.1",
+            "HGNC_ID": "HGNC:55",
+            "Symmap_ID": "SMTT00024",
+            "Node_id": "Entrez-10257",
+            "Type_of_gene": "protein-coding",
+            "GenAtlas_ID": "ABCC4",
+            "Ensembl_id": "ENSG00000125257",
+            "Gene_alias": "MOATB, MOAT-B, MRP4",
+            "Target_id": "HBTAR005729",
+            "Species": "Humans",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "protein",
+            "id": 142960,
+            "OMIM_id": "601129",
+            "Description": "cytochrome P450 family 2 subfamily C member 8",
+            "Entrez_id": "Entrez-1558",
+            "Chromosome": "10",
+            "Tax_id": "9606",
+            "Gene_Name": "CYP2C8",
+            "PDB_ID": "1PQ2, 2NNI, 2VN0, 2NNH, 2NNJ",
+            "Name": "Cytochrome P450 2C8",
+            "UniProt_ID": "P10632",
+            "Uniprot_Title": "CP2C8_HUMAN",
+            "TTD_target_type": "/",
+            "GenBank_Gene_ID": "M17397",
+            "Map_location": "10q23.33",
+            "HGNC_ID": "HGNC:2622",
+            "Symmap_ID": "SMTT00877",
+            "Node_id": "Entrez-1558",
+            "Type_of_gene": "protein-coding",
+            "GenAtlas_ID": "CYP2C8",
+            "Ensembl_id": "ENSG00000138115",
+            "Gene_alias": "CPC8, CYP2C8DM, CYPIIC8, MP-12/MP-20",
+            "Target_id": "HBTAR000957",
+            "Species": "Humans",
+            "degree": 0.18811881188118812
+        },
+        {
+            "label": "protein",
+            "id": 175877,
+            "TTD_target_id": "T97621",
+            "OMIM_id": "602421",
+            "Description": "CF transmembrane conductance regulator",
+            "Entrez_id": "Entrez-1080",
+            "Chromosome": "7",
+            "Tax_id": "9606",
+            "Gene_Name": "CFTR",
+            "PDB_ID": "3ISW, 3GD7, 2PZG, 1NBD, 2PZF, 2PZE, 1XMI, 2BBT, 2LOB, 2BBS, 1XMJ, 2BBO",
+            "GenBank_Protein_ID": "180332",
+            "Name": "Cystic fibrosis transmembrane conductance regulator",
+            "UniProt_ID": "P13569",
+            "Uniprot_Title": "CFTR_HUMAN",
+            "TTD_target_type": "Successful target",
+            "GenBank_Gene_ID": "M28668",
+            "Map_location": "7q31.2",
+            "HGNC_ID": "HGNC:1884",
+            "Symmap_ID": "SMTT00622",
+            "Node_id": "Entrez-1080",
+            "Type_of_gene": "protein-coding",
+            "GenAtlas_ID": "CFTR",
+            "Ensembl_id": "ENSG00000001626",
+            "Gene_alias": "ABC35, MRP7, ABCC7, CF, TNR-CFTR, dJ760C5.1, CFTR/MRP",
+            "Target_id": "HBTAR000673",
+            "Species": "Humans",
+            "degree": 0.0297029702970297
+        },
+        {
+            "label": "symptom",
+            "id": 151058,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C1565489; C0035078",
+            "Detection_Methods": "NLP_indication; NLP_precondition; text_mention",
+            "Node_id": "C1565489",
+            "SE_Name": "Renal impairment; Renal failure",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C1565489; C0035078",
+            "IND_Name": "Renal Insufficiency",
+            "degree": 0.019801980198019802
+        },
+        {
+            "label": "symptom",
+            "id": 151184,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C3495559",
+            "Detection_Methods": "NLP_indication; NLP_precondition; text_mention",
+            "Node_id": "C3495559",
+            "SE_Name": "Juvenile idiopathic arthritis",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C3495559",
+            "IND_Name": "Juvenile arthritis",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 150944,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0948873; C0021400",
+            "Detection_Methods": "NLP_indication; text_mention",
+            "Node_id": "C0948873",
+            "SE_Name": "Influenza; Flu symptoms",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0948873; C0021400",
+            "IND_Name": "Flu symptoms",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 150936,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0412784; C0948482",
+            "Detection_Methods": "NLP_indication; text_mention",
+            "Node_id": "C0948482",
+            "SE_Name": "Analgesic therapy; Analgesic effect",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0412784; C0948482",
+            "IND_Name": "Analgesic effect",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 150619,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0234215",
+            "Detection_Methods": "NLP_indication; text_mention",
+            "Node_id": "C0234215",
+            "SE_Name": "Discomfort",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0234215",
+            "IND_Name": "Sensory Discomfort",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 152210,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0567085",
+            "Detection_Methods": "text_mention",
+            "Node_id": "C0567085",
+            "SE_Name": "Uterine pain",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0567085",
+            "IND_Name": "Pain of uterus",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 150412,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0149875; C0013390",
+            "Detection_Methods": "NLP_indication; NLP_precondition; text_mention",
+            "Node_id": "C0149875",
+            "IND_Name": "Primary dysmenorrhea",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 150396,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C3495559; C0087031",
+            "Detection_Methods": "NLP_indication; text_mention",
+            "Node_id": "C0087031",
+            "IND_Name": "Juvenile-Onset Still Disease",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 151965,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0311223; C0031037",
+            "Detection_Methods": "NLP_indication",
+            "Node_id": "C0311223",
+            "SE_Name": "Frozen shoulder; Periarthritis",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0311223; C0031037",
+            "IND_Name": "Frozen shoulder",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 151842,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0263907; C0031037",
+            "Detection_Methods": "text_mention",
+            "Node_id": "C0263907",
+            "IND_Name": "Capsulitis",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 151809,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C2363731; C2363730; C0242429",
+            "Detection_Methods": "NLP_indication; text_mention",
+            "Node_id": "C0242429",
+            "SE_Name": "Oropharyngeal discomfort; Oropharyngeal pain; Throat sore",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C2363731; C2363730; C0242429",
+            "IND_Name": "Sore Throat",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 150043,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0033893",
+            "Detection_Methods": "NLP_indication; text_mention",
+            "Node_id": "C0033893",
+            "SE_Name": "Tension headache",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0033893",
+            "IND_Name": "Tension Headache",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 150229,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0039520",
+            "Detection_Methods": "NLP_indication; text_mention",
+            "Node_id": "C0039520",
+            "SE_Name": "Tenosynovitis",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0039520",
+            "IND_Name": "Tenosynovitis",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 150228,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0039503",
+            "Detection_Methods": "NLP_indication; text_mention",
+            "Node_id": "C0039503",
+            "SE_Name": "Tendonitis",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0039503",
+            "IND_Name": "Tendinitis",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 150193,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0038013",
+            "Detection_Methods": "NLP_indication; NLP_precondition; text_mention",
+            "Node_id": "C0038013",
+            "SE_Name": "Ankylosing spondylitis",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0038013",
+            "IND_Name": "Ankylosing spondylitis",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 149947,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0029882",
+            "Detection_Methods": "NLP_indication; NLP_precondition; text_mention",
+            "Node_id": "C0029882",
+            "SE_Name": "Otitis media",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0029882",
+            "IND_Name": "Otitis Media",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 149939,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0029408",
+            "Detection_Methods": "NLP_indication; NLP_precondition; text_mention",
+            "Node_id": "C0029408",
+            "SE_Name": "Osteoarthritis",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0029408",
+            "IND_Name": "Degenerative polyarthritis",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 149823,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0024141",
+            "Detection_Methods": "NLP_indication; NLP_precondition; text_mention",
+            "Node_id": "C0024141",
+            "SE_Name": "Systemic lupus erythematosus",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0024141",
+            "IND_Name": "Lupus Erythematosus, Systemic",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 149873,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0037763; C0026821",
+            "Detection_Methods": "NLP_indication; text_mention",
+            "Node_id": "C0026821",
+            "SE_Name": "Cramp muscle; Muscle spasms",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0037763; C0026821",
+            "IND_Name": "Muscle Cramp",
+            "degree": 0.019801980198019802
+        },
+        {
+            "label": "symptom",
+            "id": 129878,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0013274",
+            "Detection_Methods": "NLP_indication; NLP_precondition; text_mention",
+            "Node_id": "C0013274",
+            "SE_Name": "Patent ductus arteriosus",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0013274",
+            "IND_Name": "Patent ductus arteriosus",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 129816,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0009782",
+            "Detection_Methods": "NLP_indication; NLP_precondition; text_mention",
+            "Node_id": "C0009782",
+            "SE_Name": "Connective tissue disorder",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0009782",
+            "IND_Name": "Connective Tissue Diseases",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 129692,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0004364",
+            "Detection_Methods": "NLP_precondition; text_mention",
+            "Node_id": "C0004364",
+            "SE_Name": "Autoimmune disorder",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0004364",
+            "IND_Name": "Autoimmune Diseases",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 129739,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0006444",
+            "Detection_Methods": "NLP_indication; text_mention",
+            "Node_id": "C0006444",
+            "SE_Name": "Bursitis",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0006444",
+            "IND_Name": "Bursitis",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 150419,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0150055; C0030193",
+            "Detection_Methods": "NLP_indication; NLP_precondition; text_mention",
+            "Node_id": "C0150055",
+            "SE_Name": "Chronic pain; Pain",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0150055; C0030193",
+            "IND_Name": "Chronic pain",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 151749,
+            "Node_id": "C0221161",
+            "SE_Name": "Hypopnoea; Shallow breathing",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0221161; C0235546",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 151154,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C2830004",
+            "Detection_Methods": "text_mention",
+            "Node_id": "C2830004",
+            "SE_Name": "Somnolence",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C2830004",
+            "IND_Name": "Somnolence",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 151987,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0009241; C0338656",
+            "Detection_Methods": "NLP_indication; text_mention",
+            "Node_id": "C0338656",
+            "SE_Name": "Cognitive disorder; Cognitive impairment",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0009241; C0338656",
+            "IND_Name": "Impaired cognition",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 150365,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0085610",
+            "Detection_Methods": "text_mention",
+            "Node_id": "C0085610",
+            "SE_Name": "Sinus bradycardia",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0085610",
+            "IND_Name": "Sinus bradycardia",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 150364,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0085605",
+            "Detection_Methods": "text_mention",
+            "Node_id": "C0085605",
+            "SE_Name": "Hepatic failure",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0085605",
+            "IND_Name": "Liver Failure",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 154573,
+            "Node_id": "C2609264",
+            "SE_Name": "Colour blindness acquired; Color vision change",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0155018; C2609264",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 153919,
+            "Node_id": "C0520459",
+            "SE_Name": "Necrotising colitis; Necrotizing enterocolitis; Necrotising enterocolitis neonatal",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0520459; C1442826; C0948692",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 156005,
+            "Node_id": "C1720775",
+            "SE_Name": "Renal tubular necrosis",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C1720775",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 151033,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0011053; C1384666",
+            "Detection_Methods": "NLP_precondition; text_mention",
+            "Node_id": "C1384666",
+            "SE_Name": "Deafness; Hearing impaired",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0011053; C1384666",
+            "IND_Name": "hearing impairment",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 155251,
+            "Node_id": "C0574002",
+            "SE_Name": "Foot edema; Local swelling; Oedema peripheral",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0085649; C0853619; C0574002",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 152125,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0497156",
+            "Detection_Methods": "text_mention",
+            "Node_id": "C0497156",
+            "SE_Name": "Lymphadenopathy",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0497156",
+            "IND_Name": "Lymphadenopathy",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 151961,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0302295; C0015230",
+            "Detection_Methods": "NLP_precondition; text_mention",
+            "Node_id": "C0302295",
+            "SE_Name": "Eruption; Rash",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0302295; C0015230",
+            "IND_Name": "Eruptions",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 150344,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0080274",
+            "Detection_Methods": "NLP_indication; text_mention",
+            "Node_id": "C0080274",
+            "SE_Name": "Urinary retention",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0080274",
+            "IND_Name": "Urinary Retention",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 155791,
+            "Node_id": "C1258215",
+            "SE_Name": "Ileus",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C1258215",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 155769,
+            "Node_id": "C1167709",
+            "SE_Name": "Epidermal necrosis",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C1167709",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 150973,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C1145670",
+            "Detection_Methods": "NLP_indication; NLP_precondition; text_mention",
+            "Node_id": "C1145670",
+            "SE_Name": "Respiratory failure",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C1145670",
+            "IND_Name": "Respiratory Failure",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 151906,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0271710; C0020615",
+            "Detection_Methods": "NLP_precondition",
+            "Node_id": "C0271710",
+            "SE_Name": "Hypoglycemic reaction; Hypoglycaemia",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0271710; C0020615",
+            "IND_Name": "Reactive hypoglycemia",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 153530,
+            "Node_id": "C0270934",
+            "SE_Name": "Toxic neuropathy",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0270934",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 154175,
+            "Node_id": "C0857448",
+            "SE_Name": "Serum urea increased; Blood urea increased",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0151539; C0857448",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 126122,
+            "Node_id": "C0853068",
+            "SE_Name": "Glomerular filtration rate decreased",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0853068",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 155442,
+            "Node_id": "C0851353",
+            "SE_Name": "Blood and lymphatic system disorders",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 150795,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0836924",
+            "Detection_Methods": "NLP_indication; text_mention",
+            "Node_id": "C0836924",
+            "SE_Name": "Thrombocytosis",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0836924",
+            "IND_Name": "Thrombocytosis",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 155176,
+            "Node_id": "C0549336",
+            "SE_Name": "Asthma aggravated; Asthma",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0004096; C0549336",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 155105,
+            "Node_id": "C0541799",
+            "SE_Name": "Dysgeusia; Bad taste",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0013378; C0541799",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 155155,
+            "Node_id": "C0547030",
+            "SE_Name": "Visual impairment; Visual disturbance",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0547030; C3665347",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 153490,
+            "Node_id": "C0267596",
+            "SE_Name": "Rectal haemorrhage",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0267596",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 153808,
+            "Node_id": "C0424444",
+            "SE_Name": "Bruxism; Teeth clenching",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0006325; C0424444",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 152092,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0085631; C0424295",
+            "Detection_Methods": "NLP_indication; NLP_precondition; text_mention",
+            "Node_id": "C0424295",
+            "SE_Name": "Hyperkinesia; Agitation",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0085631; C0424295",
+            "IND_Name": "Hyperactive behavior",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 152045,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0162830; C0349506",
+            "Detection_Methods": "text_mention",
+            "Node_id": "C0349506",
+            "SE_Name": "Photosensitivity reaction; Photosensitivity",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0162830; C0349506",
+            "IND_Name": "Photosensitivity of skin",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 152235,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0599918; C0595916",
+            "Detection_Methods": "NLP_precondition; text_mention",
+            "Node_id": "C0599918",
+            "SE_Name": "Nephropathy toxic; Nephrotoxicity",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0599918; C0595916",
+            "IND_Name": "Nephrotoxicity",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 153727,
+            "Node_id": "C0392171",
+            "SE_Name": "Influenza-like symptoms; Influenza like illness",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0521839; C0392171",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 150643,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0235295; C0232487",
+            "Detection_Methods": "text_mention",
+            "Node_id": "C0235295",
+            "SE_Name": "Abdominal distress; Abdominal discomfort",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0235295; C0232487",
+            "IND_Name": "Abdominal distress",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 150631,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0855775; C0235063",
+            "Detection_Methods": "NLP_indication; NLP_precondition; text_mention",
+            "Node_id": "C0235063",
+            "SE_Name": "Pulmonary function test decreased; Respiratory depression",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0855775; C0235063",
+            "IND_Name": "Respiratory Depression",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 151527,
+            "Node_id": "C0151701",
+            "SE_Name": "Pulmonary haemorrhage",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0151701",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 150598,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0233407",
+            "Detection_Methods": "text_mention",
+            "Node_id": "C0233407",
+            "SE_Name": "Disorientation",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0233407",
+            "IND_Name": "Disorientation",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 151512,
+            "Node_id": "C0151664",
+            "SE_Name": "Gastrointestinal perforation",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0151664",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 152003,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0002792; C0340865",
+            "Detection_Methods": "text_mention",
+            "Node_id": "C0340865",
+            "SE_Name": "Anaphylactoid reaction; Anaphylactic shock",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0002792; C0340865",
+            "IND_Name": "Anaphylactoid reaction",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 152694,
+            "Node_id": "C0240059",
+            "SE_Name": "Intraventricular haemorrhage",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0240059",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 150689,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0239981",
+            "Detection_Methods": "text_mention",
+            "Node_id": "C0239981",
+            "SE_Name": "Hypoalbuminaemia",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0239981",
+            "IND_Name": "Hypoalbuminemia",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 151867,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0268000",
+            "Detection_Methods": "NLP_indication; NLP_precondition; text_mention",
+            "Node_id": "C0268000",
+            "SE_Name": "Fluid retention",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0268000",
+            "IND_Name": "Fluid retention",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 150296,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C1142412; C0042401",
+            "Detection_Methods": "NLP_indication; text_mention",
+            "Node_id": "C0042401",
+            "SE_Name": "Vasodilation procedure; Vasodilation",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C1142412; C0042401",
+            "IND_Name": "Vasodilation",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 150295,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0042384",
+            "Detection_Methods": "NLP_precondition; text_mention",
+            "Node_id": "C0042384",
+            "SE_Name": "Vasculitis",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0042384",
+            "IND_Name": "Vasculitis",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 152662,
+            "Node_id": "C0239150",
+            "SE_Name": "Creatinine low; Blood creatinine decreased",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0239150; C0852810",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 150673,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0238124; C0854456",
+            "Detection_Methods": "text_mention",
+            "Node_id": "C0238124",
+            "SE_Name": "Necrotising fasciitis; Cellulitis gangrenous",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0238124; C0854456",
+            "IND_Name": "Necrotizing fasciitis",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 150445,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0151798",
+            "Detection_Methods": "text_mention",
+            "Node_id": "C0151798",
+            "SE_Name": "Hepatic necrosis",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0151798",
+            "IND_Name": "Hepatic necrosis",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 151797,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0242073; C0948349",
+            "Detection_Methods": "NLP_indication",
+            "Node_id": "C0242073",
+            "SE_Name": "Respiratory tract congestion; Pulmonary congestion",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0242073; C0948349",
+            "IND_Name": "Pulmonary congestion",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 152750,
+            "Node_id": "C0241742",
+            "SE_Name": "Wound haemorrhage",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0241742",
+            "degree": 0.009900990099009901
+        },
+        {
+            "label": "symptom",
+            "id": 150725,
+            "UMLS_Concept_IDs_for_MedDRA_Term_IND": "C0700292; C0242184",
+            "Detection_Methods": "NLP_indication",
+            "Node_id": "C0700292",
+            "SE_Name": "Hypoxemia; Hypoxia",
+            "UMLS_Concept_IDs_for_MedDRA_Term_SE": "C0700292; C0242184",
+            "IND_Name": "Hypoxemia",
+            "degree": 0.009900990099009901
+        }
+    ],
+    "links": [
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 151058
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 151184
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 150944
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 150936
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 150619
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 152210
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 150412
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 150396
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 151965
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 151842
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 151809
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 150043
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 150229
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 150228
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 150193
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 149947
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 149939
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 149823
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 149873
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 129878
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 129816
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 129692
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 129739
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 150419
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 151749
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 151154
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 151987
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 150365
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 150364
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 154573
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 153919
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 156005
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 151033
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 155251
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 152125
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 151058
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 151961
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 150344
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 155791
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 155769
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 150973
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 151906
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 153530
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 154175
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 126122
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 155442
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 150795
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 155176
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 155105
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 155155
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 153490
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 153808
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 152092
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 152045
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 152235
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 153727
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 150643
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 150631
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 151527
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 150598
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 151512
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 152003
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 152694
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 150689
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 151867
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 150296
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 150295
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 152662
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 150673
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 150445
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 151797
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 152750
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 150725
+        },
+        {
+            "tlabel": "symptom",
+            "source": 25054,
+            "target": 149873
+        },
+        {
+            "tlabel": "protein",
+            "source": 25054,
+            "target": 178165
+        },
+        {
+            "tlabel": "protein",
+            "source": 25054,
+            "target": 179163
+        },
+        {
+            "tlabel": "protein",
+            "source": 25054,
+            "target": 179159
+        },
+        {
+            "tlabel": "protein",
+            "source": 25054,
+            "target": 178577
+        },
+        {
+            "tlabel": "protein",
+            "source": 25054,
+            "target": 178082
+        },
+        {
+            "tlabel": "protein",
+            "source": 25054,
+            "target": 178878
+        },
+        {
+            "tlabel": "protein",
+            "source": 25054,
+            "target": 178576
+        },
+        {
+            "tlabel": "protein",
+            "source": 25054,
+            "target": 177284
+        },
+        {
+            "tlabel": "protein",
+            "source": 25054,
+            "target": 178732
+        },
+        {
+            "tlabel": "protein",
+            "source": 25054,
+            "target": 177195
+        },
+        {
+            "tlabel": "protein",
+            "source": 25054,
+            "target": 176461
+        },
+        {
+            "tlabel": "protein",
+            "source": 25054,
+            "target": 177281
+        },
+        {
+            "tlabel": "protein",
+            "source": 25054,
+            "target": 178655
+        },
+        {
+            "tlabel": "protein",
+            "source": 25054,
+            "target": 178166
+        },
+        {
+            "tlabel": "protein",
+            "source": 25054,
+            "target": 141944
+        },
+        {
+            "tlabel": "protein",
+            "source": 25054,
+            "target": 177374
+        },
+        {
+            "tlabel": "protein",
+            "source": 25054,
+            "target": 177278
+        },
+        {
+            "tlabel": "protein",
+            "source": 25054,
+            "target": 177277
+        },
+        {
+            "tlabel": "protein",
+            "source": 25054,
+            "target": 142968
+        },
+        {
+            "tlabel": "protein",
+            "source": 25054,
+            "target": 176441
+        },
+        {
+            "tlabel": "protein",
+            "source": 25054,
+            "target": 176761
+        },
+        {
+            "tlabel": "protein",
+            "source": 25054,
+            "target": 142959
+        },
+        {
+            "tlabel": "protein",
+            "source": 25054,
+            "target": 142961
+        },
+        {
+            "tlabel": "protein",
+            "source": 25054,
+            "target": 175947
+        },
+        {
+            "tlabel": "protein",
+            "source": 25054,
+            "target": 175256
+        },
+        {
+            "tlabel": "protein",
+            "source": 25054,
+            "target": 142960
+        },
+        {
+            "tlabel": "protein",
+            "source": 25054,
+            "target": 175877
+        },
+        {
+            "tlabel": "protein",
+            "source": 178165,
+            "target": 142960
+        },
+        {
+            "tlabel": "protein",
+            "source": 178165,
+            "target": 142968
+        },
+        {
+            "tlabel": "protein",
+            "source": 178165,
+            "target": 142961
+        },
+        {
+            "tlabel": "protein",
+            "source": 179163,
+            "target": 178878
+        },
+        {
+            "tlabel": "protein",
+            "source": 179159,
+            "target": 178878
+        },
+        {
+            "tlabel": "protein",
+            "source": 178577,
+            "target": 178576
+        },
+        {
+            "tlabel": "protein",
+            "source": 178577,
+            "target": 176441
+        },
+        {
+            "tlabel": "protein",
+            "source": 178577,
+            "target": 142960
+        },
+        {
+            "tlabel": "protein",
+            "source": 178577,
+            "target": 142959
+        },
+        {
+            "tlabel": "protein",
+            "source": 178577,
+            "target": 142961
+        },
+        {
+            "tlabel": "protein",
+            "source": 178577,
+            "target": 178655
+        },
+        {
+            "tlabel": "protein",
+            "source": 178878,
+            "target": 179163
+        },
+        {
+            "tlabel": "protein",
+            "source": 178878,
+            "target": 179159
+        },
+        {
+            "tlabel": "protein",
+            "source": 178878,
+            "target": 176441
+        },
+        {
+            "tlabel": "protein",
+            "source": 178576,
+            "target": 178577
+        },
+        {
+            "tlabel": "protein",
+            "source": 178576,
+            "target": 142960
+        },
+        {
+            "tlabel": "protein",
+            "source": 178576,
+            "target": 142961
+        },
+        {
+            "tlabel": "protein",
+            "source": 178576,
+            "target": 142959
+        },
+        {
+            "tlabel": "protein",
+            "source": 177195,
+            "target": 142968
+        },
+        {
+            "tlabel": "protein",
+            "source": 177281,
+            "target": 142960
+        },
+        {
+            "tlabel": "protein",
+            "source": 177281,
+            "target": 142961
+        },
+        {
+            "tlabel": "protein",
+            "source": 177281,
+            "target": 177277
+        },
+        {
+            "tlabel": "protein",
+            "source": 177281,
+            "target": 142968
+        },
+        {
+            "tlabel": "protein",
+            "source": 178655,
+            "target": 176441
+        },
+        {
+            "tlabel": "protein",
+            "source": 178655,
+            "target": 178577
+        },
+        {
+            "tlabel": "protein",
+            "source": 178166,
+            "target": 142960
+        },
+        {
+            "tlabel": "protein",
+            "source": 178166,
+            "target": 142968
+        },
+        {
+            "tlabel": "protein",
+            "source": 178166,
+            "target": 142961
+        },
+        {
+            "tlabel": "protein",
+            "source": 177278,
+            "target": 177277
+        },
+        {
+            "tlabel": "protein",
+            "source": 177277,
+            "target": 177281
+        },
+        {
+            "tlabel": "protein",
+            "source": 177277,
+            "target": 177278
+        },
+        {
+            "tlabel": "protein",
+            "source": 177277,
+            "target": 142960
+        },
+        {
+            "tlabel": "protein",
+            "source": 177277,
+            "target": 142968
+        },
+        {
+            "tlabel": "protein",
+            "source": 177277,
+            "target": 142961
+        },
+        {
+            "tlabel": "protein",
+            "source": 142968,
+            "target": 142961
+        },
+        {
+            "tlabel": "protein",
+            "source": 142968,
+            "target": 178165
+        },
+        {
+            "tlabel": "protein",
+            "source": 142968,
+            "target": 177277
+        },
+        {
+            "tlabel": "protein",
+            "source": 142968,
+            "target": 177195
+        },
+        {
+            "tlabel": "protein",
+            "source": 142968,
+            "target": 178166
+        },
+        {
+            "tlabel": "protein",
+            "source": 142968,
+            "target": 142959
+        },
+        {
+            "tlabel": "protein",
+            "source": 142968,
+            "target": 142960
+        },
+        {
+            "tlabel": "protein",
+            "source": 142968,
+            "target": 177281
+        },
+        {
+            "tlabel": "protein",
+            "source": 176441,
+            "target": 178655
+        },
+        {
+            "tlabel": "protein",
+            "source": 176441,
+            "target": 175877
+        },
+        {
+            "tlabel": "protein",
+            "source": 176441,
+            "target": 178577
+        },
+        {
+            "tlabel": "protein",
+            "source": 176441,
+            "target": 178878
+        },
+        {
+            "tlabel": "protein",
+            "source": 142959,
+            "target": 178576
+        },
+        {
+            "tlabel": "protein",
+            "source": 142959,
+            "target": 178577
+        },
+        {
+            "tlabel": "protein",
+            "source": 142959,
+            "target": 142968
+        },
+        {
+            "tlabel": "protein",
+            "source": 142959,
+            "target": 142961
+        },
+        {
+            "tlabel": "protein",
+            "source": 142959,
+            "target": 142960
+        },
+        {
+            "tlabel": "protein",
+            "source": 142961,
+            "target": 142960
+        },
+        {
+            "tlabel": "protein",
+            "source": 142961,
+            "target": 178166
+        },
+        {
+            "tlabel": "protein",
+            "source": 142961,
+            "target": 142959
+        },
+        {
+            "tlabel": "protein",
+            "source": 142961,
+            "target": 178576
+        },
+        {
+            "tlabel": "protein",
+            "source": 142961,
+            "target": 177281
+        },
+        {
+            "tlabel": "protein",
+            "source": 142961,
+            "target": 178577
+        },
+        {
+            "tlabel": "protein",
+            "source": 142961,
+            "target": 142968
+        },
+        {
+            "tlabel": "protein",
+            "source": 142961,
+            "target": 177277
+        },
+        {
+            "tlabel": "protein",
+            "source": 142961,
+            "target": 178165
+        },
+        {
+            "tlabel": "protein",
+            "source": 142960,
+            "target": 178166
+        },
+        {
+            "tlabel": "protein",
+            "source": 142960,
+            "target": 142959
+        },
+        {
+            "tlabel": "protein",
+            "source": 142960,
+            "target": 178576
+        },
+        {
+            "tlabel": "protein",
+            "source": 142960,
+            "target": 177281
+        },
+        {
+            "tlabel": "protein",
+            "source": 142960,
+            "target": 178577
+        },
+        {
+            "tlabel": "protein",
+            "source": 142960,
+            "target": 142968
+        },
+        {
+            "tlabel": "protein",
+            "source": 142960,
+            "target": 178165
+        },
+        {
+            "tlabel": "protein",
+            "source": 142960,
+            "target": 142961
+        },
+        {
+            "tlabel": "protein",
+            "source": 142960,
+            "target": 177277
+        },
+        {
+            "tlabel": "protein",
+            "source": 175877,
+            "target": 176441
+        }
+    ]
+}
