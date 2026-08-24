@@ -48,7 +48,8 @@ const TableContainer = ({ columns, data, renderRowSubComponent }) => {
 
   return (
     <Fragment>
-      <table className="table dditable" {...getTableProps()}>
+      <div className="w-full overflow-x-auto">
+      <table className="table dditable min-w-[44rem]" {...getTableProps()}>
         <thead>
           {headerGroups.map((headerGroup) => (
             <tr {...headerGroup.getHeaderGroupProps()}>
@@ -87,6 +88,7 @@ const TableContainer = ({ columns, data, renderRowSubComponent }) => {
           })}
         </tbody>
       </table>
+      </div>
 
 
       <span className="flex mx-auto mt-10">

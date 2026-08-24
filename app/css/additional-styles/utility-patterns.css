@@ -63,7 +63,13 @@
 
 .ddi-info >p{
     color: #FFFFfF;
-    text-align: center
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+.ddi-info {
+    flex-wrap: wrap;
+    gap: 0.5rem 0;
 }
 
 
@@ -293,7 +299,8 @@
   }
 
 .wide-width{
-    max-width: 70vw;
+    width: 100%;
+    max-width: 90rem;
     justify-content: center;
 }
 
@@ -350,7 +357,7 @@
     border-radius: 10px;
     height: 85vh;
     overflow-x: hidden;
-    overflow-y: scroll;
+    overflow-y: auto;
 }
 
 .white-node-info-card-content {
@@ -361,7 +368,7 @@
     @apply font-bold 
 }
 .white-node-info-card-content >h1{
-    font-size: 48px;
+    font-size: clamp(2rem, 3vw, 48px);
     color: #002A68;
     text-align: center;
 }
@@ -382,23 +389,23 @@
     font-size: 20px;
     color: black;
     text-align: center;
-    overflow-x: hidden;
+    overflow-wrap: anywhere;
 }
 
 .white-all-records-card {
     background-color: #FFFFFF;
     border-radius: 10px;
-    height: 85vh;
-    width: 55vw;
-    overflow-x: hidden;
-    overflow-y: scroll;
+    width: min(55vw, 64rem);
+    max-width: calc(100vw - 2rem);
+    height: min(85vh, 48rem);
+    overflow: auto;
 }
 
 .grey-card {
     background-color: #D9D9D9;
     border-radius: 10px;
     height: 78vh;
-    overflow-x: hidden;
+    overflow-x: auto;
     overflow-y: auto;
     padding-top: 3%;
     padding-left: 3%;
@@ -410,7 +417,8 @@
     position: absolute;
     z-index: 100;
     bottom: 1%;
-    width: 55vw;
+    width: min(55vw, 64rem);
+    max-width: 100%;
 }
 
 
@@ -418,8 +426,16 @@
     background-color: #E6E6E6;
     border-radius: 10px;
     overflow: hidden;
-    width: 1150px;
-    height: 700px;
+    width: 100%;
+    max-width: 1150px;
+    height: min(700px, calc(100vh - 12rem));
+    min-height: 32rem;
+}
+
+.gray-card-background > div {
+    width: 100%;
+    max-width: 100%;
+    padding: 1rem;
 }
 
 
@@ -495,10 +511,9 @@
 }
 
 .schema-table{
-    overflow-x: hidden;
-    overflow-y: scroll;
+    overflow: auto;
     max-height: 35rem;
-    width: 40vw;
+    width: 100%;
 }
 
 .kg-search-result-container {
@@ -511,8 +526,9 @@
     position: relative;
     display: flex;
     justify-content: center;
+    min-width: 0;
     width: 100%;
-    height: 500px;
+    height: 32rem;
   }
   
   .graph-container .kg-graph {
@@ -523,8 +539,8 @@
     bottom: 0;
     left: 0;
     z-index: 100;
-    max-width: 1152px;
-    max-height: 972px;
+    max-width: 100%;
+    max-height: 100%;
   }
 
   .page-item {
@@ -565,6 +581,7 @@
     z-index: 100;
     top: 3.5%;
     left: 1vw;
+    max-width: calc(100vw - 2rem);
   }
 
 
@@ -578,5 +595,218 @@
 }
 
 .source-text{
-    font-size: 20px;
+    font-size: clamp(1rem, 1.4vw, 20px);
+    overflow-wrap: anywhere;
+}
+
+.feature-workspace {
+    display: grid;
+    height: 100vh;
+    min-height: 100vh;
+    min-width: 0;
+    padding-top: 5rem;
+    grid-template-columns: minmax(13rem, 1fr) minmax(0, 5fr) minmax(17rem, 2fr);
+}
+
+.feature-search-panel,
+.feature-main-panel,
+.feature-details-panel {
+    min-width: 0;
+}
+
+.feature-search-panel,
+.feature-details-panel {
+    background-color: #EAEAEA;
+}
+
+.feature-main-panel {
+    position: relative;
+    background-color: #373737;
+}
+
+.feature-instructions {
+    max-width: 52rem;
+    margin-inline: auto;
+    padding-inline: 1rem;
+    text-align: center;
+}
+
+.kg-explorer-graph-container {
+    height: 100%;
+}
+
+.interaction-graph-container {
+    height: clamp(24rem, calc(100vh - 18rem), 48rem);
+    padding-top: 0;
+}
+
+.tcm-main-panel {
+    display: flex;
+    min-height: 0;
+    flex-direction: column;
+}
+
+.tcm-graph-container {
+    height: 66.666667%;
+    flex: 0 0 66.666667%;
+}
+
+.tcm-results-panel {
+    min-height: 0;
+    flex: 1 1 33.333333%;
+    overflow: auto;
+}
+
+.records-category-tabs {
+    display: flex;
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+.records-category-tabs > button {
+    flex: none;
+}
+
+.pagination {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+}
+
+@media (max-width: 1279px) {
+    .feature-workspace {
+        display: flex;
+        height: auto;
+        min-height: 100vh;
+        flex-direction: column;
+    }
+
+    .feature-search-panel {
+        order: 1;
+        height: auto;
+        padding-block: 0.75rem;
+    }
+
+    .feature-main-panel {
+        order: 2;
+        height: auto;
+        min-height: 36rem;
+    }
+
+    .feature-details-panel {
+        order: 3;
+        height: auto;
+        padding: 0.75rem;
+    }
+
+    .feature-search-examples {
+        display: grid;
+        height: auto !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .search-result-container,
+    .kg-search-result-container {
+        max-height: 22rem;
+    }
+
+    .kg-explorer-graph-container,
+    .tcm-graph-container,
+    .interaction-graph-container {
+        height: clamp(32rem, 70vh, 48rem);
+        flex-basis: auto;
+    }
+
+    .white-node-info-card {
+        height: auto;
+        max-height: 70vh;
+    }
+
+    .white-all-records-card {
+        width: calc(100vw - 2rem);
+    }
+
+    .disclaimer {
+        position: static;
+        width: 100%;
+        margin-top: 1rem;
+    }
+
+    .ddi-legend {
+        top: 42%;
+        left: 1rem;
+    }
+
+    .gray-card-background {
+        height: auto;
+        min-height: 28rem;
+    }
+}
+
+@media (max-width: 639px) {
+    .feature-workspace {
+        padding-top: 4rem;
+    }
+
+    .feature-main-panel {
+        min-height: 30rem;
+    }
+
+    .feature-search-examples {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .kg-explorer-graph-container,
+    .tcm-graph-container,
+    .interaction-graph-container {
+        height: clamp(30rem, 65vh, 40rem);
+    }
+
+    .feature-instructions .h1 {
+        font-size: 2rem;
+    }
+
+    .feature-instructions .h4 {
+        font-size: 1rem;
+    }
+
+    .offcan-button {
+        top: 4.5rem;
+        right: 0.75rem;
+        max-width: calc(100% - 1.5rem);
+        font-size: 0.75rem;
+        padding: 0.5rem 0.75rem;
+    }
+
+    .show-all-records-table-btn {
+        top: 0.75rem;
+        right: 0.75rem;
+    }
+
+    .white-all-records-card {
+        width: calc(100vw - 2rem);
+    }
+
+    .all-records {
+        left: 0.5rem;
+    }
+
+    .kg-legend,
+    .distance-legend {
+        left: 0.75rem;
+    }
+
+    .overview-bottom-text,
+    .distance-bottom-text {
+        left: 0.75rem;
+        right: 0.75rem;
+    }
+
+    .gray-card-background {
+        min-height: 24rem;
+    }
+
+    .gray-card-background > div {
+        padding: 0.5rem;
+    }
 }

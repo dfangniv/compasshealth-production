@@ -286,9 +286,9 @@ export default function InteractionChecker() {
     return (
         <section className="relative">
 
-            <div className="grid grid-cols-8 gap-1 h-screen pt-20">
-                <div className="col-span-1 bg-gray-200 h-full">
-                    <div className="row-1 search-result-container" style={{ height: "50%" }}>
+            <div className="feature-workspace gap-1">
+                <div className="feature-search-panel h-full">
+                    <div className="row-1 search-result-container xl:h-1/2">
                         <form>
                             <div className="flex flex-wrap -mx-3 mb-4">
                                 <div className="w-full px-8 pt-4">
@@ -342,7 +342,7 @@ export default function InteractionChecker() {
                         )}
 
                     </div>
-                    <div  data-aos="zoom-y-out" data-aos-delay="350" className="row-2" style={{ height: "50%" }}>
+                    <div data-aos="zoom-y-out" data-aos-delay="350" className="feature-search-examples row-2 xl:h-1/2">
                         <div className="blue-example-card clickable mx-4 my-3" onClick={() => runExample(1)}>
                             <div className="blue-example-card-content">
                                 <h3 className='mb-2'>Drug Drug Example</h3>
@@ -371,11 +371,11 @@ export default function InteractionChecker() {
                     </div>
                 </div>
 
-                <div className="col-span-5 h-full pt-10 px-10" style={{ backgroundColor: '#373737' }}>
+                <div className="feature-main-panel h-full px-3 py-6 sm:px-6 xl:px-10 xl:pt-10">
 
                     {/*instruction*/}
                     {searchdrugs.size === 0 && (
-                        <div className='mt-20' data-aos="zoom-y-out" data-aos-delay="150">
+                        <div className='feature-instructions mt-12 xl:mt-20' data-aos="zoom-y-out" data-aos-delay="150">
                             <h1 className='h1 text-gray-300 justify-center flex'>Instructions</h1>
                             <br />
                             <h2 className='h4 text-gray-400 justify-center flex'>You may search drugs from the left hand side </h2>
@@ -396,7 +396,7 @@ export default function InteractionChecker() {
 
                     {searchdrugs.size > 0 && (
                         Array.from(searchdrugs).map((drug, i) =>
-                            <button key={i} className="search-result-btn-round ml-10 mb-5" onClick={() => handleDelete(i)}>
+                            <button key={i} className="search-result-btn-round mb-5 ml-0 sm:ml-4 xl:ml-10" onClick={() => handleDelete(i)}>
                                 <span className="flex items-center">
                                     {drug}
                                     <Cancel width={20} height={20} color="#000000" className="ml-2 octicon" />
@@ -542,7 +542,7 @@ export default function InteractionChecker() {
 
                 </div>
 
-                <div className="col-span-2 bg-gray-200 h-full">
+                <div className="feature-details-panel h-full">
                     {!noddi && Object.keys(chosenNode).length > 0 && (Object.keys(MultipleddiData).length > 0) && (
                         <div className="white-node-info-card  mx-4 my-3">
                             <div className="white-node-info-card-content">

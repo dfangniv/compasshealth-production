@@ -7,7 +7,7 @@ function Items({ theadData, tbodyData,OnidChange }) {
 
       return (
         <div className="relative overflow-x-auto shadow-md sm:rounded-lg">
-        <table className="w-full text-sm text-left text-gray-500 ">
+        <table className="min-w-[42rem] w-full text-sm text-left text-gray-500 ">
             <thead className="text-xs text-gray-700 uppercase bg-gray-50 ">
               <tr>
                 {theadData && theadData.map(heading => {

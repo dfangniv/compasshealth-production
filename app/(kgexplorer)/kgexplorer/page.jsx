@@ -6,7 +6,6 @@ const tcm_example = require("./example_data/Lianhua_QingWen_Jiaonang_data.json")
 import Link from 'next/link'
 import dynamic from "next/dynamic";
 import React, { useState, useEffect, useRef, useCallback, Fragment } from "react";
-//import { useWindowSize } from '@react-hook/window-size';
 import Node_Search from "./NodeSearch";
 import ShowAllDDINodeProperties from "./ShowDDINodeProp"
 import All_Records_Table from "./All_Records_Table"
@@ -16,40 +15,9 @@ import * as THREE from 'three';
 import NodeList from "../../../components/ui/node_list"
 import { GoogleDocs } from 'iconoir-react';
 import SpriteText from "three-spritetext";
+import useElementSize from '../../../components/utils/use-element-size';
 
 const ForceGraph3D = dynamic(() => import('react-force-graph-3d'), { ssr: false });
-
-function useWindowSize() {
-  // Initialize state with undefined width/height so server and client renders match
-  // Learn more here: https://joshwcomeau.com/react/the-perils-of-rehydration/
-  const [windowSize, setWindowSize] = useState({
-    width: undefined,
-    height: undefined,
-  });
-
-  useEffect(() => {
-    // only execute all the code below in client side
-    // Handler to call on window resize
-    function handleResize() {
-      // Set window width/height to state
-      setWindowSize({
-        width: window.innerWidth,
-        height: window.innerHeight,
-      });
-    }
-    
-    // Add event listener
-    window.addEventListener("resize", handleResize);
-     
-    // Call handler right away so state gets updated with initial window size
-    handleResize();
-    
-    // Remove event listener on cleanup
-    return () => window.removeEventListener("resize", handleResize);
-  }, []); // Empty array ensures that effect is only run on mount
-  return windowSize;
-}
-
 
 export default function KGExplorer() {
     const [forceGraphLoaded, setForceGraphLoaded] = useState(false);
@@ -68,7 +36,7 @@ export default function KGExplorer() {
       setRadioValue(event.target.value);
     };
 
-    const size  = useWindowSize();
+    const [graphContainerRef, graphSize] = useElementSize();
 
     const options = [
         {
@@ -297,9 +265,9 @@ export default function KGExplorer() {
         
     return(
         <section className="relative">
-        <div className="grid grid-cols-8 gap-1 h-screen pt-20">
-            <div className="col-span-1 bg-gray-200 h-full">
-                <div className="row-1 kg-search-result-container mt-3">
+        <div className="feature-workspace gap-1">
+            <div className="feature-search-panel h-full">
+                <div className="row-1 kg-search-result-container mt-3 xl:h-1/2">
 
                 <div className="flex items-center pl-4 border border-gray-200 rounded dark:border-gray-700 mx-4 mb-2">
                     <input
@@ -362,7 +330,7 @@ export default function KGExplorer() {
 
                 </div>  
 
-                <div className="row-2"  style={{height: "50%"}}  data-aos="zoom-y-out" data-aos-delay="350">
+                <div className="feature-search-examples row-2 xl:h-1/2" data-aos="zoom-y-out" data-aos-delay="350">
                     <div className="blue-example-card clickable mx-4 my-3" onClick={ ()=>setExample(1)}>
                         <div className="blue-example-card-content">
                             <h3 className='mb-2'>Example: Ibuprofen</h3>
@@ -379,7 +347,7 @@ export default function KGExplorer() {
 
             </div>
 
-            <div className="col-span-5 h-full pt-2 px-10 graph-container" style={{backgroundColor: '#373737'}}>
+            <div ref={graphContainerRef} className="feature-main-panel graph-container kg-explorer-graph-container h-full">
                 
                 <div className='show-all-records-table-btn'>
                 <span className="flex items-center  cursor-pointer" onClick={()=>setShowAllRecords(!showAllRecords)}>
@@ -402,7 +370,7 @@ export default function KGExplorer() {
 
                 {/*instruction*/}
                 {searchword==="Search by any id/name" &&(
-                    <div className='mt-20'  data-aos="zoom-y-out" data-aos-delay="150">
+                    <div className='feature-instructions mt-20' data-aos="zoom-y-out" data-aos-delay="150">
                         <h1 className='h1 text-gray-300 justify-center flex'>Instructions</h1>
                         <br />
                         <h2 className='h4 text-gray-400 justify-center flex'>You may search Western drugs or TCM by first choosing the category from the top left </h2>
@@ -419,7 +387,7 @@ export default function KGExplorer() {
                     </div>
                 )}
 
-                {!noresult && (Object.keys(gData).length > 0)  &&(
+                {!noresult && (Object.keys(gData).length > 0) && graphSize.width > 0 && graphSize.height > 0 &&(
                     <Fragment>
 
                     <button 
@@ -436,8 +404,8 @@ export default function KGExplorer() {
 
                     <ForceGraph3D 
                         className="kg-graph"
-                        height={size.height*0.9}
-                        width={size.width*0.6}
+                        height={graphSize.height}
+                        width={graphSize.width}
                         graphData={gData}
                         linkColor={link => nodecolors[getindex(link.tlabel)]['color']}
                         linkWidth={1.2}
@@ -497,7 +465,7 @@ export default function KGExplorer() {
                 )}
             </div>  
 
-            <div className="col-span-2 bg-gray-200 h-full">
+            <div className="feature-details-panel h-full">
                 {!noresult && (Object.keys(gData).length > 0) && !showConnectedNodes &&(
                     <div className='mx-4 my-3'>
                     <div className="white-node-info-card">   
