@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import neo4j from "neo4j-driver";
 import { toJsonSafe, withNeo4jSession } from "@/lib/neo4j";
 
 export const runtime = "nodejs";
@@ -75,8 +76,8 @@ export async function GET(request: Request) {
         LIMIT $pageSize
         `,
         {
-          offset,
-          pageSize: PAGE_SIZE,
+          offset: neo4j.int(offset),
+          pageSize: neo4j.int(PAGE_SIZE),
         }
       );
 

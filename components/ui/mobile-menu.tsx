@@ -68,19 +68,25 @@ export default function MobileMenu() {
               <Link href="/" className="flex font-medium w-full text-gray-600 hover:text-gray-900 py-2 justify-center" onClick={() => setMobileNavOpen(false)}>Home</Link>
             </li>
             <li>
-              <Link href="#pharmagpt" className="flex font-medium w-full text-gray-600 hover:text-gray-900 py-2 justify-center" onClick={() => setMobileNavOpen(false)}>PharmaGPT</Link>
+              <Link href="/schema" className="flex font-medium w-full text-gray-600 hover:text-gray-900 py-2 justify-center" onClick={() => setMobileNavOpen(false)}>Schema</Link>
             </li>
             <li>
-              <Link href="#mobileapp" className="flex font-medium w-full text-gray-600 hover:text-gray-900 py-2 justify-center" onClick={() => setMobileNavOpen(false)}>Mobile App</Link>
+              <Link href="/datasource" className="flex font-medium w-full text-gray-600 hover:text-gray-900 py-2 justify-center" onClick={() => setMobileNavOpen(false)}>Data Source</Link>
             </li>
             <li>
-              <Link href="#institutional" className="flex font-medium w-full text-gray-600 hover:text-gray-900 py-2 justify-center" onClick={() => setMobileNavOpen(false)}>Institutional solution</Link>
+              <Link href="/gcnmodel" className="flex font-medium w-full text-gray-600 hover:text-gray-900 py-2 justify-center" onClick={() => setMobileNavOpen(false)}>Our GCN Model</Link>
             </li>
             <li>
-              <Link href="#drugcompassl" className="flex font-medium w-full text-gray-600 hover:text-gray-900 py-2 justify-center" onClick={() => setMobileNavOpen(false)}>DrugCompass</Link>
+              <Link href="/overview" className="flex font-medium w-full text-gray-600 hover:text-gray-900 py-2 justify-center" onClick={() => setMobileNavOpen(false)}>Overview</Link>
             </li>
             <li>
-              <Link href="#founder" className="flex font-medium w-full text-gray-600 hover:text-gray-900 py-2 justify-center" onClick={() => setMobileNavOpen(false)}>Our Founder</Link>
+              <Link href="/interactionchecker" className="flex font-medium w-full text-gray-600 hover:text-gray-900 py-2 justify-center" onClick={() => setMobileNavOpen(false)}>Interaction Checker</Link>
+            </li>
+            <li>
+              <Link href="/kgexplorer" className="flex font-medium w-full text-gray-600 hover:text-gray-900 py-2 justify-center" onClick={() => setMobileNavOpen(false)}>KG Explorer</Link>
+            </li>
+            <li>
+              <Link href="/tcmrecommendation" className="flex font-medium w-full text-gray-600 hover:text-gray-900 py-2 justify-center" onClick={() => setMobileNavOpen(false)}>TCM Recommendation</Link>
             </li>
             <li>
               <Link href="/contact" className="btn-sm text-gray-200 bg-gray-900 hover:bg-gray-800 w-full my-2" onClick={() => setMobileNavOpen(false)}>
