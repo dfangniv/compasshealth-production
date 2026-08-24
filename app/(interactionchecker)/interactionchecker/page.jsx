@@ -371,7 +371,7 @@ export default function InteractionChecker() {
                     </div>
                 </div>
 
-                <div className="feature-main-panel h-full px-3 py-6 sm:px-6 xl:px-10 xl:pt-10">
+                <div className="feature-main-panel interaction-main-panel h-full px-3 py-6 sm:px-6 xl:px-10 xl:pt-10">
 
                     {/*instruction*/}
                     {searchdrugs.size === 0 && (
@@ -395,15 +395,17 @@ export default function InteractionChecker() {
                     )}
 
                     {searchdrugs.size > 0 && (
-                        Array.from(searchdrugs).map((drug, i) =>
-                            <button key={i} className="search-result-btn-round mb-5 ml-0 sm:ml-4 xl:ml-10" onClick={() => handleDelete(i)}>
+                        <div className="interaction-selection-toolbar">
+                        {Array.from(searchdrugs).map((drug, i) =>
+                            <button key={i} className="search-result-btn-round" onClick={() => handleDelete(i)}>
                                 <span className="flex items-center">
                                     {drug}
                                     <Cancel width={20} height={20} color="#000000" className="ml-2 octicon" />
                                 </span>
                             </button>
-                        ))
-                    }
+                        )}
+                        </div>
+                    )}
 
                     {/*Single search case*/}
                     {!noddi && (Object.keys(SingleddiData).length > 0) && (
@@ -412,7 +414,8 @@ export default function InteractionChecker() {
 
                     {/*2 drugs search case*/}
                     {!noddi && (Object.keys(MultipleddiData).length > 0) && (
-                        <div>
+                        <div className="interaction-result-layout">
+                            <section className="interaction-metadata" aria-label="Interaction metadata">
                             <div className="row-1 mb-2">
                                 <span className='flex ddi-info items-center'>
                                     <h3 className='ml-10  mr-4'>Label in dataset:</h3>
@@ -501,13 +504,7 @@ export default function InteractionChecker() {
                                     </div>
                                 </span>
                             </div>
-
-                            <div className="ddi-legend">
-                                <DDILabels
-                                    first_drug={Array.from(searchdrugs)[0]}
-                                    second_drug={Array.from(searchdrugs)[1]}
-                                />
-                            </div>
+                            </section>
 
                             {searchids.size === 2 && (
                                 <MultipleDDIView
@@ -519,6 +516,20 @@ export default function InteractionChecker() {
                                     onChosenNodeChange={(node) => setChosenNode(node)}
                                 />
                             )}
+
+                            <div className="graph-support-grid interaction-support-grid">
+                                <section className="graph-legend-panel" aria-labelledby="ddi-legend-title">
+                                    <h2 id="ddi-legend-title" className="graph-panel-heading">Graph legend</h2>
+                                    <DDILabels
+                                        first_drug={Array.from(searchdrugs)[0]}
+                                        second_drug={Array.from(searchdrugs)[1]}
+                                    />
+                                </section>
+                                <section className="graph-help-panel" aria-labelledby="ddi-help-title">
+                                    <h2 id="ddi-help-title" className="graph-panel-heading">Graph help</h2>
+                                    <p>Click a node to view its details. Scroll over the graph to zoom.</p>
+                                </section>
+                            </div>
                         </div>
                     )}
 

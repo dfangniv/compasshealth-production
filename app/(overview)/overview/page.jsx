@@ -7,6 +7,7 @@ import * as TWEEN from '@tweenjs/tween.js';
 import gdata from '@/public/backgrounddata/processed_whole_graph3_gephi.json';
 import { Plus, Minus, Maximize } from 'iconoir-react';
 import NodeList from "../../../components/ui/node_list";
+import useElementSize from '@/components/utils/use-element-size';
 
 const ForceGraph2D = dynamic(() => import('react-force-graph-2d'), { ssr: false });
 
@@ -14,6 +15,7 @@ export default function GraphPage() {
   const fgRef = useRef();
   const [forceGraphLoaded, setForceGraphLoaded] = useState(false);
   const scrollRef = useRef();
+  const [graphContainerRef, graphSize] = useElementSize();
 
   function getindex(label) {
     switch (label) {
@@ -105,11 +107,14 @@ export default function GraphPage() {
   ]
 
   return (
-    <section className="bg-gradient-to-b from-gray-100 to-white">
-      <div>
+    <section className="overview-page bg-gradient-to-b from-gray-100 to-white">
+      <div ref={graphContainerRef} className="overview-graph-container">
+        {graphSize.width > 0 && graphSize.height > 0 && (
         <ForceGraph2D
           ref={fgRef}
           className="overview"
+          width={graphSize.width}
+          height={graphSize.height}
           graphData={gdata}
           linkColor={link => nodecolors[getindex(link.tlabel)]['color']}
           linkWidth={0.3}
@@ -122,17 +127,23 @@ export default function GraphPage() {
           linkCurvature={0.3}
           onEngineStop={() => fgRef.current && fgRef.current.zoomToFit(70, 300)}     
         />
+        )}
       </div>
 
-      <div className="overview-legend" data-aos="zoom-y-out" data-aos-delay="700">
-        <NodeList />
-      </div>
-
-      <div className="overview-bottom-text" data-aos="zoom-y-out" data-aos-delay="850">
-        <h6>Abbreviation:</h6>
-        <h6>TCM: Traditional Chinese Medicine</h6>
-        <h6>UMLS: Unified Medical Language System</h6>
-        <h6>CP: Chinese Pharmacopoeia</h6>
+      <div className="graph-support-grid overview-support-grid">
+        <section className="graph-legend-panel" aria-labelledby="overview-legend-title" data-aos="zoom-y-out" data-aos-delay="700">
+          <h2 id="overview-legend-title" className="graph-panel-heading">Node legend</h2>
+          <NodeList />
+        </section>
+        <section className="graph-help-panel" aria-labelledby="overview-help-title" data-aos="zoom-y-out" data-aos-delay="850">
+          <h2 id="overview-help-title" className="graph-panel-heading">Graph help</h2>
+          <p>Drag to pan. Scroll to zoom. Hover over a node to read its name.</p>
+          <div className="graph-abbreviations">
+            <span><strong>TCM:</strong> Traditional Chinese Medicine</span>
+            <span><strong>UMLS:</strong> Unified Medical Language System</span>
+            <span><strong>CP:</strong> Chinese Pharmacopoeia</span>
+          </div>
+        </section>
       </div>
     </section>
   );

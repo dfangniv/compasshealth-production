@@ -1,6 +1,6 @@
 "use client"
 
-import React,{ useState } from 'react'
+import React from 'react'
 import Image from 'next/image'
 import neo4jlogo from '@/public/images/Neo4j-logo_color.png'
 import react_logo from '@/public/images/react_logo.png'
@@ -77,17 +77,17 @@ export default function Hero() {
             </div>
 
             {/* Buuttons */}
-            <div className="max-w-sm md:max-w-2xl mx-auto grid gap-1 grid-cols-4 md:grid-cols-2 mt-5 mb-10" data-aos="zoom-y-out" data-aos-delay="350">
+            <div className="mx-auto mt-5 mb-10 flex max-w-2xl flex-col items-stretch justify-center gap-4 sm:flex-row sm:flex-wrap sm:items-center" data-aos="zoom-y-out" data-aos-delay="350">
              
-            <a href="/interactionchecker">
-             <div className="flex items-center justify-center col-span-2 md:col-auto">
-                <button className="btn-round">Get Started</button>
+            <a href="/interactionchecker" className="w-full sm:w-auto">
+             <div className="flex items-center justify-center">
+                <button className="btn-round w-full sm:min-w-48">Get Started</button>
               </div>
             </a>
 
-            <a href="https://github.com/JasonJYang/DrugCompass-GCN"  target="_blank" rel="noreferrer">
-              <div className="flex items-center justify-center col-span-2 md:col-auto">
-                <button className="btn-round">
+            <a href="https://github.com/JasonJYang/DrugCompass-GCN" className="w-full sm:w-auto" target="_blank" rel="noreferrer">
+              <div className="flex items-center justify-center">
+                <button className="btn-round w-full sm:min-w-48">
                   <span className="flex items-center">
                     GitHub Repo
                     <GitHub width={20} height={20} color="#000000" className="ml-2 octicon"/>
@@ -99,7 +99,7 @@ export default function Hero() {
             </div>
 
             {/* Items */}
-            <div className="max-w-sm md:max-w-2xl mx-auto grid gap-2 grid-cols-3 md:grid-cols-3 justify-center mb-5 mt-10" data-aos="zoom-y-out" data-aos-delay="350">
+            <div className="mx-auto mt-10 mb-5 grid max-w-2xl grid-cols-1 items-center justify-center gap-6 sm:grid-cols-3" data-aos="zoom-y-out" data-aos-delay="350">
 
               {/* Item */}
               <div className="flex items-center justify-center">

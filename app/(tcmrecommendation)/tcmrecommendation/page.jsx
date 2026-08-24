@@ -257,7 +257,7 @@ export default function TCMRecommendation() {
 
             {/*instruction*/}
             {searchword==="eg: ZI SHI YING, 恶心呕吐" &&(
-                <div className='feature-instructions mt-20' data-aos="zoom-y-out" data-aos-delay="150">
+                <div className='feature-instructions' data-aos="zoom-y-out" data-aos-delay="150">
                     <h1 className='h1 text-gray-300 justify-center flex'>Instructions</h1>
                     <br />
                     <h2 className='h4 text-gray-400 justify-center flex'>You may search drugs from the left hand side </h2>
@@ -317,20 +317,27 @@ export default function TCMRecommendation() {
                         backgroundColor='#373737'
                     />
 
-                  <div className="distance-legend">
-                    <SmallNodeList/>
-                  </div>
-          
-                  <div className="distance-bottom-text">
-                    <h6>Abbreviation:</h6>
-                    <h6>TCM: Traditional Chinese Medicine</h6>
-                    <h6>UMLS: Unified Medical Language System</h6>
-                    <h6>CP: Chinese Pharmacopoeia</h6>
-                  </div> 
-
                   </Fragment>
                   )}
               </div>
+
+              {!noresult && (Object.keys(gData).length > 0) && (
+                <div className="graph-support-grid">
+                  <section className="graph-legend-panel" aria-labelledby="tcm-legend-title">
+                    <h2 id="tcm-legend-title" className="graph-panel-heading">Node legend</h2>
+                    <SmallNodeList/>
+                  </section>
+                  <section className="graph-help-panel" aria-labelledby="tcm-help-title">
+                    <h2 id="tcm-help-title" className="graph-panel-heading">Graph help</h2>
+                    <p>Left click a node to show details. Right click to focus on it.</p>
+                    <div className="graph-abbreviations">
+                      <span><strong>TCM:</strong> Traditional Chinese Medicine</span>
+                      <span><strong>UMLS:</strong> Unified Medical Language System</span>
+                      <span><strong>CP:</strong> Chinese Pharmacopoeia</span>
+                    </div>
+                  </section>
+                </div>
+              )}
 
               <div className="tcm-results-panel bg-gray-300">
                 {results.length > 0 && shown_index>=0 &&( 

@@ -5,7 +5,7 @@ const tcm_example = require("./example_data/Lianhua_QingWen_Jiaonang_data.json")
 
 import Link from 'next/link'
 import dynamic from "next/dynamic";
-import React, { useState, useEffect, useRef, useCallback, Fragment } from "react";
+import React, { useState, useEffect, useRef, useCallback } from "react";
 import Node_Search from "./NodeSearch";
 import ShowAllDDINodeProperties from "./ShowDDINodeProp"
 import All_Records_Table from "./All_Records_Table"
@@ -269,6 +269,7 @@ export default function KGExplorer() {
             <div className="feature-search-panel h-full">
                 <div className="row-1 kg-search-result-container mt-3 xl:h-1/2">
 
+                <div className="kg-category-options">
                 <div className="flex items-center pl-4 border border-gray-200 rounded dark:border-gray-700 mx-4 mb-2">
                     <input
                     id="bordered-radio-1"
@@ -302,6 +303,7 @@ export default function KGExplorer() {
                     >
                     Traditional Chinese Medicine
                     </label>
+                </div>
                 </div>
 
                     <form>
@@ -347,12 +349,27 @@ export default function KGExplorer() {
 
             </div>
 
-            <div ref={graphContainerRef} className="feature-main-panel graph-container kg-explorer-graph-container h-full">
-                
-                <div className='show-all-records-table-btn'>
-                <span className="flex items-center  cursor-pointer" onClick={()=>setShowAllRecords(!showAllRecords)}>
-                    <GoogleDocs width={50} height={50} color="#FFFFFF" className="ml-2 octicon"/>
-                </span>
+            <div className="feature-main-panel kg-explorer-main h-full">
+                <div className="graph-toolbar">
+                    <button
+                        type="button"
+                        className="graph-toolbar-icon-button"
+                        onClick={()=>setShowAllRecords(!showAllRecords)}
+                        aria-pressed={showAllRecords}
+                    >
+                        <GoogleDocs width={28} height={28} color="#FFFFFF" aria-hidden="true"/>
+                        <span>{showAllRecords ? 'Back to graph' : 'All records'}</span>
+                    </button>
+
+                    {!showAllRecords && !noresult && (Object.keys(gData).length > 0) && (
+                        <button
+                            type="button"
+                            onClick={() => setShowConnectedNodes((prev) => !prev)}
+                            className="graph-toolbar-button"
+                        >
+                            {showConnectedNodes ? "Show Node Details" : "Show Connected Nodes in Table"}
+                        </button>
+                    )}
                 </div>
 
                 {showAllRecords &&(
@@ -368,9 +385,10 @@ export default function KGExplorer() {
                     </div>
                 )}
 
+                <div ref={graphContainerRef} className={`graph-container kg-explorer-graph-container ${showAllRecords ? 'hidden' : ''}`}>
                 {/*instruction*/}
                 {searchword==="Search by any id/name" &&(
-                    <div className='feature-instructions mt-20' data-aos="zoom-y-out" data-aos-delay="150">
+                    <div className='feature-instructions' data-aos="zoom-y-out" data-aos-delay="150">
                         <h1 className='h1 text-gray-300 justify-center flex'>Instructions</h1>
                         <br />
                         <h2 className='h4 text-gray-400 justify-center flex'>You may search Western drugs or TCM by first choosing the category from the top left </h2>
@@ -388,20 +406,6 @@ export default function KGExplorer() {
                 )}
 
                 {!noresult && (Object.keys(gData).length > 0) && graphSize.width > 0 && graphSize.height > 0 &&(
-                    <Fragment>
-
-                    <button 
-                        onClick={() => {
-                            setShowConnectedNodes((prev) => !prev);
-                            if (showConnectedNodes) {
-                            setShowConnectedNodes(false);
-                            }
-                        }}
-                        className="offcan-button"
-                        >
-                        {showConnectedNodes ? "Show Nodes Detail" : "Show Connted Nodes in Table"}      
-                    </button>   
-
                     <ForceGraph3D 
                         className="kg-graph"
                         height={graphSize.height}
@@ -449,21 +453,27 @@ export default function KGExplorer() {
                         nodeResolution={5}
                         backgroundColor='#373737'
                     />
-
-                  <div className="kg-legend">
-                    <NodeList/>
-                  </div>
-          
-                  <div className="overview-bottom-text">
-                    <h6>Abbreviation:</h6>
-                    <h6>TCM: Traditional Chinese Medicine</h6>
-                    <h6>UMLS: Unified Medical Language System</h6>
-                    <h6>CP: Chinese Pharmacopoeia</h6>
-                  </div> 
-
-                  </Fragment>
                 )}
-            </div>  
+                </div>
+
+                {!showAllRecords && !noresult && (Object.keys(gData).length > 0) && (
+                    <div className="graph-support-grid">
+                        <section className="graph-legend-panel" aria-labelledby="kg-legend-title">
+                            <h2 id="kg-legend-title" className="graph-panel-heading">Node legend</h2>
+                            <NodeList/>
+                        </section>
+                        <section className="graph-help-panel" aria-labelledby="kg-help-title">
+                            <h2 id="kg-help-title" className="graph-panel-heading">Graph help</h2>
+                            <p>Left click a node to show details. Right click to focus on it.</p>
+                            <div className="graph-abbreviations">
+                                <span><strong>TCM:</strong> Traditional Chinese Medicine</span>
+                                <span><strong>UMLS:</strong> Unified Medical Language System</span>
+                                <span><strong>CP:</strong> Chinese Pharmacopoeia</span>
+                            </div>
+                        </section>
+                    </div>
+                )}
+            </div>
 
             <div className="feature-details-panel h-full">
                 {!noresult && (Object.keys(gData).length > 0) && !showConnectedNodes &&(
