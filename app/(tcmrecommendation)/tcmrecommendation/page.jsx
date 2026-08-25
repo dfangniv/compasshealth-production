@@ -204,7 +204,7 @@ export default function TCMRecommendation() {
     return(
         <section className="relative">
         <div className="feature-workspace gap-1">
-            <div className="feature-search-panel h-full">
+            <div className="feature-search-panel">
                 <div className="row-1 kg-search-result-container mt-3 xl:h-1/2">
 
                     <form>
@@ -250,25 +250,20 @@ export default function TCMRecommendation() {
 
             </div>
 
-            <div className="feature-main-panel tcm-main-panel h-full">
+            <div className="feature-main-panel tcm-main-panel">
 
-            <div ref={graphContainerRef} className="graph-container tcm-graph-container">
+            <div ref={graphContainerRef} className={`graph-container tcm-graph-container ${searchword === "eg: ZI SHI YING, 恶心呕吐" ? 'feature-instructions-container' : ''}`}>
 
 
             {/*instruction*/}
             {searchword==="eg: ZI SHI YING, 恶心呕吐" &&(
                 <div className='feature-instructions' data-aos="zoom-y-out" data-aos-delay="150">
-                    <h1 className='h1 text-gray-300 justify-center flex'>Instructions</h1>
-                    <br />
-                    <h2 className='h4 text-gray-400 justify-center flex'>You may search drugs from the left hand side </h2>
-                    <br />
-                    <h2 className='h4 text-gray-400 justify-center flex'>Simply type without pressing Enter and results will show up </h2>
-                    <br />
-                    <h2 className='h4 text-gray-400 justify-center flex'>You may also click the example buttons on the left </h2>
-                    <br />
-                    <h2 className='h4 text-gray-400 justify-center flex'>Click any intersted result and Top 10 Distance will show below</h2>
-                    <br />
-                    <h2 className='h4 text-gray-400 justify-center flex'>Click any rows to view the knowledge graph</h2>
+                    <h1 className='feature-instruction-title h1 text-gray-300'>Instructions</h1>
+                    <h2 className='feature-instruction-line h4 text-gray-400'>You may search drugs from the left hand side </h2>
+                    <h2 className='feature-instruction-line h4 text-gray-400'>Simply type without pressing Enter and results will show up </h2>
+                    <h2 className='feature-instruction-line h4 text-gray-400'>You may also click the example buttons on the left </h2>
+                    <h2 className='feature-instruction-line h4 text-gray-400'>Click any intersted result and Top 10 Distance will show below</h2>
+                    <h2 className='feature-instruction-line h4 text-gray-400'>Click any rows to view the knowledge graph</h2>
                 </div>
             )}
 
@@ -352,7 +347,7 @@ export default function TCMRecommendation() {
 
             </div>  
 
-            <div className="feature-details-panel h-full">
+            <div className="feature-details-panel">
                 {!noresult && (Object.keys(gData).length > 0) &&(
                     <div className='mx-4 my-3'>
                     <div className="white-node-info-card">   

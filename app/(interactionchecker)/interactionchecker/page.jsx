@@ -287,7 +287,7 @@ export default function InteractionChecker() {
         <section className="relative">
 
             <div className="feature-workspace gap-1">
-                <div className="feature-search-panel h-full">
+                <div className="feature-search-panel">
                     <div className="row-1 search-result-container xl:h-1/2">
                         <form>
                             <div className="flex flex-wrap -mx-3 mb-4">
@@ -371,26 +371,19 @@ export default function InteractionChecker() {
                     </div>
                 </div>
 
-                <div className="feature-main-panel interaction-main-panel h-full px-3 py-6 sm:px-6 xl:px-10 xl:pt-10">
+                <div className="feature-main-panel interaction-main-panel px-3 py-6 sm:px-6 xl:px-10 xl:pt-10">
 
                     {/*instruction*/}
                     {searchdrugs.size === 0 && (
-                        <div className='feature-instructions mt-12 xl:mt-20' data-aos="zoom-y-out" data-aos-delay="150">
-                            <h1 className='h1 text-gray-300 justify-center flex'>Instructions</h1>
-                            <br />
-                            <h2 className='h4 text-gray-400 justify-center flex'>You may search drugs from the left hand side </h2>
-                            <br />
-                            <h2 className='h4 text-gray-400 justify-center flex'>Simply type without pressing Enter and results will show up </h2>
-                            <br />
-                            <h2 className='h4 text-gray-400 justify-center flex'>You may also click the example buttons on the left </h2>
-                            <br />
-                            <h2 className='h4 text-gray-400 justify-center flex'>Click any intersted result </h2>
-                            <br />
-                            <h2 className='h4 text-gray-400 justify-center flex'>You can have at most 2 items </h2>
-                            <br />
-                            <h2 className='h4 text-gray-400 justify-center flex'>Having 1 item will show a table</h2>
-                            <br />
-                            <h2 className='h4 text-gray-400 justify-center flex'>Having 2 items will show DDI graph</h2>
+                        <div className='feature-instructions' data-aos="zoom-y-out" data-aos-delay="150">
+                            <h1 className='feature-instruction-title h1 text-gray-300'>Instructions</h1>
+                            <h2 className='feature-instruction-line h4 text-gray-400'>You may search drugs from the left hand side </h2>
+                            <h2 className='feature-instruction-line h4 text-gray-400'>Simply type without pressing Enter and results will show up </h2>
+                            <h2 className='feature-instruction-line h4 text-gray-400'>You may also click the example buttons on the left </h2>
+                            <h2 className='feature-instruction-line h4 text-gray-400'>Click any intersted result </h2>
+                            <h2 className='feature-instruction-line h4 text-gray-400'>You can have at most 2 items </h2>
+                            <h2 className='feature-instruction-line h4 text-gray-400'>Having 1 item will show a table</h2>
+                            <h2 className='feature-instruction-line h4 text-gray-400'>Having 2 items will show DDI graph</h2>
                         </div>
                     )}
 
@@ -553,7 +546,7 @@ export default function InteractionChecker() {
 
                 </div>
 
-                <div className="feature-details-panel h-full">
+                <div className="feature-details-panel">
                     {!noddi && Object.keys(chosenNode).length > 0 && (Object.keys(MultipleddiData).length > 0) && (
                         <div className="white-node-info-card  mx-4 my-3">
                             <div className="white-node-info-card-content">

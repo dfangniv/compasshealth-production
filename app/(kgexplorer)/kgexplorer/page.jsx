@@ -266,7 +266,7 @@ export default function KGExplorer() {
     return(
         <section className="relative">
         <div className="feature-workspace gap-1">
-            <div className="feature-search-panel h-full">
+            <div className="feature-search-panel">
                 <div className="row-1 kg-search-result-container mt-3 xl:h-1/2">
 
                 <div className="kg-category-options">
@@ -349,7 +349,7 @@ export default function KGExplorer() {
 
             </div>
 
-            <div className="feature-main-panel kg-explorer-main h-full">
+            <div className="feature-main-panel kg-explorer-main">
                 <div className="graph-toolbar">
                     <button
                         type="button"
@@ -385,23 +385,16 @@ export default function KGExplorer() {
                     </div>
                 )}
 
-                <div ref={graphContainerRef} className={`graph-container kg-explorer-graph-container ${showAllRecords ? 'hidden' : ''}`}>
+                <div ref={graphContainerRef} className={`graph-container kg-explorer-graph-container ${searchword === "Search by any id/name" ? 'feature-instructions-container' : ''} ${showAllRecords ? 'hidden' : ''}`}>
                 {/*instruction*/}
                 {searchword==="Search by any id/name" &&(
                     <div className='feature-instructions' data-aos="zoom-y-out" data-aos-delay="150">
-                        <h1 className='h1 text-gray-300 justify-center flex'>Instructions</h1>
-                        <br />
-                        <h2 className='h4 text-gray-400 justify-center flex'>You may search Western drugs or TCM by first choosing the category from the top left </h2>
-                        <br />
-                        <h2 className='h4 text-gray-400 justify-center flex'>Then simply type the keyword without pressing Enter and results will show up </h2>
-                        <br />
-                        <h2 className='h4 text-gray-400 justify-center flex'>You may also click the example buttons on the left or click the document icon on the top right </h2>
-                        <br />
-                        <h2 className='h4 text-gray-400 justify-center flex'>Use Toggle button on top left to switch between Western Drug Table and TCM Table</h2>
-                        <br />
-                        <h2 className='h4 text-gray-400 justify-center flex'>Clicking Document icon will show all records and clicking rows will show the knowledge graph </h2>
-                        <br />
-
+                        <h1 className='feature-instruction-title h1 text-gray-300'>Instructions</h1>
+                        <h2 className='feature-instruction-line h4 text-gray-400'>You may search Western drugs or TCM by first choosing the category from the top left </h2>
+                        <h2 className='feature-instruction-line h4 text-gray-400'>Then simply type the keyword without pressing Enter and results will show up </h2>
+                        <h2 className='feature-instruction-line h4 text-gray-400'>You may also click the example buttons on the left or click the document icon on the top right </h2>
+                        <h2 className='feature-instruction-line h4 text-gray-400'>Use Toggle button on top left to switch between Western Drug Table and TCM Table</h2>
+                        <h2 className='feature-instruction-line h4 text-gray-400'>Clicking Document icon will show all records and clicking rows will show the knowledge graph </h2>
                     </div>
                 )}
 
@@ -475,7 +468,7 @@ export default function KGExplorer() {
                 )}
             </div>
 
-            <div className="feature-details-panel h-full">
+            <div className="feature-details-panel">
                 {!noresult && (Object.keys(gData).length > 0) && !showConnectedNodes &&(
                     <div className='mx-4 my-3'>
                     <div className="white-node-info-card">   

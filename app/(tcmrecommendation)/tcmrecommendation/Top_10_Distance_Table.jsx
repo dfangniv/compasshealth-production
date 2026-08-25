@@ -69,7 +69,7 @@ export default function Top_10_Distance_Table_View({tbodyData,foundindex,onNodeD
   return (
 
 
-    <div className="relative block h-full overflow-x-auto shadow-md sm:rounded-lg">
+    <div className="relative block overflow-x-auto shadow-md sm:rounded-lg">
     <table className="w-full min-w-[32rem] text-sm text-left text-gray-500">
 
         <thead  className="text-xs text-gray-700 uppercase bg-gray-50">
