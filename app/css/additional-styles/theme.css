@@ -181,10 +181,6 @@ html {
 }
 
 @media (max-width: 767px) {
-    .add-space-for-phone-for-drugcompass {
-      min-height: 100vh;
-      height: 78rem;
-    }
     .add-space-for-phone-for-mobile-app {
         min-height: 100vh;
         height: 97rem;
@@ -193,6 +189,18 @@ html {
     padding-bottom: 250px; /* Add 80px of padding to the bottom */
 }
   }
+
+.home-stat-value {
+    font-size: clamp(1.875rem, calc(1.35rem + 2vw), 3.25rem);
+}
+
+.home-stat-label {
+    font-size: clamp(1.625rem, calc(1.25rem + 1.75vw), 3rem);
+}
+
+.home-stat-group-title {
+    font-size: clamp(1.125rem, calc(1rem + 0.625vw), 1.625rem);
+}
 
 
 @media (max-width: 1023px) and (min-width: 768px) {

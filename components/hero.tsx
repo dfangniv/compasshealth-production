@@ -11,10 +11,10 @@ export default function Hero() {
 
 
   return (
-    <section className="relative">
+    <section className="relative isolate">
 
       {/* Illustration behind hero content */}
-      <div className="absolute left-2/3 transform translate-x-1/2 -translate-y-60 bottom-40 pointer-events-none z-1" aria-hidden="true">
+      <div className="pointer-events-none absolute bottom-40 left-2/3 z-0 translate-x-1/2 -translate-y-60 transform opacity-60" aria-hidden="true">
         <svg width="195" height="224" viewBox="0 0 195 224" fill="none" xmlns="http://www.w3.org/2000/svg">
           <rect x="194.331" y="50.5514" width="213" height="85" rx="42.5" transform="rotate(125.829 194.331 50.5514)" fill="url(#paint0_linear_30_925)"/>
           <path d="M133.452 134.871C95.4677 130.774 80.6691 119.478 64.5373 85.1143" stroke="url(#paint1_linear_30_925)"/>
@@ -32,7 +32,7 @@ export default function Hero() {
           </defs>
         </svg>
       </div>
-      <div className="absolute right-3/4 transform translate-x-1/4 -translate-y-30 bottom-20 pointer-events-none z-1" aria-hidden="true">
+      <div className="pointer-events-none absolute bottom-20 right-3/4 z-0 translate-x-1/4 -translate-y-30 transform opacity-60" aria-hidden="true">
         <svg width="220" height="201" viewBox="0 0 220 201" fill="none" xmlns="http://www.w3.org/2000/svg">
           <rect x="53.4548" width="213" height="85" rx="42.5" transform="rotate(38.9675 53.4548 0)" fill="url(#paint0_linear_30_926)"/>
           <path d="M134.315 65.4034C128.145 103.107 116.056 117.265 80.8603 131.491" stroke="url(#paint1_linear_30_926)"/>
@@ -52,7 +52,7 @@ export default function Hero() {
 
       </div>
 
-      <div className="max-w-6xl mx-auto px-4 sm:px-6">
+      <div className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6">
 
         {/* Hero content */}
         <div className="pt-32 pb-12 md:pt-40 md:pb-20">
@@ -123,7 +123,7 @@ export default function Hero() {
 
           </div>
 
-          <div className="relative flex justify-center mb-8 -z-1 mt-2" data-aos="zoom-y-out" data-aos-delay="450" >
+          <div className="relative z-10 mt-2 mb-8 flex justify-center" data-aos="zoom-y-out" data-aos-delay="450" >
             <div className="max-w-4xl mx-auto">
               <p className="text-xl text-gray-600 mb-2 text-justify" data-aos="zoom-y-out" data-aos-delay="150">DrugCompass provides a network visualization of each drug to display its associated entities, such as the indicated symptoms, side effects and target proteins. In addition, DrugCompass also provides a biological network – protein-protein interaction (PPI) network to build the connections between TCMs and Western drugs. Based on the PPI network, we developed a deep learning model based on the existed DDI information on the Western drugs for the identification of DDIs between TCMs and between TCMs and Western drugs.</p>
             </div>
