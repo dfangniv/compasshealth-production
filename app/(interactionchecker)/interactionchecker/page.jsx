@@ -286,9 +286,9 @@ export default function InteractionChecker() {
     return (
         <section className="relative">
 
-            <div className="grid grid-cols-8 gap-1 h-screen pt-20">
-                <div className="col-span-1 bg-gray-200 h-full">
-                    <div className="row-1 search-result-container" style={{ height: "50%" }}>
+            <div className="feature-workspace gap-1">
+                <div className="feature-search-panel">
+                    <div className="row-1 search-result-container xl:h-1/2">
                         <form>
                             <div className="flex flex-wrap -mx-3 mb-4">
                                 <div className="w-full px-8 pt-4">
@@ -342,7 +342,7 @@ export default function InteractionChecker() {
                         )}
 
                     </div>
-                    <div  data-aos="zoom-y-out" data-aos-delay="350" className="row-2" style={{ height: "50%" }}>
+                    <div data-aos="zoom-y-out" data-aos-delay="350" className="feature-search-examples row-2 xl:h-1/2">
                         <div className="blue-example-card clickable mx-4 my-3" onClick={() => runExample(1)}>
                             <div className="blue-example-card-content">
                                 <h3 className='mb-2'>Drug Drug Example</h3>
@@ -371,39 +371,34 @@ export default function InteractionChecker() {
                     </div>
                 </div>
 
-                <div className="col-span-5 h-full pt-10 px-10" style={{ backgroundColor: '#373737' }}>
+                <div className="feature-main-panel interaction-main-panel px-3 py-6 sm:px-6 xl:px-10 xl:pt-10">
 
                     {/*instruction*/}
                     {searchdrugs.size === 0 && (
-                        <div className='mt-20' data-aos="zoom-y-out" data-aos-delay="150">
-                            <h1 className='h1 text-gray-300 justify-center flex'>Instructions</h1>
-                            <br />
-                            <h2 className='h4 text-gray-400 justify-center flex'>You may search drugs from the left hand side </h2>
-                            <br />
-                            <h2 className='h4 text-gray-400 justify-center flex'>Simply type without pressing Enter and results will show up </h2>
-                            <br />
-                            <h2 className='h4 text-gray-400 justify-center flex'>You may also click the example buttons on the left </h2>
-                            <br />
-                            <h2 className='h4 text-gray-400 justify-center flex'>Click any intersted result </h2>
-                            <br />
-                            <h2 className='h4 text-gray-400 justify-center flex'>You can have at most 2 items </h2>
-                            <br />
-                            <h2 className='h4 text-gray-400 justify-center flex'>Having 1 item will show a table</h2>
-                            <br />
-                            <h2 className='h4 text-gray-400 justify-center flex'>Having 2 items will show DDI graph</h2>
+                        <div className='feature-instructions' data-aos="zoom-y-out" data-aos-delay="150">
+                            <h1 className='feature-instruction-title h1 text-gray-300'>Instructions</h1>
+                            <h2 className='feature-instruction-line h4 text-gray-400'>You may search drugs from the left hand side </h2>
+                            <h2 className='feature-instruction-line h4 text-gray-400'>Simply type without pressing Enter and results will show up </h2>
+                            <h2 className='feature-instruction-line h4 text-gray-400'>You may also click the example buttons on the left </h2>
+                            <h2 className='feature-instruction-line h4 text-gray-400'>Click any intersted result </h2>
+                            <h2 className='feature-instruction-line h4 text-gray-400'>You can have at most 2 items </h2>
+                            <h2 className='feature-instruction-line h4 text-gray-400'>Having 1 item will show a table</h2>
+                            <h2 className='feature-instruction-line h4 text-gray-400'>Having 2 items will show DDI graph</h2>
                         </div>
                     )}
 
                     {searchdrugs.size > 0 && (
-                        Array.from(searchdrugs).map((drug, i) =>
-                            <button key={i} className="search-result-btn-round ml-10 mb-5" onClick={() => handleDelete(i)}>
+                        <div className="interaction-selection-toolbar">
+                        {Array.from(searchdrugs).map((drug, i) =>
+                            <button key={i} className="search-result-btn-round" onClick={() => handleDelete(i)}>
                                 <span className="flex items-center">
                                     {drug}
                                     <Cancel width={20} height={20} color="#000000" className="ml-2 octicon" />
                                 </span>
                             </button>
-                        ))
-                    }
+                        )}
+                        </div>
+                    )}
 
                     {/*Single search case*/}
                     {!noddi && (Object.keys(SingleddiData).length > 0) && (
@@ -412,7 +407,8 @@ export default function InteractionChecker() {
 
                     {/*2 drugs search case*/}
                     {!noddi && (Object.keys(MultipleddiData).length > 0) && (
-                        <div>
+                        <div className="interaction-result-layout">
+                            <section className="interaction-metadata" aria-label="Interaction metadata">
                             <div className="row-1 mb-2">
                                 <span className='flex ddi-info items-center'>
                                     <h3 className='ml-10  mr-4'>Label in dataset:</h3>
@@ -501,13 +497,7 @@ export default function InteractionChecker() {
                                     </div>
                                 </span>
                             </div>
-
-                            <div className="ddi-legend">
-                                <DDILabels
-                                    first_drug={Array.from(searchdrugs)[0]}
-                                    second_drug={Array.from(searchdrugs)[1]}
-                                />
-                            </div>
+                            </section>
 
                             {searchids.size === 2 && (
                                 <MultipleDDIView
@@ -519,6 +509,20 @@ export default function InteractionChecker() {
                                     onChosenNodeChange={(node) => setChosenNode(node)}
                                 />
                             )}
+
+                            <div className="graph-support-grid interaction-support-grid">
+                                <section className="graph-legend-panel" aria-labelledby="ddi-legend-title">
+                                    <h2 id="ddi-legend-title" className="graph-panel-heading">Graph legend</h2>
+                                    <DDILabels
+                                        first_drug={Array.from(searchdrugs)[0]}
+                                        second_drug={Array.from(searchdrugs)[1]}
+                                    />
+                                </section>
+                                <section className="graph-help-panel" aria-labelledby="ddi-help-title">
+                                    <h2 id="ddi-help-title" className="graph-panel-heading">Graph help</h2>
+                                    <p>Click a node to view its details. Scroll over the graph to zoom.</p>
+                                </section>
+                            </div>
                         </div>
                     )}
 
@@ -542,7 +546,7 @@ export default function InteractionChecker() {
 
                 </div>
 
-                <div className="col-span-2 bg-gray-200 h-full">
+                <div className="feature-details-panel">
                     {!noddi && Object.keys(chosenNode).length > 0 && (Object.keys(MultipleddiData).length > 0) && (
                         <div className="white-node-info-card  mx-4 my-3">
                             <div className="white-node-info-card-content">

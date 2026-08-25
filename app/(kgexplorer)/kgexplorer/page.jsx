@@ -5,8 +5,7 @@ const tcm_example = require("./example_data/Lianhua_QingWen_Jiaonang_data.json")
 
 import Link from 'next/link'
 import dynamic from "next/dynamic";
-import React, { useState, useEffect, useRef, useCallback, Fragment } from "react";
-//import { useWindowSize } from '@react-hook/window-size';
+import React, { useState, useEffect, useRef, useCallback } from "react";
 import Node_Search from "./NodeSearch";
 import ShowAllDDINodeProperties from "./ShowDDINodeProp"
 import All_Records_Table from "./All_Records_Table"
@@ -16,40 +15,9 @@ import * as THREE from 'three';
 import NodeList from "../../../components/ui/node_list"
 import { GoogleDocs } from 'iconoir-react';
 import SpriteText from "three-spritetext";
+import useElementSize from '../../../components/utils/use-element-size';
 
 const ForceGraph3D = dynamic(() => import('react-force-graph-3d'), { ssr: false });
-
-function useWindowSize() {
-  // Initialize state with undefined width/height so server and client renders match
-  // Learn more here: https://joshwcomeau.com/react/the-perils-of-rehydration/
-  const [windowSize, setWindowSize] = useState({
-    width: undefined,
-    height: undefined,
-  });
-
-  useEffect(() => {
-    // only execute all the code below in client side
-    // Handler to call on window resize
-    function handleResize() {
-      // Set window width/height to state
-      setWindowSize({
-        width: window.innerWidth,
-        height: window.innerHeight,
-      });
-    }
-    
-    // Add event listener
-    window.addEventListener("resize", handleResize);
-     
-    // Call handler right away so state gets updated with initial window size
-    handleResize();
-    
-    // Remove event listener on cleanup
-    return () => window.removeEventListener("resize", handleResize);
-  }, []); // Empty array ensures that effect is only run on mount
-  return windowSize;
-}
-
 
 export default function KGExplorer() {
     const [forceGraphLoaded, setForceGraphLoaded] = useState(false);
@@ -68,7 +36,7 @@ export default function KGExplorer() {
       setRadioValue(event.target.value);
     };
 
-    const size  = useWindowSize();
+    const [graphContainerRef, graphSize] = useElementSize();
 
     const options = [
         {
@@ -297,10 +265,11 @@ export default function KGExplorer() {
         
     return(
         <section className="relative">
-        <div className="grid grid-cols-8 gap-1 h-screen pt-20">
-            <div className="col-span-1 bg-gray-200 h-full">
-                <div className="row-1 kg-search-result-container mt-3">
+        <div className="feature-workspace gap-1">
+            <div className="feature-search-panel">
+                <div className="row-1 kg-search-result-container mt-3 xl:h-1/2">
 
+                <div className="kg-category-options">
                 <div className="flex items-center pl-4 border border-gray-200 rounded dark:border-gray-700 mx-4 mb-2">
                     <input
                     id="bordered-radio-1"
@@ -335,6 +304,7 @@ export default function KGExplorer() {
                     Traditional Chinese Medicine
                     </label>
                 </div>
+                </div>
 
                     <form>
                         <div className="flex flex-wrap -mx-3 mb-4">
@@ -362,7 +332,7 @@ export default function KGExplorer() {
 
                 </div>  
 
-                <div className="row-2"  style={{height: "50%"}}  data-aos="zoom-y-out" data-aos-delay="350">
+                <div className="feature-search-examples row-2 xl:h-1/2" data-aos="zoom-y-out" data-aos-delay="350">
                     <div className="blue-example-card clickable mx-4 my-3" onClick={ ()=>setExample(1)}>
                         <div className="blue-example-card-content">
                             <h3 className='mb-2'>Example: Ibuprofen</h3>
@@ -379,12 +349,27 @@ export default function KGExplorer() {
 
             </div>
 
-            <div className="col-span-5 h-full pt-2 px-10 graph-container" style={{backgroundColor: '#373737'}}>
-                
-                <div className='show-all-records-table-btn'>
-                <span className="flex items-center  cursor-pointer" onClick={()=>setShowAllRecords(!showAllRecords)}>
-                    <GoogleDocs width={50} height={50} color="#FFFFFF" className="ml-2 octicon"/>
-                </span>
+            <div className="feature-main-panel kg-explorer-main">
+                <div className="graph-toolbar">
+                    <button
+                        type="button"
+                        className="graph-toolbar-icon-button"
+                        onClick={()=>setShowAllRecords(!showAllRecords)}
+                        aria-pressed={showAllRecords}
+                    >
+                        <GoogleDocs width={28} height={28} color="#FFFFFF" aria-hidden="true"/>
+                        <span>{showAllRecords ? 'Back to graph' : 'All records'}</span>
+                    </button>
+
+                    {!showAllRecords && !noresult && (Object.keys(gData).length > 0) && (
+                        <button
+                            type="button"
+                            onClick={() => setShowConnectedNodes((prev) => !prev)}
+                            className="graph-toolbar-button"
+                        >
+                            {showConnectedNodes ? "Show Node Details" : "Show Connected Nodes in Table"}
+                        </button>
+                    )}
                 </div>
 
                 {showAllRecords &&(
@@ -400,44 +385,24 @@ export default function KGExplorer() {
                     </div>
                 )}
 
+                <div ref={graphContainerRef} className={`graph-container kg-explorer-graph-container ${searchword === "Search by any id/name" ? 'feature-instructions-container' : ''} ${showAllRecords ? 'hidden' : ''}`}>
                 {/*instruction*/}
                 {searchword==="Search by any id/name" &&(
-                    <div className='mt-20'  data-aos="zoom-y-out" data-aos-delay="150">
-                        <h1 className='h1 text-gray-300 justify-center flex'>Instructions</h1>
-                        <br />
-                        <h2 className='h4 text-gray-400 justify-center flex'>You may search Western drugs or TCM by first choosing the category from the top left </h2>
-                        <br />
-                        <h2 className='h4 text-gray-400 justify-center flex'>Then simply type the keyword without pressing Enter and results will show up </h2>
-                        <br />
-                        <h2 className='h4 text-gray-400 justify-center flex'>You may also click the example buttons on the left or click the document icon on the top right </h2>
-                        <br />
-                        <h2 className='h4 text-gray-400 justify-center flex'>Use Toggle button on top left to switch between Western Drug Table and TCM Table</h2>
-                        <br />
-                        <h2 className='h4 text-gray-400 justify-center flex'>Clicking Document icon will show all records and clicking rows will show the knowledge graph </h2>
-                        <br />
-
+                    <div className='feature-instructions' data-aos="zoom-y-out" data-aos-delay="150">
+                        <h1 className='feature-instruction-title h1 text-gray-300'>Instructions</h1>
+                        <h2 className='feature-instruction-line h4 text-gray-400'>You may search Western drugs or TCM by first choosing the category from the top left </h2>
+                        <h2 className='feature-instruction-line h4 text-gray-400'>Then simply type the keyword without pressing Enter and results will show up </h2>
+                        <h2 className='feature-instruction-line h4 text-gray-400'>You may also click the example buttons on the left or click the document icon on the top right </h2>
+                        <h2 className='feature-instruction-line h4 text-gray-400'>Use Toggle button on top left to switch between Western Drug Table and TCM Table</h2>
+                        <h2 className='feature-instruction-line h4 text-gray-400'>Clicking Document icon will show all records and clicking rows will show the knowledge graph </h2>
                     </div>
                 )}
 
-                {!noresult && (Object.keys(gData).length > 0)  &&(
-                    <Fragment>
-
-                    <button 
-                        onClick={() => {
-                            setShowConnectedNodes((prev) => !prev);
-                            if (showConnectedNodes) {
-                            setShowConnectedNodes(false);
-                            }
-                        }}
-                        className="offcan-button"
-                        >
-                        {showConnectedNodes ? "Show Nodes Detail" : "Show Connted Nodes in Table"}      
-                    </button>   
-
+                {!noresult && (Object.keys(gData).length > 0) && graphSize.width > 0 && graphSize.height > 0 &&(
                     <ForceGraph3D 
                         className="kg-graph"
-                        height={size.height*0.9}
-                        width={size.width*0.6}
+                        height={graphSize.height}
+                        width={graphSize.width}
                         graphData={gData}
                         linkColor={link => nodecolors[getindex(link.tlabel)]['color']}
                         linkWidth={1.2}
@@ -481,23 +446,29 @@ export default function KGExplorer() {
                         nodeResolution={5}
                         backgroundColor='#373737'
                     />
-
-                  <div className="kg-legend">
-                    <NodeList/>
-                  </div>
-          
-                  <div className="overview-bottom-text">
-                    <h6>Abbreviation:</h6>
-                    <h6>TCM: Traditional Chinese Medicine</h6>
-                    <h6>UMLS: Unified Medical Language System</h6>
-                    <h6>CP: Chinese Pharmacopoeia</h6>
-                  </div> 
-
-                  </Fragment>
                 )}
-            </div>  
+                </div>
 
-            <div className="col-span-2 bg-gray-200 h-full">
+                {!showAllRecords && !noresult && (Object.keys(gData).length > 0) && (
+                    <div className="graph-support-grid">
+                        <section className="graph-legend-panel" aria-labelledby="kg-legend-title">
+                            <h2 id="kg-legend-title" className="graph-panel-heading">Node legend</h2>
+                            <NodeList/>
+                        </section>
+                        <section className="graph-help-panel" aria-labelledby="kg-help-title">
+                            <h2 id="kg-help-title" className="graph-panel-heading">Graph help</h2>
+                            <p>Left click a node to show details. Right click to focus on it.</p>
+                            <div className="graph-abbreviations">
+                                <span><strong>TCM:</strong> Traditional Chinese Medicine</span>
+                                <span><strong>UMLS:</strong> Unified Medical Language System</span>
+                                <span><strong>CP:</strong> Chinese Pharmacopoeia</span>
+                            </div>
+                        </section>
+                    </div>
+                )}
+            </div>
+
+            <div className="feature-details-panel">
                 {!noresult && (Object.keys(gData).length > 0) && !showConnectedNodes &&(
                     <div className='mx-4 my-3'>
                     <div className="white-node-info-card">   

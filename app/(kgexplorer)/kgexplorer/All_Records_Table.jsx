@@ -177,11 +177,11 @@ export default function All_Records_Table({ id,OnidChange,radioValue}) {
     }
 
     return(
-        <div className="white-all-records-card all-records px-4 py-5">
+        <div className="white-all-records-card px-4 py-5">
             
 
             { radioValue=="Name_index_en" && (
-            <div className="inline-flex rounded-md shadow-sm mb-4" role="group">
+            <div className="records-category-tabs mb-4 rounded-md shadow-sm" role="group">
                 <button type="button" className="inline-flex items-center px-4 py-2 text-sm font-medium text-gray-900 bg-white border border-gray-200 rounded-l-lg hover:bg-gray-100 hover:text-blue-700 focus:z-10 focus:ring-2 focus:ring-blue-700 focus:text-blue-700 dark:bg-gray-700 dark:border-gray-600 dark:text-white dark:hover:text-white dark:hover:bg-gray-600 dark:focus:ring-blue-500 dark:focus:text-white"
                     onClick={()=>setCategory("drug")}>
                     Western Drug
@@ -202,7 +202,7 @@ export default function All_Records_Table({ id,OnidChange,radioValue}) {
             )}
 
             { radioValue=="Name_index" && (
-            <div className="inline-flex rounded-md shadow-sm mb-4" role="group">
+            <div className="records-category-tabs mb-4 rounded-md shadow-sm" role="group">
                 <button type="button" className="inline-flex items-center px-4 py-2 text-sm font-medium text-gray-900 bg-white border border-gray-200 rounded-l-lg hover:bg-gray-100 hover:text-blue-700 focus:z-10 focus:ring-2 focus:ring-blue-700 focus:text-blue-700 dark:bg-gray-700 dark:border-gray-600 dark:text-white dark:hover:text-white dark:hover:bg-gray-600 dark:focus:ring-blue-500 dark:focus:text-white"
                     onClick={()=>setCategory("Herb")}>
                     Herb

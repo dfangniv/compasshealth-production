@@ -10,7 +10,7 @@ export default function Schema() {
   }
 
   return (
-    <section className="bg-gradient-to-b from-gray-100 to-white">
+    <section className="overflow-x-clip bg-gradient-to-b from-gray-100 to-white">
 
       <div className="fixed top-10 left-50 transform bottom-0 pointer-events-none -mb-32" aria-hidden="true">
 
@@ -51,13 +51,13 @@ export default function Schema() {
             <h1 className="h1" data-aos="zoom-y-out"><span className="bg-clip-text text-transparent" style={{ backgroundImage: 'linear-gradient(180deg, #00FF38 0%, rgba(59, 106, 69, 0.22) 100%)' }}>Data Source</span></h1>
           </div>
 
-          <div className="col-span-5 h-full pt-2 px-10 graph-container flex flex-col">
-            <div className="h-7/8 md:pb-10">
+          <div className="flex w-full min-w-0 flex-col pt-2">
+            <div className="md:pb-10">
 
               {/* Two-column layout */}
-              <div className="grid grid-cols-8" data-aos="zoom-y-out" data-aos-delay="150">
+              <div className="grid min-w-0 gap-8 lg:grid-cols-[minmax(14rem,18rem)_minmax(0,1fr)]" data-aos="zoom-y-out" data-aos-delay="150">
                 {/* Navigation bar */}
-                <div className="col-span-2 h-full flex flex-col pr-6 border-r-2 border-gray-400">
+                <div className="flex h-full min-w-0 flex-col lg:border-r-2 lg:border-gray-400 lg:pr-6">
 
                   <h4 className="h4 mb-10 ml-4"><span className="bg-clip-text text-transparent" style={{ color: '#666666' }}>Click  any node for detail attributes</span></h4>
                   
@@ -127,18 +127,18 @@ export default function Schema() {
                 </div>
 
                 {/* Content section */}
-                <div className="col-span-5 h-full flex flex-col">
-                  <div className="justify-center" data-aos="zoom-y-out" data-aos-delay="350">
+                <div className="flex h-full min-w-0 flex-col">
+                  <div className="data-source-content min-w-0 justify-center" data-aos="zoom-y-out" data-aos-delay="350">
                     <div className="ml-8" id="section0" style={{ display: activeSection === 'section0' ? 'block' : 'none' }}>
                     </div>
-                    <div id="section1" style={{ display: activeSection === 'section1' ? 'block' : 'none' }} className='mx-10'>
+                    <div id="section1" style={{ display: activeSection === 'section1' ? 'block' : 'none' }} className='min-w-0'>
                       <h3 className='h3-data mt-4 mb-10 text-center'>Chinese Pharmacopoeia 2020</h3>
                       <p className="source-text mb-3"><b>Description:</b> Chinese Pharmacopoeia is compiled by the Pharmacopoeia Commission of the Ministry of Health of the People's Republic of China, which is an official compendium of drugs, covering standard prescription of well-known Chinese herbs and formulas. For each formula, the dosage of its constituent herbs and the indicated symptoms are also detailly recorded. For instance, Angongniuhuangwan consists of 11 different herbs and is used to treat Stroke coma, encephalitis, meningitis, toxic encephalopathy, cerebral hemorrhage and sepsis.</p>
                       <p className="source-text mb-3"><b>License:</b> Not Specified</p>
                       <p className="source-text mb-3"><b>Citation:</b> Xu X, Xu H, Shang Y, et al. Development of the general chapters of the Chinese Pharmacopoeia 2020 edition: A review. J Pharm Anal 2021;11:398–404.</p>
 
                     </div >
-                    <div id="section2" style={{ display: activeSection === 'section2' ? 'block' : 'none' }} className='mx-10'>
+                    <div id="section2" style={{ display: activeSection === 'section2' ? 'block' : 'none' }} className='min-w-0'>
                       <h3 className='h3-data mt-4 mb-10 text-center'>HERB(BenCaoZuJian)</h3>
                       <p className="source-text mb-3"><b>Description:</b> HERB is a database of TCMs from high-throughput experiments and text-mining from references, which organizes target proteins for herb/ingredients and links between herbs/ingredients and diseases to a systematic database.</p>
                       <p className="source-text mb-3"><b>Link:</b> http://herb.ac.cn/</p>
@@ -146,7 +146,7 @@ export default function Schema() {
                       <p className="source-text"><b>Citation:</b>
                         Fang S, Dong L, Liu L, Guo J, Zhao L, Zhang J, Bu D, Liu X, Huo P, Cao W, Dong Q, Wu J, Zeng X, Wu Y, Zhao Y. HERB: a high-throughput experiment- and reference-guided database of traditional Chinese medicine. Nucleic Acids Res. 2021 Jan 8;49(D1):D1197-D1206. doi: 10.1093/nar/gkaa1063. PMID: 33264402; PMCID: PMC7779036.</p>
                     </div>
-                    <div id="section3" style={{ display: activeSection === 'section3' ? 'block' : 'none' }} className='mx-10'>
+                    <div id="section3" style={{ display: activeSection === 'section3' ? 'block' : 'none' }} className='min-w-0'>
                       <h3 className='h3-data mt-4 mb-10 text-center'>SymMap</h3>
                       <p className="source-text mb-3"><b>Description:</b> SymMap is an integrative database of TCMs. Each herb in SymMap can be mapped to their corresponding chemical information, target protein, symptom, and syndrome.</p>
                       <p className="source-text mb-3"><b>Link:</b>  http://www.symmap.org/</p>
@@ -154,7 +154,7 @@ export default function Schema() {
                       <p className="source-text"><b>Citation:</b>
                         Wu Y#, Zhang F#, Yang K#, Fang S, Bu D, Li H, Sun L, Hu H, Gao K, Wang W, Zhou X*, Zhao Y*, Chen J*. SymMap: an integrative database of traditional Chinese medicine enhanced by symptom mapping. Nucleic Acids Research 2018, 47(D1): D1110-D1117.</p>
                     </div>
-                    <div id="section4" style={{ display: activeSection === 'section4' ? 'block' : 'none' }} className='mx-10'>
+                    <div id="section4" style={{ display: activeSection === 'section4' ? 'block' : 'none' }} className='min-w-0'>
                       <h3 className='h3-data mt-4 mb-10 text-center'>nSIDES</h3>
                       <p className="source-text mb-3"><b>Description:</b> nSIDES is a database of drug interactions and side effects extracted from the FDA structured product labels.</p>
                       <p className="source-text mb-3"><b>Link:</b>  https://nsides.io/</p>
@@ -163,7 +163,7 @@ export default function Schema() {
                         Makar AB, McMartin KE, Palese M, Tephly TR. Formate assay in body fluids: application in methanol poisoning. Biochem Med. 1975;13(2):117-126. doi:10.1016/0006-2944(75)90147-7</p>
                       <p>Tatonetti NP, Ye PP, Daneshjou R, Altman RB. Data-driven prediction of drug effects and interactions. Sci Transl Med. 2012;4(125):125ra31. doi:10.1126/scitranslmed.3003377</p>
                     </div>
-                    <div id="section5" style={{ display: activeSection === 'section5' ? 'block' : 'none' }} className='mx-10'>
+                    <div id="section5" style={{ display: activeSection === 'section5' ? 'block' : 'none' }} className='min-w-0'>
                       <h3 className='h3-data mt-4 mb-10 text-center'>DrugBank</h3>
                       <p className="source-text mb-3"><b>Description:</b> DrugBank is a comprehensive database containing information on Western drugs and drug targets, which is mainly derived from medicine instructions and scientific literature.</p>
                       <p className="source-text mb-3"><b>Link:</b>  https://go.drugbank.com/releases/latest#full</p>
@@ -175,7 +175,7 @@ export default function Schema() {
                       <p>Wishart DS, Knox C, Guo AC, Cheng D, Shrivastava S, Tzur D, Gautam B, Hassanali M. DrugBank: a knowledgebase for drugs, drug actions and drug targets. Nucleic Acids Res. 2008 Jan;36(Database issue):D901-6.</p>
                       <p>Wishart DS, Knox C, Guo AC, Shrivastava S, Hassanali M, Stothard P, Chang Z, Woolsey J. DrugBank: a comprehensive resource for in silico drug discovery and exploration. Nucleic Acids Res. 2006 Jan 1;34(Database issue):D668-72.</p>
                     </div>
-                    <div id="section6" style={{ display: activeSection === 'section6' ? 'block' : 'none' }} className='mx-10'>
+                    <div id="section6" style={{ display: activeSection === 'section6' ? 'block' : 'none' }} className='min-w-0'>
                       <h3 className='h3-data mt-4 mb-10 text-center'>SIDER</h3>
                       <p className="source-text mb-3"><b>Description:</b> SIDER is a complete database focusing on adverse drug reactions with combined data on drugs, targets, indication, and side effects.</p>
                       <p className="source-text mb-3"><b>Link:</b>  http://sideeffects.embl.de/download/</p>
@@ -184,7 +184,7 @@ export default function Schema() {
                         Kuhn M, Letunic I, Jensen LJ, Bork P. The SIDER database of drugs and side effects. Nucleic Acids Res. 2015 Oct 19. doi: 10.1093/nar/gkv1075</p>
                       <p>Kuhn M, Campillos M, Letunic I, Jensen LJ, Bork P. A side effect resource to capture phenotypic effects of drugs. Mol Syst Biol. 2010;6:343. Epub 2010 Jan 19.</p>
                     </div>
-                    <div id="section7" style={{ display: activeSection === 'section7' ? 'block' : 'none' }} className='mx-10'>
+                    <div id="section7" style={{ display: activeSection === 'section7' ? 'block' : 'none' }} className='min-w-0'>
                       <h3 className='h3-data mt-4 mb-10 text-center'>DDINTER</h3>
                       <p className="source-text mb-3"><b>Description:</b> DDInter is an open-access knowledge system dedicated to the curation of DDIs, containing abundant and professional annotations like severity, description, and management and so on.</p>
                       <p className="source-text mb-3"><b>Link:</b>  http://ddinter.scbdd.com/</p>
@@ -193,7 +193,7 @@ export default function Schema() {
                         Guoli Xiong, Zhijiang Yang, Jiacai Yi, Ningning Wang, Lei Wang, Huimin Zhu, Chengkun Wu, Aiping Lu, Xiang Chen, Shao Liu, Tingjun Hou, Dongsheng Cao, DDInter: an online drug–drug interaction database towards improving clinical decision-making and patient safety, Nucleic Acids Research, Volume 50, Issue D1, 7 January 2022, Pages D1200–D1207, https://doi.org/10.1093/nar/gkab880</p>
 
                     </div>
-                    <div id="section8" style={{ display: activeSection === 'section8' ? 'block' : 'none' }} className='mx-10'>
+                    <div id="section8" style={{ display: activeSection === 'section8' ? 'block' : 'none' }} className='min-w-0'>
                       <h3 className='h3-data mt-4 mb-10 text-center'>Therapeutics  Data Commons - TDC</h3>
                       <p className="source-text mb-3"><b>Description:</b> TDC integrates all the resources of drugs in an open Python library, which is a unifying platform to perform machine learning across the entire range of therapeutics.</p>
                       <p className="source-text mb-3"><b>Link:</b>  https://tdcommons.ai//</p>
@@ -201,7 +201,7 @@ export default function Schema() {
                       <p className="source-text"><b>Citation:</b>
                         Huang, K., Fu, T., Gao, W., Zhao, Y., Roohani, Y., Leskovec, J., ... & Zitnik, M. (2021). Therapeutics data commons: Machine learning datasets and tasks for drug discovery and development. arXiv preprint arXiv:2102.09548.</p>
                     </div>
-                    <div id="section9" style={{ display: activeSection === 'section9' ? 'block' : 'none' }} className='mx-10'>
+                    <div id="section9" style={{ display: activeSection === 'section9' ? 'block' : 'none' }} className='min-w-0'>
                       <h3 className='h3-data mt-4 mb-10 text-center'>DrugCentral</h3>
                       <p className="source-text mb-3"><b>Description:</b> DrugCentral is an online data compendium, which covers the structure, bioactivity, regulatory, pharmacologic actions and indications for the drugs approved by FDA and other regulatory agencies.</p>
                       <p className="source-text mb-3"><b>Link:</b>  https://drugcentral.org/download</p>
@@ -214,9 +214,9 @@ export default function Schema() {
               </div>
             </div>
 
-            <div className="h-1/8 mt-20"  data-aos="zoom-y-out" data-aos-delay="350">
-              <div className="flex items-center">
-                <button className="btn-round ml-20 mr-20">
+            <div className="mt-20" data-aos="zoom-y-out" data-aos-delay="350">
+              <div className="flex flex-col gap-5 sm:flex-row sm:items-center">
+                <button className="btn-round shrink-0">
                   <a 
                     href="https://drive.google.com/drive/folders/1jo17IVwcjpvObgqdjuEU8UGFMCek6fZF" 
                     target="_blank" 
@@ -224,7 +224,7 @@ export default function Schema() {
                     Download Our Data
                   </a>
                 </button>
-                <p className='ml-20'><b>Our License:</b> Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</p>
+                <p className="min-w-0 [overflow-wrap:anywhere]"><b>Our License:</b> Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</p>
               </div>
             </div>
           </div>

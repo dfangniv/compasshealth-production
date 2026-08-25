@@ -51,11 +51,11 @@ export default function Schema() {
 
 
           {/* Two-column layout */}
-          <div className="grid grid-cols-8 gap-4 flex items-center">
+          <div className="grid items-start gap-6 lg:grid-cols-[minmax(14rem,18rem)_minmax(0,1fr)]">
             {/* Navigation bar */}
-            <div className="col-span-2"  data-aos="zoom-y-out" data-aos-delay="250">
+            <div className="min-w-0" data-aos="zoom-y-out" data-aos-delay="250">
             <h4 className="h4 mb-4"><span className="bg-clip-text text-transparent" style={{color:'#666666'}}>Click  any node for detail attributes</span></h4>
-              <ul>
+              <ul className="grid gap-x-4 sm:grid-cols-2 lg:grid-cols-1">
                 <li>
 
                   <span className="flex items-center schema-text " onClick={() => handleLinkClick('section1', 'Western Drug')}> 
@@ -147,8 +147,8 @@ export default function Schema() {
             </div>
 
             {/* Content section */}
-            <div  data-aos="zoom-y-out" data-aos-delay="450" className="relative gray-card-background col-span-5  flex justify-center items-center">
-              <div className="ml-8" id="section0" style={{ display: activeSection === 'section0' ? 'block' : 'none' }}>
+            <div data-aos="zoom-y-out" data-aos-delay="450" className="gray-card-background relative flex min-w-0 items-center justify-center">
+              <div className="w-full" id="section0" style={{ display: activeSection === 'section0' ? 'block' : 'none' }}>
                 <SchemaGraph/>
               </div>
               <div id="section1" style={{ display: activeSection === 'section1' ? 'block' : 'none' }}>
@@ -479,4 +479,3 @@ export default function Schema() {
         </div>
       </section>
     )}
-  

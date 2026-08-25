@@ -3,7 +3,6 @@
 import Link from 'next/link'
 import dynamic from "next/dynamic";
 import React, { useState, useEffect, useRef, useCallback, Fragment } from "react";
-import { useWindowSize } from '@react-hook/window-size';
 import Node_Search from "./NodeSearch";
 import ShowAllDDINodeProperties from "./ShowDDINodeProp"
 //import All_Records_Table from "./All_Records_Table"
@@ -13,6 +12,7 @@ import Top_10_Distance_Table_View from './Top_10_Distance_Table'
 import * as THREE from 'three';
 import SmallNodeList from "../../../components/ui/small_node_list"
 import SpriteText from "three-spritetext";
+import useElementSize from '../../../components/utils/use-element-size';
 
 
 const ForceGraph3D = dynamic(() => import('react-force-graph-3d'), { ssr: false });
@@ -30,7 +30,7 @@ export default function TCMRecommendation() {
     const [row, setRow] = useState();
 
 
-    const [width, height] = useWindowSize();
+    const [graphContainerRef, graphSize] = useElementSize();
 
     const options = [
         {
@@ -203,9 +203,9 @@ export default function TCMRecommendation() {
         
     return(
         <section className="relative">
-        <div className="grid grid-cols-8 gap-1 h-screen pt-20">
-            <div className="col-span-1 bg-gray-200 h-full">
-                <div className="row-1 kg-search-result-container mt-3">
+        <div className="feature-workspace gap-1">
+            <div className="feature-search-panel">
+                <div className="row-1 kg-search-result-container mt-3 xl:h-1/2">
 
                     <form>
                         <div className="flex flex-wrap -mx-3 mb-4">
@@ -233,7 +233,7 @@ export default function TCMRecommendation() {
 
                 </div>  
 
-                <div className="row-2"  style={{height: "50%"}}  data-aos="zoom-y-out" data-aos-delay="350">
+                <div className="feature-search-examples row-2 xl:h-1/2" data-aos="zoom-y-out" data-aos-delay="350">
                     <div className="blue-example-card clickable mx-4 my-3" onClick={ ()=>runExample(1)}>
                         <div className="blue-example-card-content">
                             <h3 className='mb-2'>Example: ZI SHI YING</h3>
@@ -250,35 +250,30 @@ export default function TCMRecommendation() {
 
             </div>
 
-            <div className="col-span-5 h-fullflex flex-col">
+            <div className="feature-main-panel tcm-main-panel">
 
-            <div className="h-2/3 graph-container" style={{backgroundColor: '#373737'}}>
+            <div ref={graphContainerRef} className={`graph-container tcm-graph-container ${searchword === "eg: ZI SHI YING, 恶心呕吐" ? 'feature-instructions-container' : ''}`}>
 
 
             {/*instruction*/}
             {searchword==="eg: ZI SHI YING, 恶心呕吐" &&(
-                <div className='mt-20'  data-aos="zoom-y-out" data-aos-delay="150">
-                    <h1 className='h1 text-gray-300 justify-center flex'>Instructions</h1>
-                    <br />
-                    <h2 className='h4 text-gray-400 justify-center flex'>You may search drugs from the left hand side </h2>
-                    <br />
-                    <h2 className='h4 text-gray-400 justify-center flex'>Simply type without pressing Enter and results will show up </h2>
-                    <br />
-                    <h2 className='h4 text-gray-400 justify-center flex'>You may also click the example buttons on the left </h2>
-                    <br />
-                    <h2 className='h4 text-gray-400 justify-center flex'>Click any intersted result and Top 10 Distance will show below</h2>
-                    <br />
-                    <h2 className='h4 text-gray-400 justify-center flex'>Click any rows to view the knowledge graph</h2>
+                <div className='feature-instructions' data-aos="zoom-y-out" data-aos-delay="150">
+                    <h1 className='feature-instruction-title h1 text-gray-300'>Instructions</h1>
+                    <h2 className='feature-instruction-line h4 text-gray-400'>You may search drugs from the left hand side </h2>
+                    <h2 className='feature-instruction-line h4 text-gray-400'>Simply type without pressing Enter and results will show up </h2>
+                    <h2 className='feature-instruction-line h4 text-gray-400'>You may also click the example buttons on the left </h2>
+                    <h2 className='feature-instruction-line h4 text-gray-400'>Click any intersted result and Top 10 Distance will show below</h2>
+                    <h2 className='feature-instruction-line h4 text-gray-400'>Click any rows to view the knowledge graph</h2>
                 </div>
             )}
 
-                  {!noresult && (Object.keys(gData).length > 0)  &&(
+                  {!noresult && (Object.keys(gData).length > 0) && graphSize.width > 0 && graphSize.height > 0 &&(
                     <Fragment>
 
                     <ForceGraph3D 
                         className="kg-graph"
-                        height={height*0.6}
-                        width={width*0.55}
+                        height={graphSize.height}
+                        width={graphSize.width}
                         graphData={gData}
                         linkColor={link => nodecolors[getindex(link.tlabel)]['color']}
                         linkWidth={1.2}
@@ -317,22 +312,29 @@ export default function TCMRecommendation() {
                         backgroundColor='#373737'
                     />
 
-                  <div className="distance-legend">
-                    <SmallNodeList/>
-                  </div>
-          
-                  <div className="distance-bottom-text">
-                    <h6>Abbreviation:</h6>
-                    <h6>TCM: Traditional Chinese Medicine</h6>
-                    <h6>UMLS: Unified Medical Language System</h6>
-                    <h6>CP: Chinese Pharmacopoeia</h6>
-                  </div> 
-
                   </Fragment>
                   )}
               </div>
 
-              <div className="bg-gray-300 h-1/3">
+              {!noresult && (Object.keys(gData).length > 0) && (
+                <div className="graph-support-grid">
+                  <section className="graph-legend-panel" aria-labelledby="tcm-legend-title">
+                    <h2 id="tcm-legend-title" className="graph-panel-heading">Node legend</h2>
+                    <SmallNodeList/>
+                  </section>
+                  <section className="graph-help-panel" aria-labelledby="tcm-help-title">
+                    <h2 id="tcm-help-title" className="graph-panel-heading">Graph help</h2>
+                    <p>Left click a node to show details. Right click to focus on it.</p>
+                    <div className="graph-abbreviations">
+                      <span><strong>TCM:</strong> Traditional Chinese Medicine</span>
+                      <span><strong>UMLS:</strong> Unified Medical Language System</span>
+                      <span><strong>CP:</strong> Chinese Pharmacopoeia</span>
+                    </div>
+                  </section>
+                </div>
+              )}
+
+              <div className="tcm-results-panel bg-gray-300">
                 {results.length > 0 && shown_index>=0 &&( 
                   <Top_10_Distance_Table_View
                     tbodyData={results} 
@@ -345,7 +347,7 @@ export default function TCMRecommendation() {
 
             </div>  
 
-            <div className="col-span-2 bg-gray-200 h-full">
+            <div className="feature-details-panel">
                 {!noresult && (Object.keys(gData).length > 0) &&(
                     <div className='mx-4 my-3'>
                     <div className="white-node-info-card">   

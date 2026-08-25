@@ -15,7 +15,7 @@
         const second_drug_target_relation= second_drug +'-target relation'
         const ppi_relation='PPI relation'
         return (
-            <div>
+            <div className="ddi-legend-content">
 
                 <span className="ddi-info flex mb-4">
                     <svg width="23" height="23" viewBox="0 0 23 23" fill="none" xmlns="http://www.w3.org/2000/svg">

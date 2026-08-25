@@ -1,7 +1,7 @@
 import React, {useState, useEffect,useRef, useCallback} from "react";
 import dynamic from "next/dynamic";
 //import ForceGraph2D from 'react-force-graph-2d';
-import { useWindowSize } from '@react-hook/window-size';
+import useElementSize from '../../../components/utils/use-element-size';
 
 const ForceGraph2D = dynamic(() => import('react-force-graph-2d'), { ssr: false });
 
@@ -10,7 +10,7 @@ export default function MultipleDDIView({data,ids,items,names,chosenNode,onChose
     const [combinegData,setCombineData]=useState({})
     const [first_name, second_name]=names
     
-    const [width, height] = useWindowSize();
+    const [graphContainerRef, graphSize] = useElementSize();
     //=================================================================================
 
     const [x,y] = ids
@@ -270,14 +270,14 @@ export default function MultipleDDIView({data,ids,items,names,chosenNode,onChose
        }, [])
 
     return (
-        <div className="pt-10 graph-container">
-            {Object.keys(combinegData).length>0 &&(
+        <div ref={graphContainerRef} className="graph-container interaction-graph-container">
+            {Object.keys(combinegData).length>0 && graphSize.width > 0 && graphSize.height > 0 &&(
             
             <ForceGraph2D
                 className="kg-graph"
                 ref={fgRef}
-                height={height*0.7}
-                width={width*0.58}
+                height={graphSize.height}
+                width={graphSize.width}
                 graphData={combinegData}
                 nodeCanvasObject={(node, ctx) => {
                     // add ring just for highlighted nodes
