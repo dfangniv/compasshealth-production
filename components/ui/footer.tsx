@@ -1,5 +1,5 @@
 import Logo from './logo'
-import { GoogleDocs, Mail ,PinAlt} from 'iconoir-react';
+import { GoogleDocs, Mail } from 'iconoir-react';
 
 export default function Footer() {
   return (
@@ -32,12 +32,6 @@ export default function Footer() {
           <div className="sm:col-span-6 md:col-span-3 lg:col-span-4">
             <h6 className="text-gray-800 font-medium">Resources</h6>
             <ul className="text-sm">
-              <li className="mb-2 my-3">
-                <span className='flex'>
-                  <PinAlt width={20} height={20} color="#000000" className="mr-2"/>
-                  <a  className="text-gray-600"> School of Data Science,City University of Hong Kong</a>
-                </span>
-              </li>
               <li className="mb-2">
                 <span className='flex'>
                   <Mail width={20} height={20} color="#000000" className="mr-2"/>
